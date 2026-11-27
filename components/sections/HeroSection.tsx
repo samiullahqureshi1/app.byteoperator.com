@@ -93,22 +93,17 @@ export function HeroSection() {
         <div className="absolute inset-0 bg-dot-pattern opacity-40 pointer-events-none" />
 
         <div className="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          {/* 1. Top Metrics Capsule Pill (Exact SaaSFrame Style) */}
+          {/* 1. Eyebrow Badge */}
           <div className="inline-flex items-center gap-2 mb-4">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-[8px] bg-white border border-[#E2E6EB] shadow-2xs hover:border-slate-300 transition-colors">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-[8px] bg-white border border-[#E2E6EB] shadow-2xs hover:border-slate-300 transition-colors">
               <span className="w-2 h-2 rounded-full bg-emerald-500" />
-              <span className="text-[12px] font-normal text-slate-700">
-                100% Native · Shopify Checkout · High Conversion
+              <span className="text-[12px] font-medium text-slate-700 tracking-wider uppercase">
+                SOFTWARE BUILT FOR ECOMMERCE
               </span>
             </div>
           </div>
 
-          {/* 2. Sub-headline Kicker (Exact SaaSFrame Style) */}
-          <p className="text-[14px] sm:text-[15px] font-normal text-[#5A6578] mb-4 sm:mb-5 tracking-[-0.01em]">
-            SaaS UI & UX design inspiration
-          </p>
-
-          {/* 3. Main Headline (Exact Onest Variable, 68px, 600 weight, 69.36px line height) */}
+          {/* 2. Main Headline (Exact Onest Variable, 68px, 600 weight, 69.36px line height) */}
           <h1
             style={{
               fontFamily: '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
@@ -116,22 +111,45 @@ export function HeroSection() {
             className="text-4xl sm:text-6xl lg:text-[68px] font-[600] tracking-[-0.03em] leading-[1.08] lg:leading-[69.36px] max-w-4xl mx-auto select-none"
           >
             <span className="text-[#111319] block">
-              Find the apps you
+              Smarter Apps.
             </span>
-            <span className="block mt-1 sm:mt-1.5">
-              <span className="text-[#111319]">were </span>
-              <span className="text-[#5B6376]">
-                about to build.
-              </span>
+            <span className="block mt-1 sm:mt-1.5 text-[#5B6376]">
+              Better Commerce.
             </span>
           </h1>
 
-          {/* 4. Supporting Description (Refined line-height and weight) */}
+          {/* 3. Supporting Description */}
           <p className="mt-5 text-[15px] sm:text-[16px] text-[#475569] max-w-xl mx-auto leading-relaxed font-normal">
-            The Shopify software library: high-utility ecommerce applications, volume discounts, and recurring subscriptions, engineered down to the checkout flow.
+            Discover powerful Shopify apps designed to boost sales, simplify operations, and help your business grow.
           </p>
 
-          {/* 5. Center Search Bar with ⌘K Badge (Exact SaaSFrame Hero Search) */}
+          {/* 4. Action Buttons */}
+          <div className="mt-7 flex flex-wrap items-center justify-center gap-3">
+            <Link
+              href="/apps"
+              className="inline-flex items-center gap-2 bg-[#0B1120] hover:bg-black text-white text-[14px] font-medium px-5 py-2.5 rounded-[8px] shadow-xs hover:shadow transition-all hover:-translate-y-0.5 select-none"
+            >
+              <span>Explore Our Apps</span>
+              <ArrowRight className="w-4 h-4" />
+            </Link>
+
+            <a
+              href="https://byteoperator.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 bg-white hover:bg-slate-50 border border-[#E2E6EB] hover:border-slate-300 text-slate-700 text-[14px] font-medium px-5 py-2.5 rounded-[8px] shadow-2xs transition-colors"
+            >
+              <span>About ByteOperator</span>
+              <ArrowUpRight className="w-4 h-4 text-slate-400" />
+            </a>
+          </div>
+
+          {/* 5. Small Supporting Text */}
+          <p className="mt-3 text-[13px] text-slate-500 font-normal">
+            A growing collection of ecommerce tools by ByteOperator.
+          </p>
+
+          {/* 6. Center Search Bar with ⌘K Badge */}
           <div className="mt-9 max-w-xl mx-auto">
             <button
               type="button"
@@ -150,7 +168,7 @@ export function HeroSection() {
               </div>
             </button>
 
-            {/* 6. Quick Category Filter Pills & Primary Action (Exact SaaSFrame Row) */}
+            {/* Quick Category Filter Pills */}
             <div className="mt-3.5 flex flex-wrap items-center justify-center gap-2">
               <Link
                 href="/apps/saleloop"
@@ -186,7 +204,7 @@ export function HeroSection() {
             </div>
           </div>
 
-          {/* 7. Animated Floating Tag Preview (Exact SaaSFrame Bottom Floating Element) */}
+          {/* 7. Animated Floating Tag Preview */}
           <div className="mt-12 inline-flex items-center gap-2 bg-white border border-[#E2E6EB] px-3 py-1.5 rounded-[8px] shadow-2xs text-[12px]">
             <span className="font-normal text-slate-700">
               &ldquo;saleloop&rdquo;
