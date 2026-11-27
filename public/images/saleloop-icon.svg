@@ -1,0 +1,46 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="sl-bg" x1="60" y1="6" x2="60" y2="114" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF755B"/>
+      <stop offset="100%" stop-color="#F04E35"/>
+    </linearGradient>
+
+    <!-- Subtle Drop Shadow -->
+    <filter id="sl-shadow" x="0" y="2" width="120" height="120" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#E0381E" flood-opacity="0.28"/>
+    </filter>
+
+    <!-- Boxes Ambient Shadow -->
+    <filter id="box-ambient" x="18" y="22" width="84" height="82" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="2.5" stdDeviation="2.5" flood-color="#9C220E" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <!-- Squircle Base -->
+  <rect x="6" y="6" width="108" height="108" rx="26" fill="url(#sl-bg)" filter="url(#sl-shadow)"/>
+  
+  <!-- Subtle Inner Border Highlight -->
+  <rect x="7" y="7" width="106" height="106" rx="25" stroke="white" stroke-opacity="0.22" stroke-width="2"/>
+
+  <!-- Gift Boxes Stack (Pyramid) -->
+  <g filter="url(#box-ambient)">
+    <!-- Dark Ribbon Bow Loops on Top Box -->
+    <path d="M54.5 28.5 C51 24.5 54.5 20.5 58.5 25 C59.4 26 60 27.2 60 28 C60 27.2 60.6 26 61.5 25 C65.5 20.5 69 24.5 65.5 28.5 C63.5 30.5 61.5 31 60 31.2 C58.5 31 56.5 30.5 54.5 28.5 Z" fill="#201311"/>
+
+    <!-- Top Box (Width: 32, Height: 30) -->
+    <rect x="44" y="31" width="32" height="30" rx="3.5" fill="#FFFFFF"/>
+    <!-- Top Box Ribbon -->
+    <rect x="58.5" y="31" width="3" height="30" fill="#FFA596"/>
+
+    <!-- Bottom Left Box (Width: 32, Height: 30) -->
+    <rect x="26" y="59" width="32" height="30" rx="3.5" fill="#FFFFFF"/>
+    <!-- Bottom Left Box Ribbon -->
+    <rect x="40.5" y="59" width="3" height="30" fill="#FFA596"/>
+
+    <!-- Bottom Right Box (Width: 32, Height: 30) -->
+    <rect x="62" y="59" width="32" height="30" rx="3.5" fill="#FFFFFF"/>
+    <!-- Bottom Right Box Ribbon -->
+    <rect x="76.5" y="59" width="3" height="30" fill="#FFA596"/>
+  </g>
+</svg>
