@@ -4,6 +4,7 @@ import { FeaturedAppsSection } from "@/components/sections/FeaturedAppsSection";
 import { WhyChooseUs } from "@/components/sections/WhyChooseUs";
 import { HowItWorksSection } from "@/components/sections/HowItWorksSection";
 import { PhilosophySection } from "@/components/sections/PhilosophySection";
+import { CTASection } from "@/components/sections/CTASection";
 
 export default function HomePage() {
   return (
@@ -22,6 +23,9 @@ export default function HomePage() {
 
       {/* Section 5: From Discovery to Growth, Made Simple */}
       <HowItWorksSection />
+
+      {/* Section 6: Better tools are just a click away */}
+      <CTASection />
     </div>
   );
 }

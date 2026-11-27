@@ -1,40 +1,62 @@
+"use client";
+
 import React from "react";
-import { siteConfig } from "@/data/siteConfig";
-import { Button } from "@/components/ui/Button";
-import { ArrowRight, Layers } from "lucide-react";
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
 
 export function CTASection() {
   return (
-    <section className="py-20 sm:py-28 bg-[#F7F8FA] border-t border-slate-200/80 relative">
-      <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-        <div className="p-10 sm:p-16 rounded-3xl bg-gradient-to-b from-slate-50 to-white border border-slate-200/90 shadow-xs relative overflow-hidden">
-          <div className="w-12 h-12 rounded-xl bg-blue-600 text-white flex items-center justify-center mx-auto mb-6 shadow-xs">
-            <Layers className="w-6 h-6" />
-          </div>
+    <section className="relative overflow-hidden pt-12 pb-16 sm:pt-16 sm:pb-24 md:pt-20 md:pb-28 bg-[#F7F8FA] border-t border-[#E2E6EB]/70">
+      {/* Subtle dot coordinate pattern matching the site */}
+      <div className="absolute inset-0 bg-dot-pattern opacity-40 pointer-events-none" />
 
-          <h2 className="text-3xl sm:text-4xl font-bold text-[#0B1120] tracking-tight max-w-2xl mx-auto">
-            Discover Your Next Growth Tool.
-          </h2>
-
-          <p className="mt-3 text-sm sm:text-base text-slate-600 max-w-xl mx-auto leading-relaxed font-normal">
-            Explore applications built to simplify everyday operations and help your store grow.
-          </p>
-
-          <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3">
-            <Button href={siteConfig.links.primaryCTA.href} size="lg">
-              <span>Explore Apps</span>
-              <ArrowRight className="w-4 h-4 ml-1" />
-            </Button>
-            <Button
-              href={siteConfig.parentCompany.url}
-              variant="outline"
-              size="lg"
-              isExternal
-            >
-              <span>Visit ByteOperator</span>
-            </Button>
+      <div className="relative w-full px-6 sm:px-10 lg:px-16 xl:px-20 text-center">
+        {/* 1. Eyebrow Badge */}
+        <div className="inline-flex items-center gap-2 mb-4 sm:mb-5">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-[8px] bg-white border border-[#E2E6EB] shadow-2xs hover:border-slate-300 transition-colors">
+            <span className="w-2 h-2 rounded-full bg-emerald-500" />
+            <span className="text-[12px] sm:text-[13px] font-medium text-slate-700 tracking-wide uppercase">
+              YOUR NEXT STEP TOWARD SMARTER ECOMMERCE STARTS HERE
+            </span>
           </div>
         </div>
+
+        {/* 2. Main Heading (Onest Variable, Two-Tone Contrast) */}
+        <h2
+          style={{
+            fontFamily:
+              '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
+          }}
+          className="text-4xl sm:text-5xl lg:text-[56px] font-[600] tracking-[-0.03em] leading-[1.1] max-w-3xl mx-auto select-none"
+        >
+          <span className="text-[#111319] block">
+            Better tools
+          </span>
+          <span className="block mt-1 sm:mt-1.5 text-[#5B6376]">
+            are just a click away.
+          </span>
+        </h2>
+
+        {/* 3. Description */}
+        <p className="mt-4 sm:mt-5 text-[15px] sm:text-[16px] text-[#475569] max-w-2xl mx-auto leading-relaxed font-normal">
+          Discover thoughtfully built Shopify applications that help you simplify store operations, create better customer experiences, and unlock new opportunities for growth. Find the right tools to move your business forward.
+        </p>
+
+        {/* 4. Primary CTA Button */}
+        <div className="mt-8 flex items-center justify-center">
+          <Link
+            href="/apps"
+            className="inline-flex items-center gap-2 bg-[#0B1120] hover:bg-black text-white text-[14px] font-medium px-6 py-3 rounded-[8px] shadow-xs hover:shadow transition-all hover:-translate-y-0.5 select-none"
+          >
+            <span>Explore Our Apps</span>
+            <ArrowRight className="w-4 h-4" />
+          </Link>
+        </div>
+
+        {/* 5. Supporting Text */}
+        <p className="mt-4 text-[13px] text-slate-500 font-normal max-w-lg mx-auto">
+          Made for merchants who want to spend less time managing tools and more time growing their business.
+        </p>
       </div>
     </section>
   );
