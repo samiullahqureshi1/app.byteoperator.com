@@ -341,10 +341,10 @@ export default function SupportPage() {
                         setOpenFaq(0);
                       }}
                       className={cn(
-                        "px-3 py-1.5 rounded-[6px] text-xs font-medium transition-all cursor-pointer outline-none select-none",
+                        "px-3.5 py-1.5 rounded-[6px] text-xs font-medium transition-all duration-150 cursor-pointer outline-none select-none hover:-translate-y-0.5",
                         selectedCategory === cat
-                          ? "bg-[#0B1120] text-white shadow-2xs"
-                          : "bg-white text-slate-700 hover:bg-slate-50 border border-[#E2E6EB]"
+                          ? "bg-[#0B1120] text-white shadow-2xs hover:bg-black"
+                          : "bg-white text-slate-700 hover:bg-slate-50 border border-[#E2E6EB] hover:border-slate-400 hover:shadow-2xs"
                       )}
                     >
                       {cat}
@@ -363,46 +363,59 @@ export default function SupportPage() {
                 </p>
                 <a
                   href={`mailto:${siteConfig.contact.supportEmail}?subject=Merchant Question - ByteOperator Apps`}
-                  className="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-700 hover:text-emerald-800 transition-colors"
+                  className="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-700 hover:text-emerald-800 group transition-colors"
                 >
                   <span>Ask a question via email</span>
-                  <ArrowRight className="w-3.5 h-3.5" />
+                  <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform duration-200" />
                 </a>
               </div>
             </div>
 
-            {/* Right Column: Sleek Unboxed Accordion List */}
-            <div className="lg:col-span-7 divide-y divide-[#E2E6EB]/80 border-y border-[#E2E6EB]/80">
+            {/* Right Column: Sleek Interactive Accordion List with Hover Micro-Interactions */}
+            <div className="lg:col-span-7 space-y-2.5">
               {filteredFaqs.map((faq, index) => {
                 const isOpen = openFaq === index;
                 return (
-                  <div key={index} className="py-5 transition-colors">
+                  <div
+                    key={index}
+                    className={cn(
+                      "group rounded-[14px] p-4 sm:p-5 border transition-all duration-200 cursor-pointer",
+                      isOpen
+                        ? "bg-white border-[#E2E6EB] shadow-xs"
+                        : "bg-white/50 hover:bg-white border-transparent hover:border-[#E2E6EB] hover:shadow-[0_4px_24px_rgba(0,0,0,0.03)] hover:-translate-y-0.5"
+                    )}
+                    onClick={() => setOpenFaq(isOpen ? null : index)}
+                  >
                     <button
                       type="button"
-                      onClick={() => setOpenFaq(isOpen ? null : index)}
-                      className="w-full text-left flex items-start justify-between gap-4 group cursor-pointer outline-none select-none"
+                      className="w-full text-left flex items-start justify-between gap-4 outline-none select-none cursor-pointer"
                       aria-expanded={isOpen}
                     >
                       <div className="space-y-1 pr-2">
-                        <span className="text-[11px] font-mono font-semibold uppercase tracking-wider text-slate-400 block">
+                        <span className="text-[11px] font-mono font-semibold uppercase tracking-wider text-slate-400 group-hover:text-emerald-700 transition-colors block">
                           {faq.category}
                         </span>
-                        <h3 className="font-[600] text-slate-900 text-[15px] sm:text-[16px] group-hover:text-black transition-colors leading-snug">
+                        <h3 className="font-[600] text-slate-900 text-[15px] sm:text-[16px] group-hover:text-black group-hover:translate-x-0.5 transition-all duration-200 leading-snug">
                           {faq.q}
                         </h3>
                       </div>
-                      <div className="w-7 h-7 rounded-full bg-white border border-[#E2E6EB] group-hover:border-slate-400 flex items-center justify-center shrink-0 mt-1 shadow-2xs transition-colors">
-                        <ChevronDown
-                          className={cn(
-                            "w-3.5 h-3.5 text-slate-500 transition-transform duration-200",
-                            isOpen && "transform rotate-180 text-[#111319]"
-                          )}
-                        />
+                      <div
+                        className={cn(
+                          "w-8 h-8 rounded-full border flex items-center justify-center shrink-0 mt-0.5 transition-all duration-200",
+                          isOpen
+                            ? "bg-[#0B1120] text-white border-[#0B1120] shadow-xs rotate-180"
+                            : "bg-white text-slate-500 border-[#E2E6EB] group-hover:border-slate-400 group-hover:scale-105 group-hover:shadow-2xs"
+                        )}
+                      >
+                        <ChevronDown className="w-3.5 h-3.5 transition-transform duration-200" />
                       </div>
                     </button>
 
                     {isOpen && (
-                      <div className="mt-3 text-[14px] sm:text-[15px] text-[#5B6376] leading-relaxed pr-6 animate-in fade-in duration-150">
+                      <div
+                        onClick={(e) => e.stopPropagation()}
+                        className="mt-3.5 pt-3.5 text-[14px] sm:text-[15px] text-[#5B6376] leading-relaxed pr-6 border-t border-[#F1F3F6] animate-in fade-in duration-150"
+                      >
                         {faq.a}
                       </div>
                     )}
