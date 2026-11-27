@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 
 export default function TermsPage() {
   return (
-    <div className="py-12 sm:py-20 bg-white">
+    <div className="py-12 sm:py-20 bg-[#F7F8FA]">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
         <div>
           <span className="text-xs font-semibold tracking-wider text-blue-600 uppercase">

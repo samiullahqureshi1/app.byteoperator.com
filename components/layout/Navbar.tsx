@@ -134,8 +134,8 @@ export function Navbar() {
     <>
       <header
         className={cn(
-          "sticky top-0 z-40 w-full bg-white transition-all duration-200 border-b border-slate-200/80",
-          isScrolled ? "shadow-2xs" : ""
+          "sticky top-0 z-40 w-full bg-[#F7F8FA] transition-all duration-200 border-b border-slate-200/80",
+          isScrolled ? "bg-[#F7F8FA]/95 backdrop-blur-md shadow-2xs" : ""
         )}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -166,7 +166,7 @@ export function Navbar() {
 
             {/* 2. Center-Left: Segmented Navigation Pill (Exact SaaSFrame Style) */}
             <div className="hidden lg:flex items-center">
-              <nav className="flex items-center bg-slate-100/80 border border-slate-200/70 p-1 rounded-xl text-xs font-semibold text-slate-700">
+              <nav className="flex items-center bg-[#eaecef]/80 border border-slate-200 p-1 rounded-xl text-xs font-semibold text-slate-700">
                 {/* Apps Dropdown */}
                 <div className="relative" ref={appsDropdownRef}>
                   <button
@@ -334,7 +334,7 @@ export function Navbar() {
               <button
                 type="button"
                 onClick={() => setSearchModalOpen(true)}
-                className="w-full h-10 px-3.5 rounded-xl border border-slate-200/90 bg-slate-50/70 hover:bg-white hover:border-slate-300 text-slate-400 hover:text-slate-600 transition-all flex items-center justify-between text-xs cursor-pointer shadow-2xs group"
+                className="w-full h-10 px-3.5 rounded-xl border border-slate-200 bg-white/90 hover:bg-white hover:border-slate-300 text-slate-400 hover:text-slate-600 transition-all flex items-center justify-between text-xs cursor-pointer shadow-2xs group"
               >
                 <div className="flex items-center gap-2">
                   <Search className="w-3.5 h-3.5 text-slate-400 group-hover:text-slate-600 transition-colors" />
@@ -401,7 +401,7 @@ export function Navbar() {
 
         {/* Mobile Navigation Drawer */}
         {mobileMenuOpen && (
-          <div className="lg:hidden border-t border-slate-200 bg-white px-4 pt-3 pb-6 space-y-4">
+          <div className="lg:hidden border-t border-slate-200 bg-[#F7F8FA] px-4 pt-3 pb-6 space-y-4">
             <div className="space-y-1">
               <Link
                 href="/"

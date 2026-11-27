@@ -63,7 +63,7 @@ export default function SaleLoopPage() {
   };
 
   return (
-    <div className="py-12 sm:py-20 bg-white">
+    <div className="py-12 sm:py-20 bg-[#F7F8FA]">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(appJsonLd) }}

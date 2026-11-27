@@ -5,7 +5,7 @@ import { ArrowRight, Layers } from "lucide-react";
 
 export function CTASection() {
   return (
-    <section className="py-20 sm:py-28 bg-white border-t border-slate-100 relative">
+    <section className="py-20 sm:py-28 bg-[#F7F8FA] border-t border-slate-200/80 relative">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <div className="p-10 sm:p-16 rounded-3xl bg-gradient-to-b from-slate-50 to-white border border-slate-200/90 shadow-xs relative overflow-hidden">
           <div className="w-12 h-12 rounded-xl bg-blue-600 text-white flex items-center justify-center mx-auto mb-6 shadow-xs">

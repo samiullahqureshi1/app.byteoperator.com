@@ -4,9 +4,9 @@
 @source "../data/**/*.{js,ts,jsx,tsx,mdx}";
 
 :root {
-  --background: #ffffff;
+  --background: #F7F8FA;
   --foreground: #0f172a;
-  --muted: #f8fafc;
+  --muted: #f1f3f6;
   --muted-foreground: #64748b;
   --border: #e2e8f0;
   --primary: #2563eb;

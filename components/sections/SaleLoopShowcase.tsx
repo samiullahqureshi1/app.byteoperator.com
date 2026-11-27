@@ -19,7 +19,7 @@ interface SaleLoopShowcaseProps {
 
 export function SaleLoopShowcase({ app }: SaleLoopShowcaseProps) {
   return (
-    <section className="py-16 sm:py-24 bg-gradient-to-b from-white via-slate-50/60 to-white relative">
+    <section className="py-16 sm:py-24 bg-[#F7F8FA] border-t border-slate-200/80 relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="max-w-3xl mx-auto text-center space-y-4 mb-16">

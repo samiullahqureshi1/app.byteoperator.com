@@ -4,7 +4,7 @@ import { AppCard } from "@/components/sections/AppCard";
 
 export function FeaturedAppsSection() {
   return (
-    <section id="apps" className="py-20 sm:py-28 bg-slate-50/50 border-t border-slate-100">
+    <section id="apps" className="py-20 sm:py-28 bg-[#F7F8FA] border-t border-slate-200/80">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="max-w-3xl mx-auto text-center space-y-4 mb-16">

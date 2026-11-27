@@ -5,7 +5,7 @@ import { ArrowRight, ArrowUpRight, CheckCircle2 } from "lucide-react";
 
 export function HeroSection() {
   return (
-    <section className="relative overflow-hidden pt-12 pb-20 md:pt-20 md:pb-32 bg-white">
+    <section className="relative overflow-hidden pt-12 pb-20 md:pt-20 md:pb-32 bg-[#F7F8FA]">
       {/* Background Subtle SaaS Grid and Radial Glow */}
       <div className="absolute inset-0 bg-grid-pattern opacity-40 pointer-events-none" />
       <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-7xl h-96 radial-glow pointer-events-none" />
