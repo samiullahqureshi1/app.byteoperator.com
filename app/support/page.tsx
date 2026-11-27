@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
+import Link from "next/link";
 import { siteConfig } from "@/data/siteConfig";
 import { appsData } from "@/data/apps";
 import {
@@ -10,6 +11,9 @@ import {
   ExternalLink,
   ShieldCheck,
   Clock,
+  ArrowRight,
+  Check,
+  Zap,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 
@@ -24,11 +28,11 @@ const faqs = [
   },
   {
     q: "Will your apps slow down my Shopify store's loading speed?",
-    a: "No. All ByteOperator Apps are engineered using Shopify's native Theme App Extensions and Checkout Extensibility. This guarantees that scripts load asynchronously without blocking your primary storefront rendering or hurting your Core Web Vitals score.",
+    a: "No. All ByteOperator Apps are engineered using Shopify's native Theme App Extensions and Checkout Extensibility. Calculations execute server-side via Shopify Functions without blocking primary storefront rendering or dragging down Core Web Vitals scores.",
   },
   {
     q: "How do I get technical assistance or report an issue?",
-    a: `You can reach our dedicated technical support team directly by emailing ${siteConfig.contact.supportEmail}. Our engineers review all inquiries and typically respond within 24 business hours.`,
+    a: `You can reach our dedicated technical support team directly by emailing ${siteConfig.contact.supportEmail}. Our software engineers review all inquiries and typically respond within 24 business hours.`,
   },
   {
     q: "Are your apps compatible with Online Store 2.0 themes?",
@@ -45,113 +49,147 @@ export default function SupportPage() {
   const [selectedProduct, setSelectedProduct] = useState<string>("saleloop");
 
   return (
-    <div className="py-12 sm:py-20 bg-[#F7F8FA]">
-      <div className="w-full px-6 sm:px-10 lg:px-16 xl:px-20">
-        {/* Header */}
-        <div className="max-w-3xl mb-16">
-          <div className="inline-flex items-center gap-2 mb-3">
-            <span className="w-2 h-2 rounded-full bg-blue-600"></span>
-            <span className="text-xs font-semibold tracking-wider text-blue-600 uppercase">
-              Support Center
-            </span>
+    <div className="relative overflow-hidden py-12 sm:py-16 md:py-20 bg-[#F7F8FA]">
+      {/* Background dot coordinate pattern */}
+      <div className="absolute inset-0 bg-dot-pattern opacity-40 pointer-events-none" />
+
+      <div className="relative w-full px-6 sm:px-10 lg:px-16 xl:px-20">
+        {/* =========================================================================
+            1. PAGE HERO HEADER
+           ========================================================================= */}
+        <div className="max-w-3xl mb-12 sm:mb-16">
+          {/* Eyebrow Badge */}
+          <div className="inline-flex items-center gap-2 mb-4">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-[8px] bg-white border border-[#E2E6EB] shadow-2xs hover:border-slate-300 transition-colors">
+              <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
+              <span className="text-[12px] sm:text-[13px] font-medium text-slate-700 tracking-wide uppercase">
+                SUPPORT & ASSISTANCE
+              </span>
+            </div>
           </div>
-          <h1 className="text-4xl sm:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight">
-            How can we help you?
+
+          {/* Heading */}
+          <h1
+            style={{
+              fontFamily:
+                '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
+            }}
+            className="text-4xl sm:text-5xl lg:text-[58px] font-[600] tracking-[-0.03em] leading-[1.1] select-none"
+          >
+            <span className="text-[#111319] block">Helpful support delivered</span>
+            <span className="block mt-1 sm:mt-1.5 text-[#5B6376]">
+              directly by our software engineers.
+            </span>
           </h1>
-          <p className="mt-4 text-base sm:text-lg text-slate-600 leading-relaxed">
-            Find quick answers about our Shopify apps, review status, setup guides, and direct ways to contact our engineering team.
+
+          {/* Description */}
+          <p className="mt-4 sm:mt-5 text-[15px] sm:text-[16px] text-[#475569] max-w-2xl leading-relaxed font-normal">
+            Find quick answers about our Shopify applications, review status, setup resources, or reach our technical team directly at{" "}
+            <a
+              href={`mailto:${siteConfig.contact.supportEmail}`}
+              className="font-medium text-[#111319] underline underline-offset-2 hover:text-emerald-700 transition-colors"
+            >
+              {siteConfig.contact.supportEmail}
+            </a>
+            .
           </p>
         </div>
 
-        {/* Product Selection & Direct Contact Cards */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16">
-          {/* Card 1: Direct Email Support */}
-          <div className="p-6 rounded-2xl border border-slate-200/90 bg-slate-50/60 flex flex-col justify-between space-y-4">
-            <div>
-              <div className="w-10 h-10 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center mb-4">
+        {/* =========================================================================
+            2. THREE SUPPORT CHANNELS (UNBOXED 3-COLUMN PILLARS)
+           ========================================================================= */}
+        <section className="py-10 border-t border-[#E2E6EB]/80">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-12">
+            {/* Channel 1: Direct Email Support */}
+            <div className="space-y-3">
+              <div className="w-10 h-10 rounded-[10px] bg-emerald-50 text-emerald-700 flex items-center justify-center">
                 <Mail className="w-5 h-5" />
               </div>
-              <h3 className="text-lg font-bold text-slate-900">
+              <h3 className="text-base font-[600] text-[#111319]">
                 Email Engineering Support
               </h3>
-              <p className="text-xs text-slate-600 mt-1 leading-relaxed">
-                Direct email communication with the developers of ByteOperator Apps.
+              <p className="text-[14px] text-[#5B6376] leading-relaxed">
+                Direct email communication with the developers of ByteOperator Apps. We review all inquiries and respond within 24 business hours.
               </p>
+              <div className="pt-1">
+                <a
+                  href={`mailto:${siteConfig.contact.supportEmail}?subject=Support Request - ByteOperator Apps`}
+                  className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-800 hover:text-black bg-white border border-[#E2E6EB] hover:border-slate-300 px-3.5 py-2 rounded-[6px] shadow-2xs transition-colors"
+                >
+                  <span>{siteConfig.contact.supportEmail}</span>
+                  <ExternalLink className="w-3 h-3 text-slate-400" />
+                </a>
+              </div>
             </div>
-            <div className="pt-2">
-              <a
-                href={`mailto:${siteConfig.contact.supportEmail}?subject=Support Request - ByteOperator Apps`}
-                className="inline-flex items-center gap-1.5 text-xs font-semibold text-blue-600 hover:text-blue-700 bg-white border border-slate-200 px-3.5 py-2 rounded-lg shadow-2xs hover:border-slate-300 transition-colors"
-              >
-                <span>{siteConfig.contact.supportEmail}</span>
-                <ExternalLink className="w-3 h-3" />
-              </a>
-            </div>
-          </div>
 
-          {/* Card 2: SaleLoop Dedicated Hub */}
-          <div className="p-6 rounded-2xl border border-slate-200/90 bg-slate-50/60 flex flex-col justify-between space-y-4">
-            <div>
-              <div className="w-10 h-10 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center mb-4">
+            {/* Channel 2: Dedicated Product Hub */}
+            <div className="space-y-3">
+              <div className="w-10 h-10 rounded-[10px] bg-indigo-50 text-indigo-700 flex items-center justify-center">
                 <Layers className="w-5 h-5" />
               </div>
-              <h3 className="text-lg font-bold text-slate-900">
-                SaleLoop Product Site
+              <h3 className="text-base font-[600] text-[#111319]">
+                SaleLoop Dedicated Hub
               </h3>
-              <p className="text-xs text-slate-600 mt-1 leading-relaxed">
-                Documentation, live storefront demonstrations, and setup resources.
+              <p className="text-[14px] text-[#5B6376] leading-relaxed">
+                Access product documentation, interactive storefront demos, video walkthroughs, and development-store guides.
               </p>
-            </div>
-            <div className="pt-2">
-              <a
-                href={siteConfig.links.saleLoopSite}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 text-xs font-semibold text-indigo-600 hover:text-indigo-700 bg-white border border-slate-200 px-3.5 py-2 rounded-lg shadow-2xs hover:border-slate-300 transition-colors"
-              >
-                <span>Visit saleloop.byteoperator.com</span>
-                <ExternalLink className="w-3 h-3" />
-              </a>
-            </div>
-          </div>
-
-          {/* Card 3: Response Expectation */}
-          <div className="p-6 rounded-2xl border border-slate-200/90 bg-slate-50/60 flex flex-col justify-between space-y-4">
-            <div>
-              <div className="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center mb-4">
-                <Clock className="w-5 h-5" />
+              <div className="pt-1">
+                <a
+                  href={siteConfig.links.saleLoopSite}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-800 hover:text-black bg-white border border-[#E2E6EB] hover:border-slate-300 px-3.5 py-2 rounded-[6px] shadow-2xs transition-colors"
+                >
+                  <span>saleloop.byteoperator.com</span>
+                  <ExternalLink className="w-3 h-3 text-slate-400" />
+                </a>
               </div>
-              <h3 className="text-lg font-bold text-slate-900">
-                Merchant-First SLA
-              </h3>
-              <p className="text-xs text-slate-600 mt-1 leading-relaxed">
-                Responses typically delivered within 24 business hours directly from software engineers.
-              </p>
             </div>
-            <div className="pt-2 text-xs text-emerald-700 font-medium flex items-center gap-1.5">
-              <ShieldCheck className="w-4 h-4 text-emerald-600" />
-              <span>Dedicated Merchant Support</span>
+
+            {/* Channel 3: Free Development Store Testing */}
+            <div className="space-y-3">
+              <div className="w-10 h-10 rounded-[10px] bg-slate-100 text-slate-700 flex items-center justify-center">
+                <ShieldCheck className="w-5 h-5" />
+              </div>
+              <h3 className="text-base font-[600] text-[#111319]">
+                Partner & Dev Store Testing
+              </h3>
+              <p className="text-[14px] text-[#5B6376] leading-relaxed">
+                All applications are 100% free to test, configure, and evaluate on Shopify partner and development stores before publishing live.
+              </p>
+              <div className="pt-1 text-xs text-emerald-700 font-medium flex items-center gap-1.5">
+                <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
+                <span>Zero Billing on Dev Stores</span>
+              </div>
             </div>
           </div>
-        </div>
+        </section>
 
-        {/* Product Selection Tab Bar */}
-        <div className="mb-8 p-4 rounded-2xl bg-white border border-slate-200 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
-          <div className="flex items-center gap-2">
-            <span className="text-xs font-semibold text-slate-500 uppercase tracking-wider">
-              Select Product:
-            </span>
-            <div className="flex gap-2">
+        {/* =========================================================================
+            3. PRODUCT STATUS & SELECTION
+           ========================================================================= */}
+        <section className="py-10 border-t border-[#E2E6EB]/80">
+          <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 mb-8">
+            <div>
+              <span className="text-xs font-mono font-semibold tracking-wider text-slate-500 uppercase block mb-1">
+                APPLICATION DIRECTORY
+              </span>
+              <h2 className="text-xl sm:text-2xl font-[600] text-[#111319]">
+                Select a product for specific help
+              </h2>
+            </div>
+
+            <div className="flex flex-wrap gap-2">
               {appsData.map((app) => (
                 <button
                   key={app.id}
                   type="button"
                   onClick={() => setSelectedProduct(app.id)}
                   className={cn(
-                    "px-3 py-1.5 rounded-lg text-xs font-semibold transition-all cursor-pointer",
+                    "px-3.5 py-1.5 rounded-[6px] text-xs font-semibold transition-all cursor-pointer outline-none select-none",
                     selectedProduct === app.id
-                      ? "bg-blue-600 text-white shadow-xs"
-                      : "bg-slate-100 text-slate-700 hover:bg-slate-200"
+                      ? "bg-[#0B1120] text-white shadow-xs"
+                      : "bg-white text-slate-700 hover:bg-slate-50 border border-[#E2E6EB]"
                   )}
                 >
                   {app.name}
@@ -160,52 +198,121 @@ export default function SupportPage() {
             </div>
           </div>
 
-          <span className="text-xs text-slate-500">
-            Selected product:{" "}
-            <strong className="text-slate-800">
-              {appsData.find((a) => a.id === selectedProduct)?.name}
-            </strong>
-          </span>
-        </div>
+          {/* Selected Product Overview (Unboxed) */}
+          {selectedProduct === "saleloop" && (
+            <div className="space-y-3">
+              <div className="flex flex-wrap items-center gap-3">
+                <span className="text-sm font-[600] text-slate-900">
+                  SaleLoop — Quantity Discounts & Subscriptions
+                </span>
+                <span className="text-xs font-medium text-amber-800 bg-amber-50 border border-amber-200/80 px-2.5 py-0.5 rounded-[4px] inline-flex items-center gap-1.5">
+                  <Clock className="w-3.5 h-3.5 text-amber-600" />
+                  Submitted for Shopify App Store Review
+                </span>
+              </div>
+              <p className="text-[14px] text-[#5B6376] leading-relaxed max-w-3xl">
+                SaleLoop combines quantity discount campaign breaks with native Subscribe & Save recurring orders. Tested with automated regression suites across Online Store 2.0 themes.
+              </p>
+              <div className="pt-2 flex flex-wrap gap-4 text-xs font-semibold">
+                <Link
+                  href="/apps/saleloop"
+                  className="text-emerald-700 hover:text-emerald-800 flex items-center gap-1"
+                >
+                  <span>View Case Study</span>
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </Link>
+                <a
+                  href="https://saleloop.byteoperator.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-slate-600 hover:text-black flex items-center gap-1"
+                >
+                  <span>SaleLoop Documentation</span>
+                  <ExternalLink className="w-3.5 h-3.5" />
+                </a>
+              </div>
+            </div>
+          )}
 
-        {/* FAQ Section with interactive accordion */}
-        <div className="max-w-4xl pt-8 border-t border-slate-100">
-          <div className="mb-8">
-            <h2 className="text-2xl font-bold text-slate-900 tracking-tight">
-              Frequently Asked Questions
+          {selectedProduct === "bundles" && (
+            <div className="space-y-2">
+              <div className="flex items-center gap-3">
+                <span className="text-sm font-[600] text-slate-900">
+                  Checkout Enhancements & Bundles
+                </span>
+                <span className="text-xs font-medium text-slate-600 bg-slate-100 px-2 py-0.5 rounded-[4px] border border-slate-200">
+                  In Engineering
+                </span>
+              </div>
+              <p className="text-[14px] text-[#5B6376] leading-relaxed max-w-3xl">
+                Currently under active development. Designed for post-purchase upsell blocks and dynamic product bundling via Shopify Functions.
+              </p>
+            </div>
+          )}
+
+          {selectedProduct === "merchant-assistant" && (
+            <div className="space-y-2">
+              <div className="flex items-center gap-3">
+                <span className="text-sm font-[600] text-slate-900">
+                  Merchant Operations Assistant
+                </span>
+                <span className="text-xs font-medium text-slate-600 bg-slate-100 px-2 py-0.5 rounded-[4px] border border-slate-200">
+                  In Planning
+                </span>
+              </div>
+              <p className="text-[14px] text-[#5B6376] leading-relaxed max-w-3xl">
+                Currently in architectural design. Focused on automated inventory reordering alerts and low-stock back-in-stock notifications.
+              </p>
+            </div>
+          )}
+        </section>
+
+        {/* =========================================================================
+            4. FREQUENTLY ASKED QUESTIONS (ACCORDION)
+           ========================================================================= */}
+        <section className="py-14 sm:py-20 border-t border-[#E2E6EB]/80">
+          <div className="max-w-3xl mb-10">
+            <span className="text-xs font-mono font-semibold tracking-wider text-slate-500 uppercase block mb-2">
+              FREQUENTLY ASKED QUESTIONS
+            </span>
+            <h2
+              style={{
+                fontFamily:
+                  '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
+              }}
+              className="text-2xl sm:text-4xl font-[600] text-[#111319] tracking-[-0.02em] leading-tight"
+            >
+              Common questions from Shopify merchants.
             </h2>
-            <p className="text-xs sm:text-sm text-slate-500 mt-1">
-              Common questions from Shopify merchants regarding installation, pricing, and themes.
-            </p>
           </div>
 
-          <div className="space-y-3">
+          <div className="max-w-4xl space-y-3">
             {faqs.map((faq, index) => {
               const isOpen = openFaq === index;
               return (
                 <div
                   key={index}
-                  className="border border-slate-200/80 rounded-xl overflow-hidden transition-colors"
+                  className="border border-[#E2E6EB] rounded-[12px] overflow-hidden bg-white shadow-2xs transition-colors"
                 >
                   <button
                     type="button"
                     onClick={() => setOpenFaq(isOpen ? null : index)}
-                    className="w-full text-left px-5 py-4 flex items-center justify-between gap-4 bg-white hover:bg-slate-50/60 transition-colors cursor-pointer"
+                    className="w-full text-left px-5 py-4 flex items-center justify-between gap-4 hover:bg-[#FAFBFC] transition-colors cursor-pointer outline-none select-none"
                     aria-expanded={isOpen}
                   >
-                    <span className="font-semibold text-slate-900 text-sm sm:text-base">
+                    <span className="font-[600] text-slate-900 text-[14px] sm:text-[15px]">
                       {faq.q}
                     </span>
                     <ChevronDown
                       className={cn(
                         "w-4 h-4 text-slate-400 shrink-0 transition-transform duration-200",
-                        isOpen && "transform rotate-180 text-blue-600"
+                        isOpen && "transform rotate-180 text-slate-900"
                       )}
                     />
                   </button>
 
                   {isOpen && (
-                    <div className="px-5 pb-5 pt-1 text-xs sm:text-sm text-slate-600 leading-relaxed bg-white border-t border-slate-100">
+                    <div className="px-5 pb-5 pt-1 text-[14px] text-[#5B6376] leading-relaxed border-t border-[#F1F3F6]">
                       {faq.a}
                     </div>
                   )}
@@ -213,24 +320,55 @@ export default function SupportPage() {
               );
             })}
           </div>
-        </div>
+        </section>
 
-        {/* Contact CTA */}
-        <div className="mt-16 p-8 rounded-2xl bg-slate-900 text-white text-center max-w-4xl mx-auto space-y-4">
-          <h3 className="text-xl sm:text-2xl font-bold">
-            Still have questions or need assistance?
-          </h3>
-          <p className="text-xs sm:text-sm text-slate-300 max-w-lg mx-auto">
-            Our team is happy to assist with development store setups, feature inquiries, or compatibility reviews.
-          </p>
-          <div className="pt-2">
-            <a
-              href={`mailto:${siteConfig.contact.supportEmail}?subject=General Inquiry - ByteOperator Apps`}
-              className="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold px-5 py-2.5 rounded-lg shadow-xs transition-colors"
+        {/* =========================================================================
+            5. CLOSING CTA BANNER (LIGHT THEME MATCHING HOMEPAGE)
+           ========================================================================= */}
+        <div className="mt-8 rounded-[20px] bg-white border border-[#E2E6EB] p-8 sm:p-14 text-center shadow-[0_4px_30px_rgba(0,0,0,0.03)]">
+          <div className="max-w-2xl mx-auto space-y-4">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-[6px] bg-[#F7F8FA] border border-[#E2E6EB] text-xs font-semibold uppercase tracking-wider text-slate-600">
+              Need Direct Assistance?
+            </div>
+            <h2
+              style={{
+                fontFamily:
+                  '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
+              }}
+              className="text-3xl sm:text-4xl font-[600] text-[#111319] tracking-[-0.02em]"
             >
-              <Mail className="w-4 h-4" />
-              <span>Contact {siteConfig.contact.supportEmail}</span>
-            </a>
+              Our software engineers are here to help.
+            </h2>
+            <p className="text-[15px] text-[#475569] leading-relaxed">
+              Whether you have technical questions about Shopify checkout extensibility, dev store setups, or feature inquiries, reach out directly.
+            </p>
+
+            <div className="pt-4 flex flex-wrap items-center justify-center gap-3">
+              <a
+                href={`mailto:${siteConfig.contact.supportEmail}?subject=Support Inquiry - ByteOperator Apps`}
+                className="inline-flex items-center gap-2 bg-[#0B1120] hover:bg-black text-white text-[14px] font-medium px-6 py-3 rounded-[8px] shadow-xs hover:shadow-lg transition-all hover:-translate-y-0.5 select-none"
+              >
+                <Mail className="w-4 h-4" />
+                <span>Contact {siteConfig.contact.supportEmail}</span>
+              </a>
+
+              <a
+                href="https://saleloop.byteoperator.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 bg-white hover:bg-slate-50 border border-[#E2E6EB] hover:border-slate-300 text-slate-700 text-[14px] font-medium px-5 py-3 rounded-[8px] shadow-2xs transition-colors"
+              >
+                <span>SaleLoop Product Site</span>
+                <ExternalLink className="w-4 h-4 text-slate-400" />
+              </a>
+
+              <Link
+                href="/solutions"
+                className="inline-flex items-center gap-1.5 bg-white hover:bg-slate-50 border border-[#E2E6EB] hover:border-slate-300 text-slate-700 text-[14px] font-medium px-5 py-3 rounded-[8px] shadow-2xs transition-colors"
+              >
+                <span>View Solutions</span>
+              </Link>
+            </div>
           </div>
         </div>
       </div>
