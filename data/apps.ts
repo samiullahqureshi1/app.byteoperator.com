@@ -56,20 +56,20 @@ export const appsData: SoftwareApp[] = [
     badge: "Featured App",
     tagline: "Quantity Breaks, Volume Discounts & Subscribe & Save",
     shortDescription:
-      "Increase order value and encourage repeat purchases with quantity discounts and subscriptions in one simple app.",
+      "Increase order value with quantity discounts and encourage repeat purchases with flexible subscriptions—all from one Shopify app.",
     description:
       "SaleLoop combines two essential revenue-generating mechanisms for Shopify merchants: tiered volume discounts that incentivize higher order quantities, and seamless recurring subscriptions that drive predictable monthly recurring revenue.",
     platform: "Shopify",
-    category: "Ecommerce Conversion & Subscriptions",
+    category: "Quantity Discounts & Subscriptions",
     status: "in_review",
-    statusText: "Submitted for Shopify App Store Review",
+    statusText: "Coming Soon — Under Shopify Review",
     productWebsite: "https://saleloop.byteoperator.com",
     keyFeatures: [
-      "Percentage & fixed-amount quantity discounts",
-      "Tiered volume pricing table widgets",
-      "Subscribe & Save recurring purchase options",
+      "Quantity Breaks & Volume Discounts",
+      "Subscribe & Save Subscriptions",
+      "Tiered pricing tables & widgets",
       "Automatic discounts at Shopify Checkout",
-      "Customer subscription management portal",
+      "Self-service customer subscription management",
       "Skip, pause, resume & cancel controls",
     ],
     detailedFeatures: [
