@@ -15,18 +15,15 @@ export function Footer() {
           <div className="md:col-span-2 space-y-4">
             <Link
               href="/"
-              className="inline-flex items-center gap-2 group focus-visible:outline-none"
+              className="inline-flex items-center group focus-visible:outline-none"
             >
               <Image
-                src="/images/byteoperator-logo.png"
-                alt="ByteOperator"
-                width={160}
-                height={28}
-                className="h-7 w-auto object-contain"
+                src="/images/byteoperator-apps-logo.png"
+                alt="ByteOperator Apps"
+                width={180}
+                height={36}
+                className="h-7 sm:h-8 w-auto object-contain"
               />
-              <span className="text-[10px] font-bold uppercase tracking-wider bg-blue-50 text-blue-600 border border-blue-200/60 px-2 py-0.5 rounded-md shadow-2xs">
-                Apps
-              </span>
             </Link>
             <p className="text-slate-600 text-sm max-w-sm leading-relaxed">
               {siteConfig.description}

@@ -64,23 +64,20 @@ export function Navbar() {
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16 gap-4">
-          {/* 1. Left: Official Brand Logo */}
-          <div className="flex items-center gap-6 shrink-0">
+          {/* 1. Left: Official Brand Logo with integrated 'apps' */}
+          <div className="flex items-center shrink-0">
             <Link
               href="/"
-              className="flex items-center gap-2 group focus-visible:outline-none"
+              className="flex items-center group focus-visible:outline-none"
             >
               <Image
-                src="/images/byteoperator-logo.png"
-                alt="ByteOperator"
-                width={170}
-                height={30}
-                className="h-7 sm:h-8 w-auto object-contain"
+                src="/images/byteoperator-apps-logo.png"
+                alt="ByteOperator Apps"
+                width={185}
+                height={38}
+                className="h-8 sm:h-9 w-auto object-contain"
                 priority
               />
-              <span className="text-[11px] font-bold uppercase tracking-wider bg-blue-50 text-blue-600 border border-blue-200/60 px-2 py-0.5 rounded-md shadow-2xs">
-                Apps
-              </span>
             </Link>
           </div>
 
