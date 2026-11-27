@@ -3,6 +3,7 @@ import { HeroSection } from "@/components/sections/HeroSection";
 import { FeaturedAppsSection } from "@/components/sections/FeaturedAppsSection";
 import { WhyChooseUs } from "@/components/sections/WhyChooseUs";
 import { HowItWorksSection } from "@/components/sections/HowItWorksSection";
+import { PhilosophySection } from "@/components/sections/PhilosophySection";
 
 export default function HomePage() {
   return (
@@ -18,6 +19,9 @@ export default function HomePage() {
 
       {/* Section 4: From Discovery to Growth, Made Simple */}
       <HowItWorksSection />
+
+      {/* Section 5: Thoughtfully Engineered Software for Modern Commerce */}
+      <PhilosophySection />
     </div>
   );
 }

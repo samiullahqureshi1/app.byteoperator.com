@@ -1,53 +1,102 @@
+"use client";
+
 import React from "react";
-import { philosophyPoints } from "@/data/apps";
+import { Target, MousePointerClick, LayoutGrid } from "lucide-react";
 
 export function PhilosophySection() {
   return (
-    <section className="py-20 sm:py-28 bg-slate-950 text-white relative overflow-hidden">
-      {/* Subtle radial glow */}
-      <div className="absolute top-0 right-1/4 w-96 h-96 radial-glow-purple opacity-30 pointer-events-none" />
+    <section className="relative overflow-hidden pt-10 sm:pt-14 md:pt-16 pb-16 sm:pb-20 md:pb-24 bg-[#F7F8FA] border-t border-[#E2E6EB]/70">
+      {/* Subtle dot coordinate pattern matching the site */}
+      <div className="absolute inset-0 bg-dot-pattern opacity-40 pointer-events-none" />
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
-          {/* Left Editorial Copy */}
-          <div className="lg:col-span-6 space-y-6">
-            <span className="text-xs font-semibold tracking-wider text-blue-400 uppercase">
-              Our Product Philosophy
+      <div className="relative w-full px-6 sm:px-10 lg:px-16 xl:px-20">
+        {/* Main Philosophy Card Container (Exact Match to Uploaded Design) */}
+        <div className="rounded-[16px] bg-white border border-[#E2E6EB] p-8 sm:p-10 lg:p-12 shadow-[0_4px_24px_rgba(0,0,0,0.02)]">
+          {/* Top Section */}
+          <div className="max-w-4xl">
+            {/* Eyebrow */}
+            <span className="block text-[11px] sm:text-xs font-semibold uppercase tracking-wider text-slate-500 mb-3">
+              THOUGHTFULLY ENGINEERED SOFTWARE FOR MODERN COMMERCE
             </span>
-            <h2 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-white leading-tight">
-              Less Complexity. <br />
-              <span className="text-slate-400">More Possibilities.</span>
+
+            {/* Heading */}
+            <h2
+              style={{
+                fontFamily:
+                  '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
+              }}
+              className="text-2xl sm:text-3xl lg:text-4xl font-[600] text-[#111319] tracking-[-0.02em] leading-snug"
+            >
+              Great software should make business easier.
             </h2>
-            <p className="text-base sm:text-lg text-slate-300 leading-relaxed font-normal">
-              We believe great software should make business easier. Our products are designed to bring powerful ecommerce capabilities into intuitive, accessible experiences.
+
+            {/* Description */}
+            <p className="mt-4 text-[14px] sm:text-[15px] lg:text-[16px] text-[#475569] leading-relaxed font-normal">
+              At ByteOperator, we believe technology should simplify the way businesses operate, not make it more complicated. That&apos;s why we focus on building practical, thoughtfully designed ecommerce applications that solve real merchant challenges, remove unnecessary complexity, and help businesses create better experiences for their customers.
             </p>
-            <div className="pt-4 border-t border-slate-800 text-xs text-slate-400">
-              Developed by ByteOperator engineering with a focus on long-term sustainability and clean architecture.
-            </div>
           </div>
 
-          {/* Right Visual Breakdown */}
-          <div className="lg:col-span-6 space-y-4">
-            {philosophyPoints.map((point) => (
-              <div
-                key={point.number}
-                className="p-6 rounded-2xl bg-slate-900/80 border border-slate-800/80 hover:border-slate-700 transition-all"
-              >
-                <div className="flex items-start gap-4">
-                  <span className="font-mono text-sm font-semibold text-blue-400 px-2.5 py-1 rounded bg-blue-950/60 border border-blue-900/60">
-                    {point.number}
-                  </span>
-                  <div>
-                    <h3 className="text-base font-bold text-white mb-1.5">
-                      {point.title}
-                    </h3>
-                    <p className="text-sm text-slate-400 leading-relaxed">
-                      {point.description}
-                    </p>
-                  </div>
-                </div>
+          {/* Dividing Line */}
+          <div className="my-8 sm:my-10 border-t border-[#E2E6EB]" />
+
+          {/* Bottom 3-Column Grid */}
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 sm:gap-10">
+            {/* Column 1: Purpose First */}
+            <div>
+              <div className="mb-3 text-[#111319]">
+                <Target className="w-5 h-5 stroke-[1.8]" />
               </div>
-            ))}
+              <h3
+                style={{
+                  fontFamily:
+                    '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
+                }}
+                className="text-base sm:text-lg font-[600] text-[#111319] tracking-[-0.01em]"
+              >
+                Purpose First
+              </h3>
+              <p className="mt-1.5 text-xs sm:text-[13px] text-slate-500 leading-normal font-normal">
+                Every product starts with a real problem worth solving.
+              </p>
+            </div>
+
+            {/* Column 2: Designed for People */}
+            <div>
+              <div className="mb-3 text-[#111319]">
+                <MousePointerClick className="w-5 h-5 stroke-[1.8]" />
+              </div>
+              <h3
+                style={{
+                  fontFamily:
+                    '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
+                }}
+                className="text-base sm:text-lg font-[600] text-[#111319] tracking-[-0.01em]"
+              >
+                Designed for People
+              </h3>
+              <p className="mt-1.5 text-xs sm:text-[13px] text-slate-500 leading-normal font-normal">
+                Powerful capabilities, delivered through simple experiences.
+              </p>
+            </div>
+
+            {/* Column 3: Built to Evolve */}
+            <div>
+              <div className="mb-3 text-[#111319]">
+                <LayoutGrid className="w-5 h-5 stroke-[1.8]" />
+              </div>
+              <h3
+                style={{
+                  fontFamily:
+                    '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
+                }}
+                className="text-base sm:text-lg font-[600] text-[#111319] tracking-[-0.01em]"
+              >
+                Built to Evolve
+              </h3>
+              <p className="mt-1.5 text-xs sm:text-[13px] text-slate-500 leading-normal font-normal">
+                Flexible software that can grow alongside merchant needs.
+              </p>
+            </div>
           </div>
         </div>
       </div>
