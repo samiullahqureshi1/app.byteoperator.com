@@ -81,9 +81,9 @@ export function Navbar() {
             </Link>
           </div>
 
-          {/* 2. Center: Segmented Navigation Pill (SaaSFrame Style) */}
+          {/* 2. Center: Segmented Navigation Pill (Exact SaaSFrame Style) */}
           <div className="hidden lg:flex items-center">
-            <nav className="flex items-center bg-[#eaecef]/80 border border-slate-200 p-1 rounded-xl text-xs font-semibold text-slate-700">
+            <nav className="flex items-center gap-7 bg-[#EEF0F4] border border-[#E2E6EB] px-6 py-2.5 rounded-2xl text-[14px] font-semibold text-[#1e293b]">
               {/* Apps Dropdown */}
               <div className="relative" ref={appsDropdownRef}>
                 <button
@@ -92,25 +92,20 @@ export function Navbar() {
                     setAppsDropdownOpen(!appsDropdownOpen);
                     setSolutionsDropdownOpen(false);
                   }}
-                  className={cn(
-                    "px-3 py-1.5 rounded-lg flex items-center gap-1 hover:text-slate-950 transition-colors cursor-pointer",
-                    appsDropdownOpen
-                      ? "bg-white text-slate-950 shadow-2xs"
-                      : "hover:bg-white/60"
-                  )}
+                  className="flex items-center gap-1.5 hover:text-[#0f172a] transition-colors cursor-pointer select-none"
                 >
                   <span>Apps</span>
                   <ChevronDown
                     className={cn(
-                      "w-3.5 h-3.5 transition-transform duration-150 text-slate-500",
-                      appsDropdownOpen && "rotate-180 text-slate-800"
+                      "w-3.5 h-3.5 transition-transform duration-200 text-[#475569]",
+                      appsDropdownOpen && "rotate-180 text-[#0f172a]"
                     )}
                   />
                 </button>
 
                 {/* Dropdown Menu */}
                 {appsDropdownOpen && (
-                  <div className="absolute top-full left-0 mt-2 w-72 bg-white rounded-2xl border border-slate-200 shadow-lg p-2.5 z-50 animate-in fade-in zoom-in-95 duration-100">
+                  <div className="absolute top-full left-0 mt-3 w-72 bg-white rounded-2xl border border-slate-200/90 shadow-xl p-2.5 z-50 animate-in fade-in zoom-in-95 duration-150">
                     <div className="px-2.5 py-1.5 text-[11px] font-bold uppercase tracking-wider text-slate-400">
                       Current Applications
                     </div>
@@ -149,7 +144,7 @@ export function Navbar() {
                 )}
               </div>
 
-              {/* Features / Solutions Dropdown */}
+              {/* Solutions Dropdown */}
               <div className="relative" ref={solutionsDropdownRef}>
                 <button
                   type="button"
@@ -157,25 +152,20 @@ export function Navbar() {
                     setSolutionsDropdownOpen(!solutionsDropdownOpen);
                     setAppsDropdownOpen(false);
                   }}
-                  className={cn(
-                    "px-3 py-1.5 rounded-lg flex items-center gap-1 hover:text-slate-950 transition-colors cursor-pointer",
-                    solutionsDropdownOpen
-                      ? "bg-white text-slate-950 shadow-2xs"
-                      : "hover:bg-white/60"
-                  )}
+                  className="flex items-center gap-1.5 hover:text-[#0f172a] transition-colors cursor-pointer select-none"
                 >
                   <span>Solutions</span>
                   <ChevronDown
                     className={cn(
-                      "w-3.5 h-3.5 transition-transform duration-150 text-slate-500",
-                      solutionsDropdownOpen && "rotate-180 text-slate-800"
+                      "w-3.5 h-3.5 transition-transform duration-200 text-[#475569]",
+                      solutionsDropdownOpen && "rotate-180 text-[#0f172a]"
                     )}
                   />
                 </button>
 
                 {/* Solutions Dropdown Menu */}
                 {solutionsDropdownOpen && (
-                  <div className="absolute top-full left-0 mt-2 w-80 bg-white rounded-2xl border border-slate-200 shadow-lg p-2.5 z-50 animate-in fade-in zoom-in-95 duration-100">
+                  <div className="absolute top-full left-0 mt-3 w-80 bg-white rounded-2xl border border-slate-200/90 shadow-xl p-2.5 z-50 animate-in fade-in zoom-in-95 duration-150">
                     <div className="px-2.5 py-1.5 text-[11px] font-bold uppercase tracking-wider text-slate-400">
                       Ecommerce Capabilities
                     </div>
@@ -222,10 +212,8 @@ export function Navbar() {
               <Link
                 href="/about"
                 className={cn(
-                  "px-3 py-1.5 rounded-lg hover:text-slate-950 transition-colors",
-                  pathname === "/about"
-                    ? "bg-white text-slate-950 shadow-2xs"
-                    : "hover:bg-white/60"
+                  "hover:text-[#0f172a] transition-colors",
+                  pathname === "/about" ? "text-[#0f172a] font-bold" : ""
                 )}
               >
                 About
@@ -235,10 +223,8 @@ export function Navbar() {
               <Link
                 href="/support"
                 className={cn(
-                  "px-3 py-1.5 rounded-lg hover:text-slate-950 transition-colors",
-                  pathname === "/support"
-                    ? "bg-white text-slate-950 shadow-2xs"
-                    : "hover:bg-white/60"
+                  "hover:text-[#0f172a] transition-colors",
+                  pathname === "/support" ? "text-[#0f172a] font-bold" : ""
                 )}
               >
                 Support
