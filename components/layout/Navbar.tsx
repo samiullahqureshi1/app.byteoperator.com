@@ -92,13 +92,13 @@ export function Navbar() {
                     setAppsDropdownOpen(!appsDropdownOpen);
                     setSolutionsDropdownOpen(false);
                   }}
-                  className="flex items-center gap-1.5 hover:text-[#0052FF] transition-colors cursor-pointer select-none"
+                  className="flex items-center gap-1.5 hover:text-[#111319] transition-colors cursor-pointer select-none"
                 >
                   <span>Apps</span>
                   <ChevronDown
                     className={cn(
                       "w-3.5 h-3.5 transition-transform duration-200 text-[#475569]",
-                      appsDropdownOpen && "rotate-180 text-[#0052FF]"
+                      appsDropdownOpen && "rotate-180 text-[#111319]"
                     )}
                   />
                 </button>
@@ -152,13 +152,13 @@ export function Navbar() {
                     setSolutionsDropdownOpen(!solutionsDropdownOpen);
                     setAppsDropdownOpen(false);
                   }}
-                  className="flex items-center gap-1.5 hover:text-[#0052FF] transition-colors cursor-pointer select-none"
+                  className="flex items-center gap-1.5 hover:text-[#111319] transition-colors cursor-pointer select-none"
                 >
                   <span>Solutions</span>
                   <ChevronDown
                     className={cn(
                       "w-3.5 h-3.5 transition-transform duration-200 text-[#475569]",
-                      solutionsDropdownOpen && "rotate-180 text-[#0052FF]"
+                      solutionsDropdownOpen && "rotate-180 text-[#111319]"
                     )}
                   />
                 </button>
@@ -212,8 +212,8 @@ export function Navbar() {
               <Link
                 href="/about"
                 className={cn(
-                  "hover:text-[#0052FF] transition-colors",
-                  pathname === "/about" ? "text-[#0052FF] font-semibold" : ""
+                  "hover:text-[#111319] transition-colors",
+                  pathname === "/about" ? "text-[#111319] font-semibold" : ""
                 )}
               >
                 About
@@ -223,8 +223,8 @@ export function Navbar() {
               <Link
                 href="/support"
                 className={cn(
-                  "hover:text-[#0052FF] transition-colors",
-                  pathname === "/support" ? "text-[#0052FF] font-semibold" : ""
+                  "hover:text-[#111319] transition-colors",
+                  pathname === "/support" ? "text-[#111319] font-semibold" : ""
                 )}
               >
                 Support

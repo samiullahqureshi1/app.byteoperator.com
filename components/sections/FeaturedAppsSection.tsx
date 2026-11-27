@@ -28,7 +28,7 @@ export function FeaturedAppsSection() {
           {/* 1. Eyebrow Badge */}
           <div className="inline-flex items-center gap-2 mb-4 sm:mb-5">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-[8px] bg-white border border-[#E2E6EB] shadow-2xs hover:border-slate-300 transition-colors">
-              <span className="w-2 h-2 rounded-full bg-blue-600" />
+              <span className="w-2 h-2 rounded-full bg-emerald-500" />
               <span className="text-[12px] sm:text-[13px] font-medium text-slate-700 tracking-wide uppercase">
                 DISCOVER OUR SHOPIFY APPLICATIONS
               </span>
@@ -97,7 +97,7 @@ export function FeaturedAppsSection() {
             {/* Core Features */}
             <div className="space-y-3.5">
               <div className="flex items-start gap-3">
-                <CheckCircle2 className="w-5 h-5 text-[#0052FF] shrink-0 mt-0.5" />
+                <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                 <div>
                   <h4 className="text-sm font-[600] text-[#111319]">
                     Quantity Breaks & Volume Discounts
@@ -109,7 +109,7 @@ export function FeaturedAppsSection() {
               </div>
 
               <div className="flex items-start gap-3">
-                <CheckCircle2 className="w-5 h-5 text-[#0052FF] shrink-0 mt-0.5" />
+                <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                 <div>
                   <h4 className="text-sm font-[600] text-[#111319]">
                     Subscribe & Save Subscriptions
@@ -172,7 +172,7 @@ export function FeaturedAppsSection() {
               </span>
               <Link
                 href="/apps/saleloop"
-                className="font-medium text-[#0052FF] hover:underline"
+                className="font-medium text-slate-700 hover:text-[#111319] hover:underline"
               >
                 View full specs →
               </Link>
@@ -183,8 +183,8 @@ export function FeaturedAppsSection() {
         {/* Future Pipeline Strip */}
         <div className="mt-12 p-6 rounded-[12px] border border-dashed border-slate-300 bg-white/60 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
           <div className="flex items-center gap-3">
-            <div className="w-9 h-9 rounded-[8px] bg-blue-50 text-[#0052FF] flex items-center justify-center shrink-0">
-              <Sparkles className="w-4 h-4" />
+            <div className="w-9 h-9 rounded-[8px] bg-slate-100 text-slate-800 flex items-center justify-center shrink-0">
+              <Sparkles className="w-4 h-4 text-slate-700" />
             </div>
             <div>
               <span className="text-sm font-[600] text-[#111319] block">
@@ -198,7 +198,7 @@ export function FeaturedAppsSection() {
 
           <Link
             href="/apps"
-            className="text-xs font-semibold text-[#0052FF] hover:text-blue-700 hover:underline shrink-0"
+            className="text-xs font-semibold text-slate-800 hover:text-black hover:underline shrink-0"
           >
             View Applications Directory →
           </Link>
