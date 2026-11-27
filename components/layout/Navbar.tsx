@@ -83,7 +83,7 @@ export function Navbar() {
 
           {/* 2. Center: Segmented Navigation Pill (Exact SaaSFrame Style) */}
           <div className="hidden lg:flex items-center">
-            <nav className="flex items-center gap-7 bg-[#EEF0F4] border border-[#E2E6EB] px-6 py-2.5 rounded-2xl text-[14px] font-semibold text-[#1e293b]">
+            <nav className="flex items-center gap-7 bg-[#EEF0F4] border border-[#E2E6EB] px-5 py-2 rounded-xl text-[14px] font-semibold text-[#1e293b]">
               {/* Apps Dropdown */}
               <div className="relative" ref={appsDropdownRef}>
                 <button
@@ -105,7 +105,7 @@ export function Navbar() {
 
                 {/* Dropdown Menu */}
                 {appsDropdownOpen && (
-                  <div className="absolute top-full left-0 mt-3 w-72 bg-white rounded-2xl border border-slate-200/90 shadow-xl p-2.5 z-50 animate-in fade-in zoom-in-95 duration-150">
+                  <div className="absolute top-full left-0 mt-2.5 w-72 bg-white rounded-xl border border-slate-200/90 shadow-xl p-2 z-50 animate-in fade-in zoom-in-95 duration-150">
                     <div className="px-2.5 py-1.5 text-[11px] font-bold uppercase tracking-wider text-slate-400">
                       Current Applications
                     </div>
@@ -165,7 +165,7 @@ export function Navbar() {
 
                 {/* Solutions Dropdown Menu */}
                 {solutionsDropdownOpen && (
-                  <div className="absolute top-full left-0 mt-3 w-80 bg-white rounded-2xl border border-slate-200/90 shadow-xl p-2.5 z-50 animate-in fade-in zoom-in-95 duration-150">
+                  <div className="absolute top-full left-0 mt-2.5 w-80 bg-white rounded-xl border border-slate-200/90 shadow-xl p-2 z-50 animate-in fade-in zoom-in-95 duration-150">
                     <div className="px-2.5 py-1.5 text-[11px] font-bold uppercase tracking-wider text-slate-400">
                       Ecommerce Capabilities
                     </div>
