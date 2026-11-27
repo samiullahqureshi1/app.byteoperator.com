@@ -81,9 +81,9 @@ export function Navbar() {
             </Link>
           </div>
 
-          {/* 2. Center: Segmented Navigation Pill (Exact SaaSFrame Style) */}
+          {/* 2. Center: Navigation Links (Clean inline links without enclosing box) */}
           <div className="hidden lg:flex items-center">
-            <nav className="flex items-center gap-7 bg-[#EEF0F4] border border-[#E2E6EB] px-5 py-2 rounded-[8px] text-[14px] font-semibold text-[#1e293b]">
+            <nav className="flex items-center gap-8 text-[14px] font-medium text-[#1e293b]">
               {/* Apps Dropdown */}
               <div className="relative" ref={appsDropdownRef}>
                 <button
@@ -92,29 +92,29 @@ export function Navbar() {
                     setAppsDropdownOpen(!appsDropdownOpen);
                     setSolutionsDropdownOpen(false);
                   }}
-                  className="flex items-center gap-1.5 hover:text-[#0f172a] transition-colors cursor-pointer select-none"
+                  className="flex items-center gap-1.5 hover:text-[#0052FF] transition-colors cursor-pointer select-none"
                 >
                   <span>Apps</span>
                   <ChevronDown
                     className={cn(
                       "w-3.5 h-3.5 transition-transform duration-200 text-[#475569]",
-                      appsDropdownOpen && "rotate-180 text-[#0f172a]"
+                      appsDropdownOpen && "rotate-180 text-[#0052FF]"
                     )}
                   />
                 </button>
 
                 {/* Dropdown Menu */}
                 {appsDropdownOpen && (
-                  <div className="absolute top-full left-0 mt-2.5 w-72 bg-white rounded-[8px] border border-slate-200/90 shadow-xl p-2 z-50 animate-in fade-in zoom-in-95 duration-150">
+                  <div className="absolute top-full left-0 mt-3 w-72 bg-white rounded-[8px] border border-slate-200/90 shadow-xl p-2.5 z-50 animate-in fade-in zoom-in-95 duration-150">
                     <div className="px-2.5 py-1.5 text-[11px] font-bold uppercase tracking-wider text-slate-400">
                       Current Applications
                     </div>
                     <Link
                       href="/apps/saleloop"
                       onClick={() => setAppsDropdownOpen(false)}
-                      className="flex items-start gap-3 p-2.5 rounded-xl hover:bg-slate-50 transition-colors group"
+                      className="flex items-start gap-3 p-2.5 rounded-[6px] hover:bg-slate-50 transition-colors group"
                     >
-                      <div className="w-8 h-8 rounded-lg bg-blue-50 text-blue-600 flex items-center justify-center shrink-0 mt-0.5 group-hover:scale-105 transition-transform">
+                      <div className="w-8 h-8 rounded-[6px] bg-blue-50 text-blue-600 flex items-center justify-center shrink-0 mt-0.5 group-hover:scale-105 transition-transform">
                         <Layers className="w-4 h-4" />
                       </div>
                       <div>
@@ -135,7 +135,7 @@ export function Navbar() {
                     <Link
                       href="/apps"
                       onClick={() => setAppsDropdownOpen(false)}
-                      className="flex items-center justify-between p-2.5 rounded-xl hover:bg-slate-50 text-xs text-blue-600 font-semibold border-t border-slate-100 mt-1"
+                      className="flex items-center justify-between p-2.5 rounded-[6px] hover:bg-slate-50 text-xs text-blue-600 font-semibold border-t border-slate-100 mt-1"
                     >
                       <span>Browse All Apps</span>
                       <ArrowUpRight className="w-3.5 h-3.5" />
@@ -152,29 +152,29 @@ export function Navbar() {
                     setSolutionsDropdownOpen(!solutionsDropdownOpen);
                     setAppsDropdownOpen(false);
                   }}
-                  className="flex items-center gap-1.5 hover:text-[#0f172a] transition-colors cursor-pointer select-none"
+                  className="flex items-center gap-1.5 hover:text-[#0052FF] transition-colors cursor-pointer select-none"
                 >
                   <span>Solutions</span>
                   <ChevronDown
                     className={cn(
                       "w-3.5 h-3.5 transition-transform duration-200 text-[#475569]",
-                      solutionsDropdownOpen && "rotate-180 text-[#0f172a]"
+                      solutionsDropdownOpen && "rotate-180 text-[#0052FF]"
                     )}
                   />
                 </button>
 
                 {/* Solutions Dropdown Menu */}
                 {solutionsDropdownOpen && (
-                  <div className="absolute top-full left-0 mt-2.5 w-80 bg-white rounded-[8px] border border-slate-200/90 shadow-xl p-2 z-50 animate-in fade-in zoom-in-95 duration-150">
+                  <div className="absolute top-full left-0 mt-3 w-80 bg-white rounded-[8px] border border-slate-200/90 shadow-xl p-2.5 z-50 animate-in fade-in zoom-in-95 duration-150">
                     <div className="px-2.5 py-1.5 text-[11px] font-bold uppercase tracking-wider text-slate-400">
                       Ecommerce Capabilities
                     </div>
                     <Link
                       href="/apps/saleloop"
                       onClick={() => setSolutionsDropdownOpen(false)}
-                      className="flex items-start gap-3 p-2.5 rounded-xl hover:bg-slate-50 transition-colors"
+                      className="flex items-start gap-3 p-2.5 rounded-[6px] hover:bg-slate-50 transition-colors"
                     >
-                      <div className="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0 mt-0.5">
+                      <div className="w-8 h-8 rounded-[6px] bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0 mt-0.5">
                         <TrendingUp className="w-4 h-4" />
                       </div>
                       <div>
@@ -190,9 +190,9 @@ export function Navbar() {
                     <Link
                       href="/apps/saleloop"
                       onClick={() => setSolutionsDropdownOpen(false)}
-                      className="flex items-start gap-3 p-2.5 rounded-xl hover:bg-slate-50 transition-colors"
+                      className="flex items-start gap-3 p-2.5 rounded-[6px] hover:bg-slate-50 transition-colors"
                     >
-                      <div className="w-8 h-8 rounded-lg bg-indigo-50 text-indigo-600 flex items-center justify-center shrink-0 mt-0.5">
+                      <div className="w-8 h-8 rounded-[6px] bg-indigo-50 text-indigo-600 flex items-center justify-center shrink-0 mt-0.5">
                         <Repeat className="w-4 h-4" />
                       </div>
                       <div>
@@ -212,8 +212,8 @@ export function Navbar() {
               <Link
                 href="/about"
                 className={cn(
-                  "hover:text-[#0f172a] transition-colors",
-                  pathname === "/about" ? "text-[#0f172a] font-bold" : ""
+                  "hover:text-[#0052FF] transition-colors",
+                  pathname === "/about" ? "text-[#0052FF] font-semibold" : ""
                 )}
               >
                 About
@@ -223,8 +223,8 @@ export function Navbar() {
               <Link
                 href="/support"
                 className={cn(
-                  "hover:text-[#0f172a] transition-colors",
-                  pathname === "/support" ? "text-[#0f172a] font-bold" : ""
+                  "hover:text-[#0052FF] transition-colors",
+                  pathname === "/support" ? "text-[#0052FF] font-semibold" : ""
                 )}
               >
                 Support
