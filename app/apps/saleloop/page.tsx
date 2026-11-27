@@ -145,7 +145,7 @@ export default function SaleLoopPage() {
         {/* Core Pillars: Quantity Breaks + Subscribe & Save */}
         <div className="py-16 sm:py-24 space-y-16">
           <div className="max-w-3xl">
-            <span className="text-xs font-semibold tracking-wider text-blue-600 uppercase">
+            <span className="text-xs font-semibold tracking-wider text-emerald-600 uppercase">
               Two Engine Architecture
             </span>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mt-2">
@@ -159,7 +159,7 @@ export default function SaleLoopPage() {
           {/* Pillar 1: Sell More Per Order */}
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center bg-slate-50/80 rounded-3xl p-8 sm:p-12 border border-slate-200/80">
             <div className="lg:col-span-6 space-y-5">
-              <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-blue-600">
+              <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-emerald-600">
                 <TrendingUp className="w-4 h-4" />
                 Pillar 01 — Volume Discounts
               </div>
@@ -172,7 +172,7 @@ export default function SaleLoopPage() {
               <ul className="space-y-3 pt-2">
                 {app.corePanels.panel1.points.map((point, index) => (
                   <li key={index} className="flex items-start gap-2.5 text-sm text-slate-700">
-                    <CheckCircle2 className="w-4 h-4 text-blue-600 shrink-0 mt-0.5" />
+                    <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                     <span>{point}</span>
                   </li>
                 ))}
@@ -184,17 +184,17 @@ export default function SaleLoopPage() {
                 Merchant Configuration Preview
               </div>
               <div className="space-y-3 text-xs">
-                <div className="p-3 bg-blue-50/60 rounded-lg border border-blue-100 flex justify-between items-center">
+                <div className="p-3 bg-emerald-50/60 rounded-lg border border-emerald-100 flex justify-between items-center">
                   <span className="font-semibold text-slate-800">Tier 1: Buy 2+</span>
-                  <span className="text-blue-700 font-bold">10% OFF</span>
+                  <span className="text-emerald-700 font-bold">10% OFF</span>
                 </div>
-                <div className="p-3 bg-blue-50/60 rounded-lg border border-blue-100 flex justify-between items-center">
+                <div className="p-3 bg-emerald-50/60 rounded-lg border border-emerald-100 flex justify-between items-center">
                   <span className="font-semibold text-slate-800">Tier 2: Buy 4+</span>
-                  <span className="text-blue-700 font-bold">20% OFF</span>
+                  <span className="text-emerald-700 font-bold">20% OFF</span>
                 </div>
-                <div className="p-3 bg-blue-50/60 rounded-lg border border-blue-100 flex justify-between items-center">
+                <div className="p-3 bg-emerald-50/60 rounded-lg border border-emerald-100 flex justify-between items-center">
                   <span className="font-semibold text-slate-800">Tier 3: Buy 6+</span>
-                  <span className="text-blue-700 font-bold">30% OFF</span>
+                  <span className="text-emerald-700 font-bold">30% OFF</span>
                 </div>
               </div>
               <p className="text-[11px] text-slate-400">
@@ -258,7 +258,7 @@ export default function SaleLoopPage() {
         {/* Detailed Features Grid */}
         <div className="py-16 border-t border-slate-100">
           <div className="max-w-3xl mb-12">
-            <span className="text-xs font-semibold tracking-wider text-blue-600 uppercase">
+            <span className="text-xs font-semibold tracking-wider text-emerald-600 uppercase">
               Feature Deep-Dive
             </span>
             <h2 className="text-3xl font-extrabold text-slate-900 tracking-tight mt-2">
@@ -272,7 +272,7 @@ export default function SaleLoopPage() {
                 key={i}
                 className="p-6 rounded-2xl border border-slate-200/80 bg-white hover:border-slate-300 transition-all space-y-2.5"
               >
-                <div className="w-8 h-8 rounded-lg bg-blue-50 text-blue-600 flex items-center justify-center font-bold text-sm">
+                <div className="w-8 h-8 rounded-lg bg-slate-100 text-[#111319] flex items-center justify-center font-bold text-sm">
                   0{i + 1}
                 </div>
                 <h3 className="text-base font-bold text-slate-900">
@@ -290,7 +290,7 @@ export default function SaleLoopPage() {
         {app.pricingSummary && (
           <div className="py-16 border-t border-slate-100">
             <div className="max-w-3xl mx-auto text-center mb-12">
-              <span className="text-xs font-semibold tracking-wider text-blue-600 uppercase">
+              <span className="text-xs font-semibold tracking-wider text-emerald-600 uppercase">
                 Transparent Pricing
               </span>
               <h2 className="text-3xl font-extrabold text-slate-900 tracking-tight mt-2">
@@ -307,13 +307,13 @@ export default function SaleLoopPage() {
                   key={index}
                   className={`p-8 rounded-3xl border transition-all flex flex-col justify-between ${
                     plan.isPopular
-                      ? "border-blue-600 ring-1 ring-blue-600 bg-white shadow-md relative"
+                      ? "border-[#0B1120] ring-1 ring-[#0B1120] bg-white shadow-md relative"
                       : "border-slate-200 bg-slate-50/50"
                   }`}
                 >
                   <div>
                     {plan.isPopular && (
-                      <span className="absolute -top-3 left-8 bg-blue-600 text-white text-[11px] font-semibold px-3 py-0.5 rounded-full uppercase tracking-wider">
+                      <span className="absolute -top-3 left-8 bg-[#0B1120] text-white text-[11px] font-semibold px-3 py-0.5 rounded-full uppercase tracking-wider">
                         Most Popular
                       </span>
                     )}
@@ -335,7 +335,7 @@ export default function SaleLoopPage() {
                     <div className="mt-6 pt-6 border-t border-slate-200/80 space-y-2.5">
                       {plan.features.map((item, fIdx) => (
                         <div key={fIdx} className="flex items-start gap-2 text-xs text-slate-700">
-                          <Check className="w-3.5 h-3.5 text-blue-600 shrink-0 mt-0.5" />
+                          <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0 mt-0.5" />
                           <span>{item}</span>
                         </div>
                       ))}
