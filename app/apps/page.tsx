@@ -23,7 +23,7 @@ export const metadata: Metadata = {
 export default function AppsPage() {
   return (
     <div className="py-12 sm:py-20 bg-[#F7F8FA]">
-      <div className="w-full px-4 sm:px-6 lg:px-8">
+      <div className="w-full px-6 sm:px-10 lg:px-16 xl:px-20">
         {/* Header */}
         <div className="max-w-3xl mb-12 sm:mb-16">
           <div className="inline-flex items-center gap-2 mb-3">

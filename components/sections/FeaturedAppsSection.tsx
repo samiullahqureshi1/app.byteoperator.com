@@ -22,7 +22,7 @@ export function FeaturedAppsSection() {
       {/* Subtle dot coordinate pattern matching Hero */}
       <div className="absolute inset-0 bg-dot-pattern opacity-40 pointer-events-none" />
 
-      <div className="relative w-full px-4 sm:px-6 lg:px-8">
+      <div className="relative w-full px-6 sm:px-10 lg:px-16 xl:px-20">
         {/* Section Header */}
         <div className="max-w-3xl mx-auto text-center mb-10 sm:mb-14">
           {/* 1. Eyebrow Badge */}

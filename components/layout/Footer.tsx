@@ -9,7 +9,7 @@ export function Footer() {
 
   return (
     <footer className="border-t border-slate-200 bg-[#F7F8FA] text-slate-600 text-sm">
-      <div className="w-full px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
+      <div className="w-full px-6 sm:px-10 lg:px-16 xl:px-20 py-12 lg:py-16">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8 lg:gap-12">
           {/* Brand Info */}
           <div className="md:col-span-2 space-y-4">
