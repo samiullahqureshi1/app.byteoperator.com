@@ -330,24 +330,24 @@ export default function SaleLoopPage() {
                 We developed SaleLoop to combine quantity discounts and recurring subscriptions in a unified merchant experience. The application enables merchants to create quantity-based offers, configure Subscribe & Save plans, customize storefront experiences, and manage subscriber activity without switching between separate applications.
               </p>
 
-              <div className="pt-3 space-y-3">
-                <div className="p-4 rounded-[12px] bg-white border border-[#E2E6EB] shadow-2xs">
-                  <h3 className="text-sm font-[600] text-[#111319]">Simplicity</h3>
-                  <p className="text-xs text-slate-500 mt-0.5 leading-relaxed">
+              <div className="pt-2 space-y-4">
+                <div>
+                  <h3 className="text-[15px] font-[600] text-[#111319]">Simplicity</h3>
+                  <p className="text-[14px] text-[#5B6376] mt-1 leading-relaxed">
                     Make advanced selling options straightforward to configure without developer intervention.
                   </p>
                 </div>
 
-                <div className="p-4 rounded-[12px] bg-white border border-[#E2E6EB] shadow-2xs">
-                  <h3 className="text-sm font-[600] text-[#111319]">Flexibility</h3>
-                  <p className="text-xs text-slate-500 mt-0.5 leading-relaxed">
+                <div>
+                  <h3 className="text-[15px] font-[600] text-[#111319]">Flexibility</h3>
+                  <p className="text-[14px] text-[#5B6376] mt-1 leading-relaxed">
                     Give merchants complete control over offers, subscription frequencies, and storefront presentation.
                   </p>
                 </div>
 
-                <div className="p-4 rounded-[12px] bg-white border border-[#E2E6EB] shadow-2xs">
-                  <h3 className="text-sm font-[600] text-[#111319]">Customer Experience</h3>
-                  <p className="text-xs text-slate-500 mt-0.5 leading-relaxed">
+                <div>
+                  <h3 className="text-[15px] font-[600] text-[#111319]">Customer Experience</h3>
+                  <p className="text-[14px] text-[#5B6376] mt-1 leading-relaxed">
                     Provide clear purchasing choices and convenient self-service customer portal controls.
                   </p>
                 </div>
@@ -400,21 +400,23 @@ export default function SaleLoopPage() {
               </div>
 
               {/* Tier Example */}
-              <div className="p-4 rounded-[12px] bg-white border border-[#E2E6EB] shadow-2xs space-y-2 text-xs">
-                <span className="font-semibold text-slate-800 block uppercase tracking-wider text-[11px]">
+              <div className="pt-2 space-y-2.5">
+                <span className="text-xs font-semibold text-slate-500 uppercase tracking-wider block">
                   Example Tier Offer:
                 </span>
-                <div className="flex justify-between items-center py-1 border-b border-slate-100">
-                  <span className="text-slate-600">Buy 2 items</span>
-                  <span className="font-bold text-emerald-700">Save 10%</span>
-                </div>
-                <div className="flex justify-between items-center py-1 border-b border-slate-100">
-                  <span className="text-slate-600">Buy 3 items</span>
-                  <span className="font-bold text-emerald-700">Save 15%</span>
-                </div>
-                <div className="flex justify-between items-center py-1">
-                  <span className="text-slate-600">Buy 5 items</span>
-                  <span className="font-bold text-emerald-700">Save 20%</span>
+                <div className="space-y-1.5 text-[14px] text-slate-700 max-w-sm">
+                  <div className="flex justify-between items-center py-1.5 border-b border-[#E2E6EB]/80">
+                    <span className="text-slate-600">Buy 2 items</span>
+                    <span className="font-semibold text-emerald-700">Save 10%</span>
+                  </div>
+                  <div className="flex justify-between items-center py-1.5 border-b border-[#E2E6EB]/80">
+                    <span className="text-slate-600">Buy 3 items</span>
+                    <span className="font-semibold text-emerald-700">Save 15%</span>
+                  </div>
+                  <div className="flex justify-between items-center py-1.5">
+                    <span className="text-slate-600">Buy 5 items</span>
+                    <span className="font-semibold text-emerald-700">Save 20%</span>
+                  </div>
                 </div>
               </div>
             </div>
@@ -533,7 +535,7 @@ export default function SaleLoopPage() {
                 The merchant interface was designed around accessible workflows and practical controls. Merchants can configure discount campaigns, customize storefront widgets, create subscription plans, and review active subscribers within the Shopify administration experience.
               </p>
 
-              <div className="space-y-3 pt-3">
+              <div className="space-y-4 pt-2">
                 {[
                   {
                     title: "Campaign Management",
@@ -556,9 +558,9 @@ export default function SaleLoopPage() {
                     desc: "Access the application's available subscription plans.",
                   },
                 ].map((area, idx) => (
-                  <div key={idx} className="p-3.5 rounded-[10px] bg-white border border-[#E2E6EB] shadow-2xs">
-                    <h4 className="text-xs font-[600] text-[#111319]">{area.title}</h4>
-                    <p className="text-[12px] text-slate-500 mt-0.5">{area.desc}</p>
+                  <div key={idx} className="space-y-1">
+                    <h4 className="text-[15px] font-[600] text-[#111319]">{area.title}</h4>
+                    <p className="text-[14px] text-[#5B6376] leading-relaxed">{area.desc}</p>
                   </div>
                 ))}
               </div>
@@ -674,7 +676,7 @@ export default function SaleLoopPage() {
                 SaleLoop uses Shopify&apos;s application ecosystem to connect merchant configuration, storefront purchasing experiences, and subscription management.
               </p>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-y-2.5 gap-x-6 pt-2">
                 {[
                   "Embedded Shopify administration interface.",
                   "Shopify Functions for eligible checkout discount logic.",
@@ -685,15 +687,15 @@ export default function SaleLoopPage() {
                   "Scheduled renewal processing infrastructure.",
                   "Merchant-facing billing and plan management.",
                 ].map((tech, i) => (
-                  <div key={i} className="p-3 rounded-[8px] bg-white border border-[#E2E6EB] text-xs text-slate-700 flex items-start gap-2 shadow-2xs">
-                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 shrink-0 mt-1.5" />
+                  <div key={i} className="text-[14px] text-slate-700 flex items-start gap-2.5">
+                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 shrink-0 mt-2" />
                     <span>{tech}</span>
                   </div>
                 ))}
               </div>
 
-              <div className="p-4 rounded-[10px] bg-amber-50/80 border border-amber-200/70 text-xs text-amber-900 leading-relaxed">
-                <strong>Verification note:</strong> Initial purchase flows, discounts, subscription controls, and scheduled-job execution have been exercised during development. Successful automatic renewal charging and payment-failure recovery still require full end-to-end verification before being represented as proven production outcomes.
+              <div className="pt-2 text-[13px] text-slate-600 leading-relaxed border-l-2 border-emerald-500/80 pl-3.5">
+                <span className="font-semibold text-slate-800">Verification note:</span> Initial purchase flows, discounts, subscription controls, and scheduled-job execution have been exercised during development. Successful automatic renewal charging and payment-failure recovery still require full end-to-end verification before being represented as proven production outcomes.
               </div>
             </div>
 
@@ -764,7 +766,7 @@ export default function SaleLoopPage() {
                 SaleLoop&apos;s primary value proposition is bringing quantity-based discount campaigns and recurring subscriptions into one application. Rather than focusing exclusively on volume discounts or subscription management, it supports both purchasing strategies.
               </p>
 
-              <div className="pt-3 space-y-3">
+              <div className="space-y-4 pt-2">
                 {[
                   {
                     title: "Unified Management",
@@ -787,9 +789,9 @@ export default function SaleLoopPage() {
                     desc: "One product experience designed around everyday Shopify admin and theme workflows.",
                   },
                 ].map((item, idx) => (
-                  <div key={idx} className="p-3.5 rounded-[10px] bg-white border border-[#E2E6EB] shadow-2xs">
-                    <h3 className="text-xs font-[600] text-[#111319]">{item.title}</h3>
-                    <p className="text-xs text-slate-500 mt-0.5 leading-relaxed">{item.desc}</p>
+                  <div key={idx} className="space-y-1">
+                    <h3 className="text-[15px] font-[600] text-[#111319]">{item.title}</h3>
+                    <p className="text-[14px] text-[#5B6376] leading-relaxed">{item.desc}</p>
                   </div>
                 ))}
               </div>
@@ -822,7 +824,7 @@ export default function SaleLoopPage() {
                 <h3 className="text-xs font-semibold text-slate-500 uppercase tracking-wider">
                   Key development milestones:
                 </h3>
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-slate-700">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-y-2 gap-x-4 text-[13px] text-slate-700">
                   {[
                     "1. Tiered quantity discount functionality",
                     "2. Shopify checkout discount sync",
@@ -835,7 +837,7 @@ export default function SaleLoopPage() {
                     "9. App listing & video demonstration",
                     "10. Submitted for Shopify review",
                   ].map((step, idx) => (
-                    <div key={idx} className="p-2.5 rounded-[6px] bg-white border border-[#E2E6EB] shadow-2xs flex items-center gap-2">
+                    <div key={idx} className="flex items-center gap-2">
                       <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 shrink-0" />
                       <span className="font-medium text-slate-800">{step}</span>
                     </div>
@@ -843,8 +845,8 @@ export default function SaleLoopPage() {
                 </div>
               </div>
 
-              <div className="p-4 rounded-[10px] bg-slate-100 border border-slate-200 text-xs text-slate-600 leading-relaxed">
-                <strong>Current outcome:</strong> SaleLoop has reached the Shopify App Store review stage, with its two central feature areas implemented and exercised in development testing. Public merchant adoption, conversion improvement, recurring revenue performance, and long-term production reliability have not yet been measured.
+              <div className="pt-2 text-[13px] text-slate-600 leading-relaxed border-l-2 border-slate-300 pl-3.5">
+                <span className="font-semibold text-slate-800">Current outcome:</span> SaleLoop has reached the Shopify App Store review stage, with its two central feature areas implemented and exercised in development testing. Public merchant adoption, conversion improvement, recurring revenue performance, and long-term production reliability have not yet been measured.
               </div>
             </div>
 
