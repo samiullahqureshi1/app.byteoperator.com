@@ -2,6 +2,7 @@ import React from "react";
 import { HeroSection } from "@/components/sections/HeroSection";
 import { FeaturedAppsSection } from "@/components/sections/FeaturedAppsSection";
 import { WhyChooseUs } from "@/components/sections/WhyChooseUs";
+import { HowItWorksSection } from "@/components/sections/HowItWorksSection";
 
 export default function HomePage() {
   return (
@@ -14,6 +15,9 @@ export default function HomePage() {
 
       {/* Section 3: Why Choose ByteOperator Apps */}
       <WhyChooseUs />
+
+      {/* Section 4: From Discovery to Growth, Made Simple */}
+      <HowItWorksSection />
     </div>
   );
 }
