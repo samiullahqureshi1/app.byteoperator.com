@@ -103,17 +103,21 @@ export function HeroSection() {
             </div>
           </div>
 
-          {/* 2. Sub-headline Kicker (Light, Airy, not bold) */}
-          <p className="text-[13px] font-normal text-slate-500 mb-3 tracking-normal">
-            Shopify Apps & Ecommerce Tools
+          {/* 2. Sub-headline Kicker (Exact SaaSFrame Style) */}
+          <p className="text-[14px] sm:text-[15px] font-normal text-[#5A6578] mb-4 sm:mb-5 tracking-[-0.01em]">
+            SaaS UI & UX design inspiration
           </p>
 
-          {/* 3. Main Headline (Exact SaaSFrame Typography: font-semibold not too bold, two-tone color) */}
-          <h1 className="text-4xl sm:text-6xl lg:text-[68px] font-semibold text-[#111827] tracking-[-0.03em] leading-[1.12] max-w-3xl mx-auto">
-            Find the apps you <br />
-            <span>were </span>
-            <span className="text-[#64748B] font-normal">
-              about to build.
+          {/* 3. Main Headline (Exact Typography, Tight Line Gap & Two-Tone Coloring) */}
+          <h1 className="text-5xl sm:text-7xl lg:text-[78px] font-bold tracking-[-0.038em] leading-[1.02] sm:leading-[1.04] max-w-4xl mx-auto select-none">
+            <span className="text-[#111319] block">
+              Find the apps you
+            </span>
+            <span className="block mt-1.5 sm:mt-2">
+              <span className="text-[#111319]">were </span>
+              <span className="text-[#5B6376] font-medium">
+                about to build.
+              </span>
             </span>
           </h1>
 

@@ -36,8 +36,8 @@ body {
 }
 
 .bg-dot-pattern {
-  background-size: 24px 24px;
-  background-image: radial-gradient(rgba(203, 213, 225, 0.6) 1px, transparent 1px);
+  background-size: 28px 28px;
+  background-image: radial-gradient(rgba(148, 163, 184, 0.4) 1.25px, transparent 1.25px);
 }
 
 /* Glow gradient effects */
