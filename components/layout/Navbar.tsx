@@ -113,8 +113,8 @@ export function Navbar() {
 
                 {/* Dropdown Menu */}
                 {appsDropdownOpen && (
-                  <div className="absolute top-full left-0 mt-3.5 w-[420px] bg-white rounded-[16px] border border-[#E2E6EB] shadow-[0_20px_48px_-8px_rgba(17,19,25,0.12),0_1px_3px_rgba(17,19,25,0.04)] p-4 z-50 animate-in fade-in zoom-in-[0.98] duration-150">
-                    <div className="text-[11px] font-semibold uppercase tracking-wider text-slate-400 mb-2.5 px-1">
+                  <div className="absolute top-full left-1/2 -translate-x-1/2 mt-3.5 w-[380px] bg-white rounded-[16px] border border-[#E2E6EB] shadow-[0_20px_48px_-8px_rgba(17,19,25,0.12),0_1px_3px_rgba(17,19,25,0.04)] p-3.5 z-50 animate-in fade-in zoom-in-[0.98] duration-150">
+                    <div className="text-[11px] font-semibold uppercase tracking-wider text-slate-400 mb-2 px-1">
                       Featured Application
                     </div>
 
@@ -122,68 +122,65 @@ export function Navbar() {
                     <Link
                       href="/apps/saleloop"
                       onClick={() => setAppsDropdownOpen(false)}
-                      className="flex items-start gap-3.5 p-3 rounded-[12px] hover:bg-[#F7F8FA] border border-transparent hover:border-[#E2E6EB] transition-all group"
+                      className="flex items-start gap-3 p-2.5 rounded-[10px] hover:bg-[#F7F8FA] border border-transparent hover:border-[#E2E6EB] transition-all group w-full"
                     >
-                      <div className="relative w-11 h-11 rounded-[10px] overflow-hidden border border-[#E2E6EB] bg-white shadow-2xs shrink-0 mt-0.5 group-hover:scale-105 transition-transform">
+                      <div className="relative w-10 h-10 rounded-[8px] overflow-hidden border border-[#E2E6EB] bg-white shadow-2xs shrink-0 mt-0.5 group-hover:scale-105 transition-transform">
                         <Image
                           src="/images/saleloop-icon.svg"
                           alt="SaleLoop Icon"
-                          width={44}
-                          height={44}
+                          width={40}
+                          height={40}
                           className="w-full h-full object-contain"
                         />
                       </div>
                       <div className="flex-1 min-w-0">
-                        <div className="flex items-center gap-2">
-                          <span className="font-[600] text-slate-900 text-[14px]">
+                        <div className="flex items-center gap-1.5">
+                          <span className="font-[600] text-slate-900 text-[13px]">
                             SaleLoop
                           </span>
-                          <span className="text-[10px] bg-emerald-50 text-emerald-700 font-semibold px-2 py-0.5 rounded-[4px] border border-emerald-200/60">
+                          <span className="text-[10px] bg-emerald-50 text-emerald-700 font-semibold px-1.5 py-0.5 rounded-[4px] border border-emerald-200/60">
                             Shopify SaaS
                           </span>
                         </div>
-                        <p className="text-[12px] font-medium text-slate-700 mt-0.5">
-                          Bigger Orders. Repeat Customers.
-                        </p>
-                        <p className="text-[11px] text-[#5B6376] leading-relaxed mt-1">
-                          Combines quantity volume discounts and Subscribe & Save into one cohesive app.
+                        <p className="text-[11px] text-[#5B6376] leading-relaxed mt-0.5">
+                          Quantity volume discounts & Subscribe & Save recurring orders.
                         </p>
                       </div>
                     </Link>
 
                     {/* Pipeline Apps */}
-                    <div className="text-[11px] font-semibold uppercase tracking-wider text-slate-400 mt-3.5 mb-2 px-1">
+                    <div className="text-[11px] font-semibold uppercase tracking-wider text-slate-400 mt-2.5 mb-1.5 px-1">
                       In Development
                     </div>
 
-                    <div className="space-y-1.5">
-                      <div className="flex items-center justify-between p-2.5 rounded-[8px] bg-[#F7F8FA] border border-[#E2E6EB]/60">
-                        <div className="flex items-center gap-2.5">
-                          <div className="w-2 h-2 rounded-full bg-amber-500 animate-pulse" />
+                    <div className="space-y-1">
+                      <div className="flex items-center justify-between p-2 rounded-[8px] bg-[#F7F8FA] border border-[#E2E6EB]/60 w-full">
+                        <div className="flex items-center gap-2">
+                          <div className="w-1.5 h-1.5 rounded-full bg-amber-500 animate-pulse" />
                           <span className="text-xs font-medium text-slate-700">
                             Checkout Enhancements & Bundles
                           </span>
                         </div>
-                        <span className="text-[10px] font-medium text-slate-500 bg-white px-2 py-0.5 rounded-[4px] border border-slate-200">
-                          In Engineering
+                        <span className="text-[10px] font-medium text-slate-500 bg-white px-1.5 py-0.5 rounded-[4px] border border-slate-200">
+                          Engineering
                         </span>
                       </div>
 
-                      <div className="flex items-center justify-between p-2.5 rounded-[8px] bg-[#F7F8FA] border border-[#E2E6EB]/60">
-                        <div className="flex items-center gap-2.5">
-                          <div className="w-2 h-2 rounded-full bg-slate-400" />
+                      <div className="flex items-center justify-between p-2 rounded-[8px] bg-[#F7F8FA] border border-[#E2E6EB]/60 w-full">
+                        <div className="flex items-center gap-2">
+                          <div className="w-1.5 h-1.5 rounded-full bg-slate-400" />
                           <span className="text-xs font-medium text-slate-700">
                             Merchant Operations Assistant
                           </span>
                         </div>
-                        <span className="text-[10px] font-medium text-slate-500 bg-white px-2 py-0.5 rounded-[4px] border border-slate-200">
-                          In Planning
+                        <span className="text-[10px] font-medium text-slate-500 bg-white px-1.5 py-0.5 rounded-[4px] border border-slate-200">
+                          Planning
                         </span>
                       </div>
                     </div>
 
                     {/* Bottom Action Footer */}
-                    <div className="-mx-4 -mb-4 mt-4 px-4 py-3 rounded-b-[16px] bg-[#F7F8FA] border-t border-[#E2E6EB] flex items-center justify-between">
+                    <div className="-mx-3.5 -mb-3.5 mt-3 px-3.5 py-2.5 rounded-b-[16px] bg-[#F7F8FA] border-t border-[#E2E6EB] flex items-center justify-between">
                       <Link
                         href="/apps"
                         onClick={() => setAppsDropdownOpen(false)}
@@ -226,85 +223,93 @@ export function Navbar() {
 
                 {/* Solutions Dropdown Menu */}
                 {solutionsDropdownOpen && (
-                  <div className="absolute top-full left-0 mt-3.5 w-[500px] bg-white rounded-[16px] border border-[#E2E6EB] shadow-[0_20px_48px_-8px_rgba(17,19,25,0.12),0_1px_3px_rgba(17,19,25,0.04)] p-4 z-50 animate-in fade-in zoom-in-[0.98] duration-150">
-                    <div className="text-[11px] font-semibold uppercase tracking-wider text-slate-400 mb-2.5 px-1">
+                  <div className="absolute top-full left-1/2 -translate-x-1/2 mt-3.5 w-[380px] bg-white rounded-[16px] border border-[#E2E6EB] shadow-[0_20px_48px_-8px_rgba(17,19,25,0.12),0_1px_3px_rgba(17,19,25,0.04)] p-3.5 z-50 animate-in fade-in zoom-in-[0.98] duration-150">
+                    <div className="text-[11px] font-semibold uppercase tracking-wider text-slate-400 mb-2 px-1">
                       Ecommerce Capabilities
                     </div>
 
-                    <div className="grid grid-cols-2 gap-2">
+                    <div className="space-y-1">
                       <Link
                         href="/solutions#aov"
                         onClick={() => setSolutionsDropdownOpen(false)}
-                        className="flex flex-col p-3 rounded-[10px] hover:bg-[#F7F8FA] border border-transparent hover:border-[#E2E6EB] transition-all group"
+                        className="flex items-start gap-3 p-2.5 rounded-[10px] hover:bg-[#F7F8FA] border border-transparent hover:border-[#E2E6EB] transition-all group w-full"
                       >
-                        <div className="w-8 h-8 rounded-[8px] bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0 mb-2 group-hover:scale-105 transition-transform">
+                        <div className="w-8 h-8 rounded-[8px] bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0 mt-0.5 group-hover:scale-105 transition-transform">
                           <TrendingUp className="w-4 h-4" />
                         </div>
-                        <span className="font-[600] text-slate-900 text-xs">
-                          Volume Discounts & AOV
-                        </span>
-                        <p className="text-[11px] text-[#5B6376] leading-relaxed mt-1">
-                          Incentivize multi-unit carts with tiered price breaks applied automatically.
-                        </p>
+                        <div className="flex-1 min-w-0">
+                          <span className="font-[600] text-slate-900 text-[13px] block group-hover:text-black transition-colors">
+                            Volume Discounts & AOV
+                          </span>
+                          <p className="text-[11px] text-[#5B6376] leading-relaxed mt-0.5">
+                            Tiered pricing breaks applied automatically at checkout.
+                          </p>
+                        </div>
                       </Link>
 
                       <Link
                         href="/solutions#subscriptions"
                         onClick={() => setSolutionsDropdownOpen(false)}
-                        className="flex flex-col p-3 rounded-[10px] hover:bg-[#F7F8FA] border border-transparent hover:border-[#E2E6EB] transition-all group"
+                        className="flex items-start gap-3 p-2.5 rounded-[10px] hover:bg-[#F7F8FA] border border-transparent hover:border-[#E2E6EB] transition-all group w-full"
                       >
-                        <div className="w-8 h-8 rounded-[8px] bg-indigo-50 text-indigo-600 flex items-center justify-center shrink-0 mb-2 group-hover:scale-105 transition-transform">
+                        <div className="w-8 h-8 rounded-[8px] bg-indigo-50 text-indigo-600 flex items-center justify-center shrink-0 mt-0.5 group-hover:scale-105 transition-transform">
                           <Repeat className="w-4 h-4" />
                         </div>
-                        <span className="font-[600] text-slate-900 text-xs">
-                          Subscribe & Save Retention
-                        </span>
-                        <p className="text-[11px] text-[#5B6376] leading-relaxed mt-1">
-                          Build recurring revenue with flexible delivery intervals & self-service portal.
-                        </p>
+                        <div className="flex-1 min-w-0">
+                          <span className="font-[600] text-slate-900 text-[13px] block group-hover:text-black transition-colors">
+                            Subscribe & Save Retention
+                          </span>
+                          <p className="text-[11px] text-[#5B6376] leading-relaxed mt-0.5">
+                            Recurring delivery frequencies & customer account portal.
+                          </p>
+                        </div>
                       </Link>
 
                       <Link
                         href="/solutions#consolidation"
                         onClick={() => setSolutionsDropdownOpen(false)}
-                        className="flex flex-col p-3 rounded-[10px] hover:bg-[#F7F8FA] border border-transparent hover:border-[#E2E6EB] transition-all group"
+                        className="flex items-start gap-3 p-2.5 rounded-[10px] hover:bg-[#F7F8FA] border border-transparent hover:border-[#E2E6EB] transition-all group w-full"
                       >
-                        <div className="w-8 h-8 rounded-[8px] bg-amber-50 text-amber-600 flex items-center justify-center shrink-0 mb-2 group-hover:scale-105 transition-transform">
+                        <div className="w-8 h-8 rounded-[8px] bg-amber-50 text-amber-600 flex items-center justify-center shrink-0 mt-0.5 group-hover:scale-105 transition-transform">
                           <Layers className="w-4 h-4" />
                         </div>
-                        <span className="font-[600] text-slate-900 text-xs">
-                          App Consolidation
-                        </span>
-                        <p className="text-[11px] text-[#5B6376] leading-relaxed mt-1">
-                          Eliminate multi-app fatigue with unified tools in one cohesive dashboard.
-                        </p>
+                        <div className="flex-1 min-w-0">
+                          <span className="font-[600] text-slate-900 text-[13px] block group-hover:text-black transition-colors">
+                            App Consolidation
+                          </span>
+                          <p className="text-[11px] text-[#5B6376] leading-relaxed mt-0.5">
+                            Combine volume offers & subscriptions in one app.
+                          </p>
+                        </div>
                       </Link>
 
                       <Link
                         href="/solutions#performance"
                         onClick={() => setSolutionsDropdownOpen(false)}
-                        className="flex flex-col p-3 rounded-[10px] hover:bg-[#F7F8FA] border border-transparent hover:border-[#E2E6EB] transition-all group"
+                        className="flex items-start gap-3 p-2.5 rounded-[10px] hover:bg-[#F7F8FA] border border-transparent hover:border-[#E2E6EB] transition-all group w-full"
                       >
-                        <div className="w-8 h-8 rounded-[8px] bg-slate-100 text-slate-700 flex items-center justify-center shrink-0 mb-2 group-hover:scale-105 transition-transform">
+                        <div className="w-8 h-8 rounded-[8px] bg-slate-100 text-slate-700 flex items-center justify-center shrink-0 mt-0.5 group-hover:scale-105 transition-transform">
                           <Zap className="w-4 h-4" />
                         </div>
-                        <span className="font-[600] text-slate-900 text-xs">
-                          Native Checkout Extensibility
-                        </span>
-                        <p className="text-[11px] text-[#5B6376] leading-relaxed mt-1">
-                          Shopify Functions server-side speed with zero storefront script drag.
-                        </p>
+                        <div className="flex-1 min-w-0">
+                          <span className="font-[600] text-slate-900 text-[13px] block group-hover:text-black transition-colors">
+                            Native Checkout Extensibility
+                          </span>
+                          <p className="text-[11px] text-[#5B6376] leading-relaxed mt-0.5">
+                            Server-side Shopify Functions with zero storefront drag.
+                          </p>
+                        </div>
                       </Link>
                     </div>
 
                     {/* Bottom Action Footer */}
-                    <div className="-mx-4 -mb-4 mt-4 px-4 py-3 rounded-b-[16px] bg-[#F7F8FA] border-t border-[#E2E6EB] flex items-center justify-between">
+                    <div className="-mx-3.5 -mb-3.5 mt-3 px-3.5 py-2.5 rounded-b-[16px] bg-[#F7F8FA] border-t border-[#E2E6EB] flex items-center justify-between">
                       <Link
                         href="/solutions"
                         onClick={() => setSolutionsDropdownOpen(false)}
                         className="text-xs font-semibold text-slate-800 hover:text-black flex items-center gap-1.5 transition-colors"
                       >
-                        <span>Explore All Ecommerce Solutions</span>
+                        <span>Explore All Solutions</span>
                         <ArrowRight className="w-3.5 h-3.5" />
                       </Link>
                       <span className="text-[11px] text-slate-400 font-medium">
