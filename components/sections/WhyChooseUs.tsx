@@ -1,56 +1,129 @@
-import React from "react";
-import { valueProps } from "@/data/apps";
-import { Sliders, ShoppingBag, HeartHandshake, Sparkles } from "lucide-react";
+"use client";
 
-const iconMap = {
+import React from "react";
+import {
   Sliders,
-  ShoppingBag,
-  HeartHandshake,
-  Sparkles,
-};
+  Boxes,
+  TrendingUp,
+  Layers,
+} from "lucide-react";
+
+interface ValuePropCard {
+  number: string;
+  title: string;
+  description: string;
+  icon: React.ComponentType<{ className?: string }>;
+}
+
+const valueProps: ValuePropCard[] = [
+  {
+    number: "01",
+    title: "Simple by Design",
+    description:
+      "Intuitive interfaces that make powerful features easy to set up and manage.",
+    icon: Sliders,
+  },
+  {
+    number: "02",
+    title: "Seamless Integration",
+    description:
+      "Purpose-built tools designed to fit naturally into Shopify workflows.",
+    icon: Boxes,
+  },
+  {
+    number: "03",
+    title: "Focused on Growth",
+    description:
+      "Practical features that support higher order value and repeat purchases.",
+    icon: TrendingUp,
+  },
+  {
+    number: "04",
+    title: "More in One Place",
+    description:
+      "Connected capabilities that help reduce the need to manage multiple separate tools.",
+    icon: Layers,
+  },
+];
 
 export function WhyChooseUs() {
   return (
-    <section className="py-20 sm:py-28 bg-[#F7F8FA] border-t border-slate-200/80">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section className="relative overflow-hidden pt-10 sm:pt-14 md:pt-16 pb-16 sm:pb-20 md:pb-24 bg-[#F7F8FA] border-t border-[#E2E6EB]/70">
+      {/* Subtle dot coordinate pattern matching Hero & Second section */}
+      <div className="absolute inset-0 bg-dot-pattern opacity-40 pointer-events-none" />
+
+      <div className="relative w-full px-6 sm:px-10 lg:px-16 xl:px-20">
         {/* Section Header */}
-        <div className="max-w-3xl mx-auto text-center space-y-3 mb-14">
-          <span className="text-xs font-semibold tracking-wider text-[#0052FF] uppercase">
-            The ByteOperator Advantage
-          </span>
-          <h2 className="text-3xl sm:text-4xl font-bold text-[#0B1120] tracking-tight">
-            Built for Merchants. Designed for Growth.
+        <div className="max-w-3xl mx-auto text-center mb-10 sm:mb-14">
+          {/* 1. Eyebrow Badge */}
+          <div className="inline-flex items-center gap-2 mb-4 sm:mb-5">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-[8px] bg-white border border-[#E2E6EB] shadow-2xs hover:border-slate-300 transition-colors">
+              <span className="w-2 h-2 rounded-full bg-emerald-500" />
+              <span className="text-[12px] sm:text-[13px] font-medium text-slate-700 tracking-wide uppercase">
+                WHY CHOOSE BYTEOPERATOR APPS
+              </span>
+            </div>
+          </div>
+
+          {/* 2. Main Heading (Onest Variable, Two-Tone Contrast) */}
+          <h2
+            style={{
+              fontFamily:
+                '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
+            }}
+            className="text-4xl sm:text-5xl lg:text-[56px] font-[600] tracking-[-0.03em] leading-[1.1] max-w-3xl mx-auto select-none"
+          >
+            <span className="text-[#111319] block">
+              Better tools.
+            </span>
+            <span className="block mt-1 sm:mt-1.5 text-[#5B6376]">
+              Less complexity.
+            </span>
           </h2>
-          <p className="text-sm sm:text-base text-slate-600 max-w-2xl mx-auto font-normal">
-            We reject the bloated, confusing complexity typical of old-school Shopify apps. Every product we build adheres to four non-negotiable principles.
+
+          {/* 3. Description */}
+          <p className="mt-4 sm:mt-5 text-[15px] sm:text-[16px] text-[#475569] max-w-2xl mx-auto leading-relaxed font-normal">
+            We create thoughtfully designed ecommerce applications that simplify everyday challenges, streamline store operations, and give merchants the tools they need to build better shopping experiences and grow their businesses with confidence.
           </p>
         </div>
 
-        {/* 4 Value Cards */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
-          {valueProps.map((prop, index) => {
-            const IconComponent = iconMap[prop.icon as keyof typeof iconMap] || Sparkles;
+        {/* 4 Value Proposition Cards */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-7">
+          {valueProps.map((card) => {
+            const Icon = card.icon;
 
             return (
               <div
-                key={index}
-                className="p-6 rounded-2xl border border-slate-200/80 bg-white hover:border-slate-300 hover:shadow-xs transition-all duration-200 flex flex-col justify-between"
+                key={card.number}
+                className="group p-6 sm:p-7 rounded-[14px] bg-white border border-[#E2E6EB] shadow-[0_4px_20px_rgba(0,0,0,0.02)] hover:border-slate-300 hover:shadow-md transition-all duration-200 flex flex-col justify-between"
               >
                 <div>
-                  <div className="w-12 h-12 rounded-xl bg-slate-100 text-slate-800 flex items-center justify-center mb-5">
-                    <IconComponent className="w-6 h-6 stroke-[1.75]" />
+                  {/* Icon Box */}
+                  <div className="w-11 h-11 rounded-[10px] bg-[#F7F8FA] border border-[#E2E6EB] text-[#111319] flex items-center justify-center mb-5 group-hover:bg-[#0B1120] group-hover:text-white transition-colors duration-200 shadow-2xs">
+                    <Icon className="w-5 h-5 stroke-[1.8]" />
                   </div>
-                  <h3 className="text-lg font-bold text-slate-900 mb-2">
-                    {prop.title}
+
+                  {/* Card Title */}
+                  <h3
+                    style={{
+                      fontFamily:
+                        '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
+                    }}
+                    className="text-lg font-[600] text-[#111319] tracking-[-0.01em]"
+                  >
+                    {card.title}
                   </h3>
-                  <p className="text-sm text-slate-600 leading-relaxed">
-                    {prop.description}
+
+                  {/* Card Description */}
+                  <p className="text-[14px] text-slate-600 leading-relaxed font-normal mt-2">
+                    {card.description}
                   </p>
                 </div>
 
-                <div className="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-xs text-slate-400">
-                  <span>Principle {index + 1}</span>
-                  <span className="w-1.5 h-1.5 rounded-full bg-blue-600" />
+                {/* Bottom Detail Strip */}
+                <div className="mt-6 pt-4 border-t border-[#F1F3F6] flex items-center justify-between text-xs text-slate-400 font-medium">
+                  <span>Principle {card.number}</span>
+                  <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
                 </div>
               </div>
             );
