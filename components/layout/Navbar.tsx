@@ -170,7 +170,7 @@ export function Navbar() {
                       Ecommerce Capabilities
                     </div>
                     <Link
-                      href="/apps/saleloop"
+                      href="/solutions#aov"
                       onClick={() => setSolutionsDropdownOpen(false)}
                       className="flex items-start gap-3 p-2.5 rounded-[6px] hover:bg-slate-50 transition-colors"
                     >
@@ -188,7 +188,7 @@ export function Navbar() {
                     </Link>
 
                     <Link
-                      href="/apps/saleloop"
+                      href="/solutions#subscriptions"
                       onClick={() => setSolutionsDropdownOpen(false)}
                       className="flex items-start gap-3 p-2.5 rounded-[6px] hover:bg-slate-50 transition-colors"
                     >
@@ -204,6 +204,17 @@ export function Navbar() {
                         </p>
                       </div>
                     </Link>
+
+                    <div className="mt-1 pt-1.5 border-t border-slate-100">
+                      <Link
+                        href="/solutions"
+                        onClick={() => setSolutionsDropdownOpen(false)}
+                        className="flex items-center justify-between p-2 rounded-[6px] hover:bg-slate-50 text-xs font-semibold text-slate-800 transition-colors"
+                      >
+                        <span>View All Solutions Overview</span>
+                        <ArrowUpRight className="w-3.5 h-3.5 text-slate-400" />
+                      </Link>
+                    </div>
                   </div>
                 )}
               </div>
@@ -296,9 +307,16 @@ export function Navbar() {
               className="flex items-center justify-between px-3 py-2 rounded-xl text-sm font-semibold text-slate-800 hover:bg-slate-200/60 pl-6"
             >
               <span>SaleLoop (Shopify)</span>
-              <span className="text-[10px] bg-blue-100 text-blue-700 font-bold px-1.5 py-0.2 rounded">
+              <span className="text-[10px] bg-emerald-50 text-emerald-700 font-semibold px-2 py-0.5 rounded-[4px] border border-emerald-200/60">
                 Featured
               </span>
+            </Link>
+            <Link
+              href="/solutions"
+              onClick={() => setMobileMenuOpen(false)}
+              className="block px-3 py-2 rounded-xl text-sm font-semibold text-slate-800 hover:bg-slate-200/60"
+            >
+              Solutions
             </Link>
             <Link
               href="/about"

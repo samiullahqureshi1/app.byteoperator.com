@@ -114,7 +114,7 @@ export function Footer() {
               <ul className="space-y-2 text-[13px] text-slate-400 font-normal">
                 <li>
                   <Link
-                    href="/apps/saleloop"
+                    href="/solutions#aov"
                     className="hover:text-white transition-colors"
                   >
                     Higher Order Value
@@ -122,7 +122,7 @@ export function Footer() {
                 </li>
                 <li>
                   <Link
-                    href="/apps/saleloop"
+                    href="/solutions#subscriptions"
                     className="hover:text-white transition-colors"
                   >
                     Recurring Revenue
@@ -130,26 +130,26 @@ export function Footer() {
                 </li>
                 <li>
                   <Link
-                    href="/apps"
+                    href="/solutions#consolidation"
                     className="hover:text-white transition-colors"
                   >
-                    Checkout Sync
+                    App Consolidation
                   </Link>
                 </li>
                 <li>
                   <Link
-                    href="/apps"
+                    href="/solutions#performance"
                     className="hover:text-white transition-colors"
                   >
-                    Self-Service Portal
+                    Native Checkout Sync
                   </Link>
                 </li>
                 <li>
                   <Link
-                    href="/apps"
-                    className="hover:text-white transition-colors"
+                    href="/solutions"
+                    className="hover:text-white transition-colors text-slate-300 font-medium pt-1 block"
                   >
-                    Store Automation
+                    All Solutions →
                   </Link>
                 </li>
               </ul>
