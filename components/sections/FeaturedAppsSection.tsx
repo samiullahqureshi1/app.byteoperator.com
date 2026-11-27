@@ -7,7 +7,6 @@ import { appsData } from "@/data/apps";
 import {
   ArrowRight,
   ExternalLink,
-  Sparkles,
   CheckCircle2,
 } from "lucide-react";
 
@@ -178,30 +177,6 @@ export function FeaturedAppsSection() {
               </Link>
             </div>
           </div>
-        </div>
-
-        {/* Future Pipeline Strip */}
-        <div className="mt-12 p-6 rounded-[12px] border border-dashed border-slate-300 bg-white/60 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
-          <div className="flex items-center gap-3">
-            <div className="w-9 h-9 rounded-[8px] bg-slate-100 text-slate-800 flex items-center justify-center shrink-0">
-              <Sparkles className="w-4 h-4 text-slate-700" />
-            </div>
-            <div>
-              <span className="text-sm font-[600] text-[#111319] block">
-                More Shopify Apps in Active Development
-              </span>
-              <span className="text-xs text-slate-500 font-normal">
-                Quarterly roadmap targeting checkout extensibility and merchant automation.
-              </span>
-            </div>
-          </div>
-
-          <Link
-            href="/apps"
-            className="text-xs font-semibold text-slate-800 hover:text-black hover:underline shrink-0"
-          >
-            View Applications Directory →
-          </Link>
         </div>
       </div>
     </section>
