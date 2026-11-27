@@ -19,34 +19,68 @@ import { cn } from "@/lib/utils";
 
 const faqs = [
   {
+    category: "Installation",
     q: "How do I install ByteOperator apps on my Shopify store?",
     a: "Once an app has completed the Shopify App Store review process, you can install it directly from the Shopify App Store with one click. For apps currently in review like SaleLoop, merchants can request early access or install immediately onto Shopify partner/development stores via the dedicated product site.",
   },
   {
+    category: "Review Status",
     q: "What is the current status of SaleLoop?",
     a: "SaleLoop has been submitted for official Shopify App Store review. During this review phase, full documentation, interactive demos, and development store access are available on https://saleloop.byteoperator.com.",
   },
   {
+    category: "Architecture & Speed",
     q: "Will your apps slow down my Shopify store's loading speed?",
     a: "No. All ByteOperator Apps are engineered using Shopify's native Theme App Extensions and Checkout Extensibility. Calculations execute server-side via Shopify Functions without blocking primary storefront rendering or dragging down Core Web Vitals scores.",
   },
   {
-    q: "How do I get technical assistance or report an issue?",
-    a: `You can reach our dedicated technical support team directly by emailing ${siteConfig.contact.supportEmail}. Our software engineers review all inquiries and typically respond within 24 business hours.`,
-  },
-  {
+    category: "Store Compatibility",
     q: "Are your apps compatible with Online Store 2.0 themes?",
-    a: "Yes. All our apps are 100% compliant with Shopify Online Store 2.0. Widgets can be added, customized, and reordered directly in the Shopify Theme Editor without modifying Liquid template code.",
+    a: "Yes. All our apps are 100% compliant with Shopify Online Store 2.0. Widgets can be added, customized, and reordered directly in the Shopify Theme Editor without modifying Liquid template code or breaking theme updates.",
   },
   {
+    category: "Billing & Testing",
     q: "Can I test the apps before paying for a subscription?",
-    a: "Yes. All ByteOperator applications are completely free to test, configure, and evaluate on Shopify partner and development stores for as long as you need before publishing to a production store.",
+    a: "Yes. All ByteOperator applications are completely free to test, configure, and evaluate on Shopify partner and development stores for as long as you need before publishing to a live production store.",
+  },
+  {
+    category: "Support & SLA",
+    q: "How do I get technical assistance or report an issue?",
+    a: `You can reach our dedicated technical support team directly by emailing ${siteConfig.contact.supportEmail}. Our software engineers review all inquiries directly and typically respond within 24 business hours.`,
+  },
+  {
+    category: "Discounts & Checkout",
+    q: "How do discount combinations work with native Shopify checkout?",
+    a: "Our discount engines leverage Shopify Functions to respect your store's native discount combination rules. You can configure whether quantity tier discounts combine with promotional coupon codes, order discounts, or free shipping rules directly from the app dashboard.",
+  },
+  {
+    category: "Subscriptions",
+    q: "Can customers manage their own recurring subscriptions?",
+    a: "Yes. SaleLoop includes a native customer account portal extension. Customers can view upcoming renewal dates, skip the next scheduled delivery, pause or resume subscriptions, adjust delivery frequencies, and update payment details without opening merchant support tickets.",
   },
 ];
 
 export default function SupportPage() {
   const [openFaq, setOpenFaq] = useState<number | null>(0);
   const [selectedProduct, setSelectedProduct] = useState<string>("saleloop");
+  const [selectedCategory, setSelectedCategory] = useState<string>("All");
+
+  const categories = [
+    "All",
+    "Installation",
+    "Architecture & Speed",
+    "Billing & Testing",
+    "Subscriptions",
+  ];
+
+  const filteredFaqs =
+    selectedCategory === "All"
+      ? faqs
+      : faqs.filter(
+          (f) =>
+            f.category.toLowerCase().includes(selectedCategory.toLowerCase()) ||
+            selectedCategory.toLowerCase().includes(f.category.toLowerCase())
+        );
 
   return (
     <div className="relative overflow-hidden py-12 sm:py-16 md:py-20 bg-[#F7F8FA]">
@@ -268,57 +302,114 @@ export default function SupportPage() {
         </section>
 
         {/* =========================================================================
-            4. FREQUENTLY ASKED QUESTIONS (ACCORDION)
+            4. FREQUENTLY ASKED QUESTIONS (PROFESSIONAL SPLIT LAYOUT)
            ========================================================================= */}
         <section className="py-14 sm:py-20 border-t border-[#E2E6EB]/80">
-          <div className="max-w-3xl mb-10">
-            <span className="text-xs font-mono font-semibold tracking-wider text-slate-500 uppercase block mb-2">
-              FREQUENTLY ASKED QUESTIONS
-            </span>
-            <h2
-              style={{
-                fontFamily:
-                  '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
-              }}
-              className="text-2xl sm:text-4xl font-[600] text-[#111319] tracking-[-0.02em] leading-tight"
-            >
-              Common questions from Shopify merchants.
-            </h2>
-          </div>
-
-          <div className="max-w-4xl space-y-3">
-            {faqs.map((faq, index) => {
-              const isOpen = openFaq === index;
-              return (
-                <div
-                  key={index}
-                  className="border border-[#E2E6EB] rounded-[12px] overflow-hidden bg-white shadow-2xs transition-colors"
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+            {/* Left Column: Heading, Subtitle & Category Filter */}
+            <div className="lg:col-span-5 space-y-6 lg:sticky lg:top-24">
+              <div>
+                <span className="text-xs font-mono font-semibold tracking-wider text-slate-500 uppercase block mb-2">
+                  FREQUENTLY ASKED QUESTIONS
+                </span>
+                <h2
+                  style={{
+                    fontFamily:
+                      '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
+                  }}
+                  className="text-2xl sm:text-4xl font-[600] text-[#111319] tracking-[-0.02em] leading-tight"
                 >
-                  <button
-                    type="button"
-                    onClick={() => setOpenFaq(isOpen ? null : index)}
-                    className="w-full text-left px-5 py-4 flex items-center justify-between gap-4 hover:bg-[#FAFBFC] transition-colors cursor-pointer outline-none select-none"
-                    aria-expanded={isOpen}
-                  >
-                    <span className="font-[600] text-slate-900 text-[14px] sm:text-[15px]">
-                      {faq.q}
-                    </span>
-                    <ChevronDown
-                      className={cn(
-                        "w-4 h-4 text-slate-400 shrink-0 transition-transform duration-200",
-                        isOpen && "transform rotate-180 text-slate-900"
-                      )}
-                    />
-                  </button>
+                  Common questions from Shopify merchants.
+                </h2>
+                <p className="mt-3 text-[15px] text-[#5B6376] leading-relaxed">
+                  Clear, direct answers regarding installation, store speed, theme compatibility, and Shopify App Store review status.
+                </p>
+              </div>
 
-                  {isOpen && (
-                    <div className="px-5 pb-5 pt-1 text-[14px] text-[#5B6376] leading-relaxed border-t border-[#F1F3F6]">
-                      {faq.a}
-                    </div>
-                  )}
+              {/* Category Filters */}
+              <div className="space-y-2">
+                <span className="text-xs font-semibold text-slate-400 uppercase tracking-wider block">
+                  Filter by Topic:
+                </span>
+                <div className="flex flex-wrap gap-2">
+                  {categories.map((cat) => (
+                    <button
+                      key={cat}
+                      type="button"
+                      onClick={() => {
+                        setSelectedCategory(cat);
+                        setOpenFaq(0);
+                      }}
+                      className={cn(
+                        "px-3 py-1.5 rounded-[6px] text-xs font-medium transition-all cursor-pointer outline-none select-none",
+                        selectedCategory === cat
+                          ? "bg-[#0B1120] text-white shadow-2xs"
+                          : "bg-white text-slate-700 hover:bg-slate-50 border border-[#E2E6EB]"
+                      )}
+                    >
+                      {cat}
+                    </button>
+                  ))}
                 </div>
-              );
-            })}
+              </div>
+
+              {/* Direct Help Callout */}
+              <div className="pt-4 border-t border-[#E2E6EB]/60 space-y-2.5">
+                <span className="text-xs font-semibold text-slate-900 block">
+                  Have a specific question about your store?
+                </span>
+                <p className="text-xs text-[#5B6376] leading-relaxed">
+                  Our engineers are ready to review your theme architecture or test store setup directly.
+                </p>
+                <a
+                  href={`mailto:${siteConfig.contact.supportEmail}?subject=Merchant Question - ByteOperator Apps`}
+                  className="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-700 hover:text-emerald-800 transition-colors"
+                >
+                  <span>Ask a question via email</span>
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </a>
+              </div>
+            </div>
+
+            {/* Right Column: Sleek Unboxed Accordion List */}
+            <div className="lg:col-span-7 divide-y divide-[#E2E6EB]/80 border-y border-[#E2E6EB]/80">
+              {filteredFaqs.map((faq, index) => {
+                const isOpen = openFaq === index;
+                return (
+                  <div key={index} className="py-5 transition-colors">
+                    <button
+                      type="button"
+                      onClick={() => setOpenFaq(isOpen ? null : index)}
+                      className="w-full text-left flex items-start justify-between gap-4 group cursor-pointer outline-none select-none"
+                      aria-expanded={isOpen}
+                    >
+                      <div className="space-y-1 pr-2">
+                        <span className="text-[11px] font-mono font-semibold uppercase tracking-wider text-slate-400 block">
+                          {faq.category}
+                        </span>
+                        <h3 className="font-[600] text-slate-900 text-[15px] sm:text-[16px] group-hover:text-black transition-colors leading-snug">
+                          {faq.q}
+                        </h3>
+                      </div>
+                      <div className="w-7 h-7 rounded-full bg-white border border-[#E2E6EB] group-hover:border-slate-400 flex items-center justify-center shrink-0 mt-1 shadow-2xs transition-colors">
+                        <ChevronDown
+                          className={cn(
+                            "w-3.5 h-3.5 text-slate-500 transition-transform duration-200",
+                            isOpen && "transform rotate-180 text-[#111319]"
+                          )}
+                        />
+                      </div>
+                    </button>
+
+                    {isOpen && (
+                      <div className="mt-3 text-[14px] sm:text-[15px] text-[#5B6376] leading-relaxed pr-6 animate-in fade-in duration-150">
+                        {faq.a}
+                      </div>
+                    )}
+                  </div>
+                );
+              })}
+            </div>
           </div>
         </section>
 
