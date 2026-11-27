@@ -17,11 +17,11 @@ export default function HomePage() {
       {/* Section 3: Why Choose ByteOperator Apps */}
       <WhyChooseUs />
 
-      {/* Section 4: From Discovery to Growth, Made Simple */}
-      <HowItWorksSection />
-
-      {/* Section 5: Thoughtfully Engineered Software for Modern Commerce */}
+      {/* Section 4: Thoughtfully Engineered Software for Modern Commerce */}
       <PhilosophySection />
+
+      {/* Section 5: From Discovery to Growth, Made Simple */}
+      <HowItWorksSection />
     </div>
   );
 }
