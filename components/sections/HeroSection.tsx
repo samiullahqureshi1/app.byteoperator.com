@@ -10,7 +10,7 @@ export function HeroSection() {
       {/* Subtle dot coordinate pattern matching SaaSFrame */}
       <div className="absolute inset-0 bg-dot-pattern opacity-40 pointer-events-none" />
 
-      <div className="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <div className="relative w-full px-4 sm:px-6 lg:px-8 text-center">
         {/* 1. Eyebrow Badge */}
         <div className="inline-flex items-center gap-2 mb-4 sm:mb-5">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-[8px] bg-white border border-[#E2E6EB] shadow-2xs hover:border-slate-300 transition-colors">

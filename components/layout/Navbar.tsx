@@ -62,7 +62,7 @@ export function Navbar() {
         isScrolled ? "bg-[#F7F8FA]/95 backdrop-blur-md shadow-2xs" : ""
       )}
     >
-      <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="w-full px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16 gap-4">
           {/* 1. Left: Official Brand Logo with integrated 'apps' */}
           <div className="flex items-center shrink-0">
