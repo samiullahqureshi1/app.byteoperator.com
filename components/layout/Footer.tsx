@@ -1,7 +1,8 @@
 import React from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { siteConfig } from "@/data/siteConfig";
-import { Layers, ArrowUpRight, ShieldCheck, Mail } from "lucide-react";
+import { ArrowUpRight, ShieldCheck, Mail } from "lucide-react";
 
 export function Footer() {
   const currentYear = 2026;
@@ -14,13 +15,17 @@ export function Footer() {
           <div className="md:col-span-2 space-y-4">
             <Link
               href="/"
-              className="inline-flex items-center gap-2.5 group focus-visible:outline-none"
+              className="inline-flex items-center gap-2 group focus-visible:outline-none"
             >
-              <div className="w-7 h-7 rounded-md bg-slate-900 text-white flex items-center justify-center">
-                <Layers className="w-4 h-4" />
-              </div>
-              <span className="font-semibold text-slate-900 tracking-tight text-base">
-                ByteOperator <span className="text-blue-600 font-normal">Apps</span>
+              <Image
+                src="/images/byteoperator-logo.png"
+                alt="ByteOperator"
+                width={160}
+                height={28}
+                className="h-7 w-auto object-contain"
+              />
+              <span className="text-[10px] font-bold uppercase tracking-wider bg-blue-50 text-blue-600 border border-blue-200/60 px-2 py-0.5 rounded-md shadow-2xs">
+                Apps
               </span>
             </Link>
             <p className="text-slate-600 text-sm max-w-sm leading-relaxed">

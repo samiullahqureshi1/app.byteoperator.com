@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect, useRef } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { siteConfig } from "@/data/siteConfig";
 import {
@@ -63,27 +64,23 @@ export function Navbar() {
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16 gap-4">
-          {/* 1. Left: Brand Logo (SaaSFrame aesthetic) */}
+          {/* 1. Left: Official Brand Logo */}
           <div className="flex items-center gap-6 shrink-0">
             <Link
               href="/"
-              className="flex items-center gap-2.5 group focus-visible:outline-none"
+              className="flex items-center gap-2 group focus-visible:outline-none"
             >
-              {/* Modern sleek diagonal icon badge matching SaaSFrame style */}
-              <div className="w-7 h-7 rounded-lg bg-slate-900 group-hover:bg-blue-600 transition-colors flex items-center justify-center text-white shadow-2xs">
-                <div className="flex flex-col gap-0.5 items-center justify-center">
-                  <span className="w-3.5 h-1 bg-white rounded-full -rotate-12 translate-x-0.5"></span>
-                  <span className="w-3.5 h-1 bg-blue-400 rounded-full -rotate-12 -translate-x-0.5"></span>
-                </div>
-              </div>
-              <div className="flex items-center gap-1.5">
-                <span className="font-bold text-slate-900 tracking-tight text-base sm:text-lg">
-                  ByteOperator
-                </span>
-                <span className="font-semibold text-blue-600 text-base sm:text-lg">
-                  Apps
-                </span>
-              </div>
+              <Image
+                src="/images/byteoperator-logo.png"
+                alt="ByteOperator"
+                width={170}
+                height={30}
+                className="h-7 sm:h-8 w-auto object-contain"
+                priority
+              />
+              <span className="text-[11px] font-bold uppercase tracking-wider bg-blue-50 text-blue-600 border border-blue-200/60 px-2 py-0.5 rounded-md shadow-2xs">
+                Apps
+              </span>
             </Link>
           </div>
 
