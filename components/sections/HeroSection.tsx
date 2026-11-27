@@ -21,19 +21,19 @@ export function HeroSection() {
           </div>
         </div>
 
-        {/* 2. Main Headline (Exact Onest Variable, 600 weight, two-tone color contrast) */}
+        {/* 2. Main Headline (Exact Onest Variable, 68px, 600 weight, 69.36px line height) */}
         <h1
           style={{
             fontFamily:
               '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
           }}
-          className="text-4xl sm:text-6xl lg:text-[66px] font-[600] tracking-[-0.03em] leading-[1.1] lg:leading-[72px] max-w-5xl mx-auto select-none"
+          className="text-4xl sm:text-6xl lg:text-[68px] font-[600] tracking-[-0.03em] leading-[1.08] lg:leading-[69.36px] max-w-4xl mx-auto select-none"
         >
           <span className="text-[#111319] block">
-            Powerful Ecommerce Apps
+            Find the apps your store
           </span>
-          <span className="block mt-1 sm:mt-2 text-[#5B6376]">
-            That Help Your Business Grow Smarter
+          <span className="block mt-1 sm:mt-1.5 text-[#5B6376]">
+            needs to thrive.
           </span>
         </h1>
 
