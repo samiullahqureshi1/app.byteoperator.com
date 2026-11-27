@@ -9,10 +9,13 @@ import {
   ChevronDown,
   Layers,
   ArrowUpRight,
+  ArrowRight,
   Menu,
   X,
   TrendingUp,
   Repeat,
+  Zap,
+  Clock,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 
@@ -92,7 +95,12 @@ export function Navbar() {
                     setAppsDropdownOpen(!appsDropdownOpen);
                     setSolutionsDropdownOpen(false);
                   }}
-                  className="flex items-center gap-1.5 hover:text-[#111319] transition-colors cursor-pointer select-none"
+                  className={cn(
+                    "flex items-center gap-1.5 transition-colors cursor-pointer select-none outline-none focus:outline-none focus-visible:outline-none",
+                    appsDropdownOpen
+                      ? "text-[#111319] font-semibold"
+                      : "text-[#475569] hover:text-[#111319]"
+                  )}
                 >
                   <span>Apps</span>
                   <ChevronDown
@@ -105,41 +113,89 @@ export function Navbar() {
 
                 {/* Dropdown Menu */}
                 {appsDropdownOpen && (
-                  <div className="absolute top-full left-0 mt-3 w-72 bg-white rounded-[8px] border border-slate-200/90 shadow-xl p-2.5 z-50 animate-in fade-in zoom-in-95 duration-150">
-                    <div className="px-2.5 py-1.5 text-[11px] font-bold uppercase tracking-wider text-slate-400">
-                      Current Applications
+                  <div className="absolute top-full left-0 mt-3.5 w-[420px] bg-white rounded-[16px] border border-[#E2E6EB] shadow-[0_20px_48px_-8px_rgba(17,19,25,0.12),0_1px_3px_rgba(17,19,25,0.04)] p-4 z-50 animate-in fade-in zoom-in-[0.98] duration-150">
+                    <div className="text-[11px] font-semibold uppercase tracking-wider text-slate-400 mb-2.5 px-1">
+                      Featured Application
                     </div>
+
+                    {/* SaleLoop Flagship Card */}
                     <Link
                       href="/apps/saleloop"
                       onClick={() => setAppsDropdownOpen(false)}
-                      className="flex items-start gap-3 p-2.5 rounded-[6px] hover:bg-slate-50 transition-colors group"
+                      className="flex items-start gap-3.5 p-3 rounded-[12px] hover:bg-[#F7F8FA] border border-transparent hover:border-[#E2E6EB] transition-all group"
                     >
-                      <div className="w-8 h-8 rounded-[6px] bg-blue-50 text-blue-600 flex items-center justify-center shrink-0 mt-0.5 group-hover:scale-105 transition-transform">
-                        <Layers className="w-4 h-4" />
+                      <div className="relative w-11 h-11 rounded-[10px] overflow-hidden border border-[#E2E6EB] bg-white shadow-2xs shrink-0 mt-0.5 group-hover:scale-105 transition-transform">
+                        <Image
+                          src="/images/saleloop-icon.svg"
+                          alt="SaleLoop Icon"
+                          width={44}
+                          height={44}
+                          className="w-full h-full object-contain"
+                        />
                       </div>
-                      <div>
-                        <div className="flex items-center gap-1.5">
-                          <span className="font-semibold text-slate-900 text-xs">
+                      <div className="flex-1 min-w-0">
+                        <div className="flex items-center gap-2">
+                          <span className="font-[600] text-slate-900 text-[14px]">
                             SaleLoop
                           </span>
-                          <span className="text-[10px] bg-blue-100 text-blue-700 font-bold px-1.5 py-0.2 rounded">
-                            Featured
+                          <span className="text-[10px] bg-emerald-50 text-emerald-700 font-semibold px-2 py-0.5 rounded-[4px] border border-emerald-200/60">
+                            Shopify SaaS
                           </span>
                         </div>
-                        <p className="text-[11px] text-slate-500 leading-tight mt-0.5">
-                          Quantity breaks & recurring subscriptions
+                        <p className="text-[12px] font-medium text-slate-700 mt-0.5">
+                          Bigger Orders. Repeat Customers.
+                        </p>
+                        <p className="text-[11px] text-[#5B6376] leading-relaxed mt-1">
+                          Combines quantity volume discounts and Subscribe & Save into one cohesive app.
                         </p>
                       </div>
                     </Link>
 
-                    <Link
-                      href="/apps"
-                      onClick={() => setAppsDropdownOpen(false)}
-                      className="flex items-center justify-between p-2.5 rounded-[6px] hover:bg-slate-50 text-xs text-blue-600 font-semibold border-t border-slate-100 mt-1"
-                    >
-                      <span>Browse All Apps</span>
-                      <ArrowUpRight className="w-3.5 h-3.5" />
-                    </Link>
+                    {/* Pipeline Apps */}
+                    <div className="text-[11px] font-semibold uppercase tracking-wider text-slate-400 mt-3.5 mb-2 px-1">
+                      In Development
+                    </div>
+
+                    <div className="space-y-1.5">
+                      <div className="flex items-center justify-between p-2.5 rounded-[8px] bg-[#F7F8FA] border border-[#E2E6EB]/60">
+                        <div className="flex items-center gap-2.5">
+                          <div className="w-2 h-2 rounded-full bg-amber-500 animate-pulse" />
+                          <span className="text-xs font-medium text-slate-700">
+                            Checkout Enhancements & Bundles
+                          </span>
+                        </div>
+                        <span className="text-[10px] font-medium text-slate-500 bg-white px-2 py-0.5 rounded-[4px] border border-slate-200">
+                          In Engineering
+                        </span>
+                      </div>
+
+                      <div className="flex items-center justify-between p-2.5 rounded-[8px] bg-[#F7F8FA] border border-[#E2E6EB]/60">
+                        <div className="flex items-center gap-2.5">
+                          <div className="w-2 h-2 rounded-full bg-slate-400" />
+                          <span className="text-xs font-medium text-slate-700">
+                            Merchant Operations Assistant
+                          </span>
+                        </div>
+                        <span className="text-[10px] font-medium text-slate-500 bg-white px-2 py-0.5 rounded-[4px] border border-slate-200">
+                          In Planning
+                        </span>
+                      </div>
+                    </div>
+
+                    {/* Bottom Action Footer */}
+                    <div className="-mx-4 -mb-4 mt-4 px-4 py-3 rounded-b-[16px] bg-[#F7F8FA] border-t border-[#E2E6EB] flex items-center justify-between">
+                      <Link
+                        href="/apps"
+                        onClick={() => setAppsDropdownOpen(false)}
+                        className="text-xs font-semibold text-slate-800 hover:text-black flex items-center gap-1.5 transition-colors"
+                      >
+                        <span>Explore Full Apps Directory</span>
+                        <ArrowRight className="w-3.5 h-3.5" />
+                      </Link>
+                      <span className="text-[11px] text-slate-400 font-medium">
+                        3 Products
+                      </span>
+                    </div>
                   </div>
                 )}
               </div>
@@ -152,7 +208,12 @@ export function Navbar() {
                     setSolutionsDropdownOpen(!solutionsDropdownOpen);
                     setAppsDropdownOpen(false);
                   }}
-                  className="flex items-center gap-1.5 hover:text-[#111319] transition-colors cursor-pointer select-none"
+                  className={cn(
+                    "flex items-center gap-1.5 transition-colors cursor-pointer select-none outline-none focus:outline-none focus-visible:outline-none",
+                    solutionsDropdownOpen
+                      ? "text-[#111319] font-semibold"
+                      : "text-[#475569] hover:text-[#111319]"
+                  )}
                 >
                   <span>Solutions</span>
                   <ChevronDown
@@ -165,55 +226,90 @@ export function Navbar() {
 
                 {/* Solutions Dropdown Menu */}
                 {solutionsDropdownOpen && (
-                  <div className="absolute top-full left-0 mt-3 w-80 bg-white rounded-[8px] border border-slate-200/90 shadow-xl p-2.5 z-50 animate-in fade-in zoom-in-95 duration-150">
-                    <div className="px-2.5 py-1.5 text-[11px] font-bold uppercase tracking-wider text-slate-400">
+                  <div className="absolute top-full left-0 mt-3.5 w-[500px] bg-white rounded-[16px] border border-[#E2E6EB] shadow-[0_20px_48px_-8px_rgba(17,19,25,0.12),0_1px_3px_rgba(17,19,25,0.04)] p-4 z-50 animate-in fade-in zoom-in-[0.98] duration-150">
+                    <div className="text-[11px] font-semibold uppercase tracking-wider text-slate-400 mb-2.5 px-1">
                       Ecommerce Capabilities
                     </div>
-                    <Link
-                      href="/solutions#aov"
-                      onClick={() => setSolutionsDropdownOpen(false)}
-                      className="flex items-start gap-3 p-2.5 rounded-[6px] hover:bg-slate-50 transition-colors"
-                    >
-                      <div className="w-8 h-8 rounded-[6px] bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0 mt-0.5">
-                        <TrendingUp className="w-4 h-4" />
-                      </div>
-                      <div>
-                        <span className="font-semibold text-slate-900 text-xs block">
+
+                    <div className="grid grid-cols-2 gap-2">
+                      <Link
+                        href="/solutions#aov"
+                        onClick={() => setSolutionsDropdownOpen(false)}
+                        className="flex flex-col p-3 rounded-[10px] hover:bg-[#F7F8FA] border border-transparent hover:border-[#E2E6EB] transition-all group"
+                      >
+                        <div className="w-8 h-8 rounded-[8px] bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0 mb-2 group-hover:scale-105 transition-transform">
+                          <TrendingUp className="w-4 h-4" />
+                        </div>
+                        <span className="font-[600] text-slate-900 text-xs">
                           Volume Discounts & AOV
                         </span>
-                        <p className="text-[11px] text-slate-500 leading-tight mt-0.5">
-                          Tiered pricing breaks applied automatically
+                        <p className="text-[11px] text-[#5B6376] leading-relaxed mt-1">
+                          Incentivize multi-unit carts with tiered price breaks applied automatically.
                         </p>
-                      </div>
-                    </Link>
+                      </Link>
 
-                    <Link
-                      href="/solutions#subscriptions"
-                      onClick={() => setSolutionsDropdownOpen(false)}
-                      className="flex items-start gap-3 p-2.5 rounded-[6px] hover:bg-slate-50 transition-colors"
-                    >
-                      <div className="w-8 h-8 rounded-[6px] bg-indigo-50 text-indigo-600 flex items-center justify-center shrink-0 mt-0.5">
-                        <Repeat className="w-4 h-4" />
-                      </div>
-                      <div>
-                        <span className="font-semibold text-slate-900 text-xs block">
+                      <Link
+                        href="/solutions#subscriptions"
+                        onClick={() => setSolutionsDropdownOpen(false)}
+                        className="flex flex-col p-3 rounded-[10px] hover:bg-[#F7F8FA] border border-transparent hover:border-[#E2E6EB] transition-all group"
+                      >
+                        <div className="w-8 h-8 rounded-[8px] bg-indigo-50 text-indigo-600 flex items-center justify-center shrink-0 mb-2 group-hover:scale-105 transition-transform">
+                          <Repeat className="w-4 h-4" />
+                        </div>
+                        <span className="font-[600] text-slate-900 text-xs">
                           Subscribe & Save Retention
                         </span>
-                        <p className="text-[11px] text-slate-500 leading-tight mt-0.5">
-                          Flexible customer recurring deliveries
+                        <p className="text-[11px] text-[#5B6376] leading-relaxed mt-1">
+                          Build recurring revenue with flexible delivery intervals & self-service portal.
                         </p>
-                      </div>
-                    </Link>
+                      </Link>
 
-                    <div className="mt-1 pt-1.5 border-t border-slate-100">
+                      <Link
+                        href="/solutions#consolidation"
+                        onClick={() => setSolutionsDropdownOpen(false)}
+                        className="flex flex-col p-3 rounded-[10px] hover:bg-[#F7F8FA] border border-transparent hover:border-[#E2E6EB] transition-all group"
+                      >
+                        <div className="w-8 h-8 rounded-[8px] bg-amber-50 text-amber-600 flex items-center justify-center shrink-0 mb-2 group-hover:scale-105 transition-transform">
+                          <Layers className="w-4 h-4" />
+                        </div>
+                        <span className="font-[600] text-slate-900 text-xs">
+                          App Consolidation
+                        </span>
+                        <p className="text-[11px] text-[#5B6376] leading-relaxed mt-1">
+                          Eliminate multi-app fatigue with unified tools in one cohesive dashboard.
+                        </p>
+                      </Link>
+
+                      <Link
+                        href="/solutions#performance"
+                        onClick={() => setSolutionsDropdownOpen(false)}
+                        className="flex flex-col p-3 rounded-[10px] hover:bg-[#F7F8FA] border border-transparent hover:border-[#E2E6EB] transition-all group"
+                      >
+                        <div className="w-8 h-8 rounded-[8px] bg-slate-100 text-slate-700 flex items-center justify-center shrink-0 mb-2 group-hover:scale-105 transition-transform">
+                          <Zap className="w-4 h-4" />
+                        </div>
+                        <span className="font-[600] text-slate-900 text-xs">
+                          Native Checkout Extensibility
+                        </span>
+                        <p className="text-[11px] text-[#5B6376] leading-relaxed mt-1">
+                          Shopify Functions server-side speed with zero storefront script drag.
+                        </p>
+                      </Link>
+                    </div>
+
+                    {/* Bottom Action Footer */}
+                    <div className="-mx-4 -mb-4 mt-4 px-4 py-3 rounded-b-[16px] bg-[#F7F8FA] border-t border-[#E2E6EB] flex items-center justify-between">
                       <Link
                         href="/solutions"
                         onClick={() => setSolutionsDropdownOpen(false)}
-                        className="flex items-center justify-between p-2 rounded-[6px] hover:bg-slate-50 text-xs font-semibold text-slate-800 transition-colors"
+                        className="text-xs font-semibold text-slate-800 hover:text-black flex items-center gap-1.5 transition-colors"
                       >
-                        <span>View All Solutions Overview</span>
-                        <ArrowUpRight className="w-3.5 h-3.5 text-slate-400" />
+                        <span>Explore All Ecommerce Solutions</span>
+                        <ArrowRight className="w-3.5 h-3.5" />
                       </Link>
+                      <span className="text-[11px] text-slate-400 font-medium">
+                        Overview →
+                      </span>
                     </div>
                   </div>
                 )}
