@@ -108,14 +108,19 @@ export function HeroSection() {
             SaaS UI & UX design inspiration
           </p>
 
-          {/* 3. Main Headline (Exact Typography, Tight Line Gap & Two-Tone Coloring) */}
-          <h1 className="text-5xl sm:text-7xl lg:text-[78px] font-bold tracking-[-0.038em] leading-[1.02] sm:leading-[1.04] max-w-4xl mx-auto select-none">
+          {/* 3. Main Headline (Exact Onest Variable, 68px, 600 weight, 69.36px line height) */}
+          <h1
+            style={{
+              fontFamily: '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
+            }}
+            className="text-4xl sm:text-6xl lg:text-[68px] font-[600] tracking-[-0.03em] leading-[1.08] lg:leading-[69.36px] max-w-4xl mx-auto select-none"
+          >
             <span className="text-[#111319] block">
               Find the apps you
             </span>
-            <span className="block mt-1.5 sm:mt-2">
+            <span className="block mt-1 sm:mt-1.5">
               <span className="text-[#111319]">were </span>
-              <span className="text-[#5B6376] font-medium">
+              <span className="text-[#5B6376]">
                 about to build.
               </span>
             </span>
