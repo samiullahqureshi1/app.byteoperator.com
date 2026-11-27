@@ -6,7 +6,7 @@ import { ArrowRight, ArrowUpRight } from "lucide-react";
 
 export function HeroSection() {
   return (
-    <section className="relative overflow-hidden pt-14 pb-20 md:pt-24 md:pb-32 bg-[#F7F8FA]">
+    <section className="relative overflow-hidden pt-12 pb-8 sm:pt-16 sm:pb-10 md:pt-20 md:pb-12 bg-[#F7F8FA]">
       {/* Subtle dot coordinate pattern matching SaaSFrame */}
       <div className="absolute inset-0 bg-dot-pattern opacity-40 pointer-events-none" />
 
