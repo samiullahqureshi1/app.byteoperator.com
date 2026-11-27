@@ -7,14 +7,14 @@ export function FeaturedAppsSection() {
     <section id="apps" className="py-20 sm:py-28 bg-[#F7F8FA] border-t border-slate-200/80">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
-        <div className="max-w-3xl mx-auto text-center space-y-4 mb-16">
-          <span className="text-xs font-semibold tracking-wider text-blue-600 uppercase">
+        <div className="max-w-3xl mx-auto text-center space-y-3 mb-14">
+          <span className="text-xs font-semibold tracking-wider text-[#0052FF] uppercase">
             Curated Software Portfolio
           </span>
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
+          <h2 className="text-3xl sm:text-4xl font-bold text-[#0B1120] tracking-tight">
             Apps Built to Help Your Business Grow
           </h2>
-          <p className="text-base sm:text-lg text-slate-600">
+          <p className="text-sm sm:text-base text-slate-600 font-normal">
             Discover tools that solve real ecommerce challenges.
           </p>
         </div>

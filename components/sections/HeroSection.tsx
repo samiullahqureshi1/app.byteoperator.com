@@ -112,20 +112,22 @@ export function HeroSection() {
           </div>
 
           {/* 2. Sub-headline Kicker */}
-          <p className="text-[13px] font-semibold text-slate-500 tracking-wide uppercase mb-3">
-            ByteOperator Software Division
-          </p>
+          <div className="flex items-center justify-center gap-1.5 mb-3">
+            <span className="text-[12px] font-semibold text-[#0052FF] tracking-wider uppercase">
+              ByteOperator Software Division
+            </span>
+          </div>
 
-          {/* 3. Main Headline (Exact Typographic Weight Contrast) */}
-          <h1 className="text-4xl sm:text-6xl lg:text-7xl font-extrabold text-[#0B1120] tracking-tight leading-[1.08] max-w-4xl mx-auto">
+          {/* 3. Main Headline (Softened Font Weight & Logo-based Coloring) */}
+          <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-[#0B1120] tracking-tight leading-[1.12] max-w-4xl mx-auto">
             Find the tools you <br />
-            <span className="text-slate-600 font-medium">
+            <span className="text-[#0052FF] font-semibold">
               need to grow your store.
             </span>
           </h1>
 
           {/* 4. Supporting Description */}
-          <p className="mt-6 text-base sm:text-lg text-slate-600 max-w-2xl mx-auto leading-relaxed font-normal">
+          <p className="mt-5 text-sm sm:text-base text-slate-600 max-w-2xl mx-auto leading-relaxed font-normal">
             The Shopify software division by ByteOperator: thoughtfully engineered applications built to increase order value, retain subscribers, and simplify everyday store management.
           </p>
 
@@ -152,31 +154,31 @@ export function HeroSection() {
             <div className="mt-4 flex flex-wrap items-center justify-center gap-2">
               <Link
                 href="/apps/saleloop"
-                className="text-xs font-semibold text-[#1e293b] bg-white hover:bg-slate-100 border border-[#E2E6EB] px-3.5 py-1.5 rounded-xl shadow-2xs transition-colors"
+                className="text-xs font-medium text-slate-700 bg-white hover:text-[#0052FF] hover:border-[#0052FF]/30 border border-[#E2E6EB] px-3.5 py-1.5 rounded-[8px] shadow-2xs transition-colors"
               >
                 Quantity Breaks
               </Link>
               <Link
                 href="/apps/saleloop"
-                className="text-xs font-semibold text-[#1e293b] bg-white hover:bg-slate-100 border border-[#E2E6EB] px-3.5 py-1.5 rounded-xl shadow-2xs transition-colors"
+                className="text-xs font-medium text-slate-700 bg-white hover:text-[#0052FF] hover:border-[#0052FF]/30 border border-[#E2E6EB] px-3.5 py-1.5 rounded-[8px] shadow-2xs transition-colors"
               >
                 Subscribe & Save
               </Link>
               <Link
                 href="/apps/saleloop"
-                className="text-xs font-semibold text-[#1e293b] bg-white hover:bg-slate-100 border border-[#E2E6EB] px-3.5 py-1.5 rounded-xl shadow-2xs transition-colors"
+                className="text-xs font-medium text-slate-700 bg-white hover:text-[#0052FF] hover:border-[#0052FF]/30 border border-[#E2E6EB] px-3.5 py-1.5 rounded-[8px] shadow-2xs transition-colors"
               >
                 Tiered Discounts
               </Link>
               <Link
                 href="/about"
-                className="text-xs font-semibold text-[#1e293b] bg-white hover:bg-slate-100 border border-[#E2E6EB] px-3.5 py-1.5 rounded-xl shadow-2xs transition-colors"
+                className="text-xs font-medium text-slate-700 bg-white hover:text-[#0052FF] hover:border-[#0052FF]/30 border border-[#E2E6EB] px-3.5 py-1.5 rounded-[8px] shadow-2xs transition-colors"
               >
                 Native Checkout
               </Link>
               <Link
                 href="/apps"
-                className="inline-flex items-center gap-1.5 text-xs font-semibold text-white bg-[#0B1120] hover:bg-slate-800 px-4 py-1.5 rounded-xl shadow-xs transition-colors"
+                className="inline-flex items-center gap-1.5 text-xs font-medium text-white bg-[#0B1120] hover:bg-[#0052FF] px-4 py-1.5 rounded-[8px] shadow-xs transition-colors"
               >
                 <span>Browse all apps</span>
                 <ArrowRight className="w-3.5 h-3.5" />
@@ -185,12 +187,12 @@ export function HeroSection() {
           </div>
 
           {/* 7. Animated Floating Tag Preview (Exact SaaSFrame Bottom Floating Element) */}
-          <div className="mt-14 inline-flex items-center gap-2 bg-white/95 border border-[#E2E6EB] px-3.5 py-1.5 rounded-xl shadow-xs text-xs">
-            <span className="font-semibold text-slate-800">
+          <div className="mt-12 inline-flex items-center gap-2 bg-white/95 border border-[#E2E6EB] px-3.5 py-1.5 rounded-[8px] shadow-2xs text-xs">
+            <span className="font-medium text-[#0B1120]">
               &ldquo;saleloop&rdquo;
             </span>
-            <span className="w-1.5 h-1.5 rounded-full bg-blue-600 animate-pulse" />
-            <span className="text-[11px] font-semibold text-blue-600 bg-blue-50 border border-blue-200/60 px-2 py-0.2 rounded-md">
+            <span className="w-1.5 h-1.5 rounded-full bg-[#0052FF] animate-pulse" />
+            <span className="text-[11px] font-medium text-[#0052FF] bg-[#0052FF]/10 border border-[#0052FF]/20 px-2 py-0.5 rounded-[6px]">
               Live Preview Available
             </span>
           </div>

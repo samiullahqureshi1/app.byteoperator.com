@@ -12,11 +12,11 @@ export function CTASection() {
             <Layers className="w-6 h-6" />
           </div>
 
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight max-w-2xl mx-auto">
+          <h2 className="text-3xl sm:text-4xl font-bold text-[#0B1120] tracking-tight max-w-2xl mx-auto">
             Discover Your Next Growth Tool.
           </h2>
 
-          <p className="mt-4 text-base sm:text-lg text-slate-600 max-w-xl mx-auto leading-relaxed">
+          <p className="mt-3 text-sm sm:text-base text-slate-600 max-w-xl mx-auto leading-relaxed font-normal">
             Explore applications built to simplify everyday operations and help your store grow.
           </p>
 

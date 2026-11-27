@@ -22,19 +22,19 @@ export function SaleLoopShowcase({ app }: SaleLoopShowcaseProps) {
     <section className="py-16 sm:py-24 bg-[#F7F8FA] border-t border-slate-200/80 relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
-        <div className="max-w-3xl mx-auto text-center space-y-4 mb-16">
+        <div className="max-w-3xl mx-auto text-center space-y-3 mb-14">
           <div className="inline-flex items-center gap-2">
-            <Badge variant="indigo" className="px-3 py-1 text-xs">
+            <span className="text-xs font-medium px-3 py-1 rounded-[6px] bg-[#0052FF]/10 text-[#0052FF] border border-[#0052FF]/20">
               Featured Flagship Application
-            </Badge>
+            </span>
             <span className="text-xs text-slate-500 font-medium">
               Shopify App Store Submission
             </span>
           </div>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight">
-            Meet <span className="text-blue-600">{app.name}</span>
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#0B1120] tracking-tight">
+            Meet <span className="text-[#0052FF]">SaleLoop</span>
           </h2>
-          <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
+          <p className="text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
             {app.shortDescription}
           </p>
         </div>

@@ -24,17 +24,17 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
     ref
   ) => {
     const baseStyles =
-      "inline-flex items-center justify-center font-medium transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2 disabled:opacity-50 disabled:pointer-events-none select-none rounded-lg cursor-pointer";
+      "inline-flex items-center justify-center font-medium transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0052FF] focus-visible:ring-offset-2 disabled:opacity-50 disabled:pointer-events-none select-none rounded-[8px] cursor-pointer";
 
     const variants = {
       primary:
-        "bg-blue-600 hover:bg-blue-700 active:bg-blue-800 text-white shadow-sm hover:shadow hover:-translate-y-0.5",
+        "bg-[#0052FF] hover:bg-[#0047E0] active:bg-[#003DC2] text-white shadow-xs hover:shadow hover:-translate-y-0.5",
       secondary:
-        "bg-slate-900 hover:bg-slate-800 active:bg-slate-950 text-white shadow-sm hover:shadow hover:-translate-y-0.5",
+        "bg-[#0B1120] hover:bg-[#1E293B] active:bg-black text-white shadow-xs hover:shadow hover:-translate-y-0.5",
       outline:
-        "border border-slate-200 bg-white hover:bg-slate-50 text-slate-800 hover:border-slate-300 shadow-xs",
+        "border border-slate-200 bg-white hover:bg-slate-50 text-slate-800 hover:border-slate-300 shadow-2xs",
       ghost:
-        "bg-transparent hover:bg-slate-100 text-slate-700 hover:text-slate-900",
+        "bg-transparent hover:bg-slate-100 text-slate-700 hover:text-[#0B1120]",
     };
 
     const sizes = {

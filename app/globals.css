@@ -5,11 +5,11 @@
 
 :root {
   --background: #F7F8FA;
-  --foreground: #0f172a;
+  --foreground: #0B1120;
   --muted: #f1f3f6;
-  --muted-foreground: #64748b;
+  --muted-foreground: #475569;
   --border: #e2e8f0;
-  --primary: #2563eb;
+  --primary: #0052FF;
   --primary-foreground: #ffffff;
 }
 
