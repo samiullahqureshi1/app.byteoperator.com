@@ -10,7 +10,7 @@ export function Footer() {
   const currentYear = 2026;
 
   return (
-    <footer className="relative mt-8 sm:mt-12 bg-[#0B1120] text-slate-400 rounded-t-[28px] sm:rounded-t-[36px] border-t border-slate-800/80 shadow-[0_-8px_40px_rgba(11,17,32,0.12)] overflow-hidden">
+    <footer className="relative mt-8 sm:mt-12 bg-[#0B1120] text-slate-400 rounded-t-[36px] sm:rounded-t-[48px] lg:rounded-t-[56px] border-t border-slate-800/80 shadow-[0_-8px_40px_rgba(11,17,32,0.12)] overflow-hidden">
       {/* Subtle top edge ambient glow */}
       <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[700px] h-24 bg-gradient-to-b from-white/5 to-transparent blur-2xl pointer-events-none" />
 
