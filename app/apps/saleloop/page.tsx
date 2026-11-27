@@ -348,11 +348,24 @@ export default function SaleLoopPage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
             {/* Left: Image Frame */}
             <div className="lg:col-span-6 order-2 lg:order-1">
-              <ChapterVisualFrame
-                chapterNumber="Chapter 02"
-                label="One App. Two Ways to Grow."
-                description="Unified dashboard managing both tiered volume discounts and Subscribe & Save recurring orders."
-              />
+              <div className="group relative rounded-[16px] overflow-hidden border border-[#E2E6EB] bg-white shadow-[0_4px_24px_rgba(0,0,0,0.03)] hover:shadow-md transition-shadow">
+                <div className="relative aspect-[16/9] w-full">
+                  <Image
+                    src="/images/saleloop-02-solution.png"
+                    alt="SaleLoop Solution — One App. Two Ways to Grow."
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 650px"
+                    className="object-cover group-hover:scale-[1.01] transition-transform duration-300"
+                  />
+                </div>
+                <div className="p-3.5 bg-[#FAFBFC] border-t border-[#E2E6EB] flex items-center justify-between text-xs text-slate-500">
+                  <span className="flex items-center gap-1.5 font-medium text-slate-700">
+                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
+                    The Solution · Unified Revenue Engine
+                  </span>
+                  <span className="text-[11px] font-mono text-slate-400">1600 × 900</span>
+                </div>
+              </div>
             </div>
 
             {/* Right: Content */}
