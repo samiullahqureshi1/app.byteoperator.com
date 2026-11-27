@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { Check, Sparkles, RefreshCw, ShoppingCart, Percent, ShieldCheck } from "lucide-react";
+import { Check, RefreshCw, ShoppingCart, Percent, ShieldCheck } from "lucide-react";
 import { Badge } from "@/components/ui/Badge";
 import { cn } from "@/lib/utils";
 
@@ -189,7 +189,7 @@ export function WidgetPreview() {
               {totalSaved > 0 ? (
                 <div className="text-right">
                   <span className="inline-flex items-center gap-1 text-emerald-700 bg-emerald-100/70 font-semibold px-2.5 py-1 rounded-md text-xs">
-                    <Sparkles className="w-3.5 h-3.5" />
+                    <Check className="w-3.5 h-3.5 stroke-[2.5]" />
                     You save ${totalSaved.toFixed(2)}
                   </span>
                   <span className="block text-[10px] text-slate-400 mt-0.5">

@@ -10,8 +10,9 @@ import {
   ExternalLink,
   CheckCircle2,
   Clock,
-  Sparkles,
   Layers,
+  Tag,
+  Workflow,
 } from "lucide-react";
 
 export const metadata: Metadata = {
@@ -230,22 +231,23 @@ export default function AppsPage() {
             <AppCard app={saleLoop} />
 
             {/* Pipeline App 1: Checkout Extensibility & Bundles */}
-            <div className="p-6 sm:p-8 rounded-[16px] bg-white border border-dashed border-slate-300 flex flex-col justify-between hover:border-slate-400 transition-colors">
+            <div className="p-6 sm:p-7 rounded-[16px] bg-white border border-dashed border-slate-300 flex flex-col justify-between hover:border-slate-400 transition-colors">
               <div>
-                <div className="w-11 h-11 rounded-[10px] bg-[#F7F8FA] border border-[#E2E6EB] text-[#111319] flex items-center justify-center mb-5 shadow-2xs">
-                  <Sparkles className="w-5 h-5 text-slate-700" />
+                <div className="flex items-center justify-between mb-5">
+                  <div className="w-11 h-11 rounded-[10px] bg-[#F7F8FA] border border-[#E2E6EB] text-[#111319] flex items-center justify-center shadow-2xs">
+                    <Tag className="w-5 h-5 stroke-[1.8]" />
+                  </div>
+                  <span className="text-[11px] font-semibold text-slate-700 bg-slate-100 border border-slate-200/80 px-2.5 py-1 rounded-[6px] whitespace-nowrap">
+                    In Engineering
+                  </span>
                 </div>
-
-                <span className="text-[11px] font-semibold text-slate-600 bg-slate-100 border border-slate-200 px-2.5 py-1 rounded-[6px]">
-                  In Engineering
-                </span>
 
                 <h3
                   style={{
                     fontFamily:
                       '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
                   }}
-                  className="text-lg font-[600] text-[#111319] tracking-[-0.01em] mt-3"
+                  className="text-lg font-[600] text-[#111319] tracking-[-0.01em]"
                 >
                   Checkout Enhancements & Bundles
                 </h3>
@@ -262,22 +264,23 @@ export default function AppsPage() {
             </div>
 
             {/* Pipeline App 2: Merchant Automation */}
-            <div className="p-6 sm:p-8 rounded-[16px] bg-white border border-dashed border-slate-300 flex flex-col justify-between hover:border-slate-400 transition-colors">
+            <div className="p-6 sm:p-7 rounded-[16px] bg-white border border-dashed border-slate-300 flex flex-col justify-between hover:border-slate-400 transition-colors">
               <div>
-                <div className="w-11 h-11 rounded-[10px] bg-[#F7F8FA] border border-[#E2E6EB] text-[#111319] flex items-center justify-center mb-5 shadow-2xs">
-                  <Layers className="w-5 h-5 text-slate-700" />
+                <div className="flex items-center justify-between mb-5">
+                  <div className="w-11 h-11 rounded-[10px] bg-[#F7F8FA] border border-[#E2E6EB] text-[#111319] flex items-center justify-center shadow-2xs">
+                    <Workflow className="w-5 h-5 stroke-[1.8]" />
+                  </div>
+                  <span className="text-[11px] font-semibold text-slate-700 bg-slate-100 border border-slate-200/80 px-2.5 py-1 rounded-[6px] whitespace-nowrap">
+                    In Planning
+                  </span>
                 </div>
-
-                <span className="text-[11px] font-semibold text-slate-600 bg-slate-100 border border-slate-200 px-2.5 py-1 rounded-[6px]">
-                  In Planning
-                </span>
 
                 <h3
                   style={{
                     fontFamily:
                       '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
                   }}
-                  className="text-lg font-[600] text-[#111319] tracking-[-0.01em] mt-3"
+                  className="text-lg font-[600] text-[#111319] tracking-[-0.01em]"
                 >
                   Merchant Operations Assistant
                 </h3>

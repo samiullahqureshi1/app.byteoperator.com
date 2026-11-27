@@ -17,52 +17,52 @@ export function AppCard({ app }: AppCardProps) {
     <div className="bg-white rounded-[16px] border border-[#E2E6EB] shadow-[0_4px_24px_rgba(0,0,0,0.02)] hover:border-slate-300 hover:shadow-md transition-all duration-300 flex flex-col justify-between overflow-hidden group">
       <div>
         {/* Card Header */}
-        <div className="p-6 sm:p-8 border-b border-[#F1F3F5]">
-          <div className="flex items-start justify-between gap-4 mb-4">
-            <div className="flex items-center gap-3.5">
-              {isSaleLoop ? (
-                <div className="relative w-12 h-12 rounded-[12px] overflow-hidden shadow-2xs shrink-0 group-hover:scale-105 transition-transform duration-200">
-                  <Image
-                    src="/images/saleloop-icon.svg"
-                    alt={`${app.name} Logo`}
-                    width={48}
-                    height={48}
-                    className="w-full h-full object-contain"
-                  />
-                </div>
-              ) : (
-                <div className="w-12 h-12 rounded-[12px] bg-[#0B1120] text-white flex items-center justify-center font-bold text-lg shadow-2xs shrink-0">
-                  {app.name.charAt(0)}
-                </div>
-              )}
-
-              <div>
-                <div className="flex items-center gap-2">
-                  <h3
-                    style={{
-                      fontFamily:
-                        '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
-                    }}
-                    className="text-xl sm:text-2xl font-[600] text-[#111319] tracking-[-0.02em]"
-                  >
-                    {app.name}
-                  </h3>
-                  <span className="text-[11px] bg-slate-100 text-slate-700 font-medium px-2 py-0.5 rounded-[6px] border border-slate-200">
-                    {app.platform}
-                  </span>
-                </div>
-                <p className="text-[13px] font-medium text-slate-500 mt-0.5">
-                  {app.category}
-                </p>
-              </div>
-            </div>
-
-            <span className="text-[11px] font-semibold text-slate-700 bg-slate-100 border border-slate-200/80 px-2.5 py-1 rounded-[6px]">
+        <div className="p-6 sm:p-7 border-b border-[#F1F3F5]">
+          {/* Top Status & Badge Bar */}
+          <div className="flex items-center justify-between gap-2 mb-4">
+            <span className="text-xs font-medium text-slate-500">
+              {app.platform} Application
+            </span>
+            <span className="text-[11px] font-semibold text-slate-700 bg-slate-100 border border-slate-200/80 px-2.5 py-1 rounded-[6px] whitespace-nowrap">
               {app.badge}
             </span>
           </div>
 
-          <p className="text-[14px] text-[#475569] leading-relaxed font-normal">
+          {/* Logo & Title */}
+          <div className="flex items-center gap-3.5 mb-3">
+            {isSaleLoop ? (
+              <div className="relative w-12 h-12 rounded-[12px] overflow-hidden shadow-2xs shrink-0 group-hover:scale-105 transition-transform duration-200">
+                <Image
+                  src="/images/saleloop-icon.svg"
+                  alt={`${app.name} Logo`}
+                  width={48}
+                  height={48}
+                  className="w-full h-full object-contain"
+                />
+              </div>
+            ) : (
+              <div className="w-12 h-12 rounded-[12px] bg-[#0B1120] text-white flex items-center justify-center font-bold text-lg shadow-2xs shrink-0">
+                {app.name.charAt(0)}
+              </div>
+            )}
+
+            <div>
+              <h3
+                style={{
+                  fontFamily:
+                    '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
+                }}
+                className="text-xl sm:text-2xl font-[600] text-[#111319] tracking-[-0.02em]"
+              >
+                {app.name}
+              </h3>
+              <p className="text-[13px] font-medium text-slate-500">
+                {app.category}
+              </p>
+            </div>
+          </div>
+
+          <p className="text-[14px] text-[#475569] leading-relaxed font-normal mt-3">
             {app.shortDescription}
           </p>
         </div>
