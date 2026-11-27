@@ -477,11 +477,24 @@ export default function SaleLoopPage() {
 
             {/* Right: Image Frame */}
             <div className="lg:col-span-6">
-              <ChapterVisualFrame
-                chapterNumber="Chapter 03"
-                label="Product Page Quantity Table"
-                description="Live product-page table showcasing tiered quantity options and instant discount calculation."
-              />
+              <div className="group relative rounded-[16px] overflow-hidden border border-[#E2E6EB] bg-white shadow-[0_4px_24px_rgba(0,0,0,0.03)] hover:shadow-md transition-shadow">
+                <div className="relative aspect-[16/9] w-full">
+                  <Image
+                    src="/images/saleloop-03-quantity-breaks.png"
+                    alt="SaleLoop Quantity Breaks & Volume Discounts — Encourage Customers to Buy More"
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 650px"
+                    className="object-cover group-hover:scale-[1.01] transition-transform duration-300"
+                  />
+                </div>
+                <div className="p-3.5 bg-[#FAFBFC] border-t border-[#E2E6EB] flex items-center justify-between text-xs text-slate-500">
+                  <span className="flex items-center gap-1.5 font-medium text-slate-700">
+                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
+                    Quantity Breaks · Volume Discounts
+                  </span>
+                  <span className="text-[11px] font-mono text-slate-400">1600 × 900</span>
+                </div>
+              </div>
             </div>
           </div>
         </section>
@@ -491,11 +504,24 @@ export default function SaleLoopPage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
             {/* Left: Image Frame */}
             <div className="lg:col-span-6 order-2 lg:order-1">
-              <ChapterVisualFrame
-                chapterNumber="Chapter 04"
-                label="Subscribe & Save Purchasing Selector"
-                description="One-time vs. recurring delivery selector widget with custom delivery interval dropdowns."
-              />
+              <div className="group relative rounded-[16px] overflow-hidden border border-[#E2E6EB] bg-white shadow-[0_4px_24px_rgba(0,0,0,0.03)] hover:shadow-md transition-shadow">
+                <div className="relative aspect-[16/9] w-full">
+                  <Image
+                    src="/images/saleloop-04-subscriptions.png"
+                    alt="SaleLoop Subscribe & Save — Turn One-Time Purchases Into Repeat Opportunities"
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 650px"
+                    className="object-cover group-hover:scale-[1.01] transition-transform duration-300"
+                  />
+                </div>
+                <div className="p-3.5 bg-[#FAFBFC] border-t border-[#E2E6EB] flex items-center justify-between text-xs text-slate-500">
+                  <span className="flex items-center gap-1.5 font-medium text-slate-700">
+                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
+                    Subscribe & Save · Recurring Orders
+                  </span>
+                  <span className="text-[11px] font-mono text-slate-400">1600 × 900</span>
+                </div>
+              </div>
             </div>
 
             {/* Right: Content */}
@@ -596,11 +622,24 @@ export default function SaleLoopPage() {
 
             {/* Right: Image Frame */}
             <div className="lg:col-span-6">
-              <ChapterVisualFrame
-                chapterNumber="Chapter 05"
-                label="Shopify Admin Interface"
-                description="Clean embedded dashboard managing campaign tiers, selling plans, and customer records."
-              />
+              <div className="group relative rounded-[16px] overflow-hidden border border-[#E2E6EB] bg-white shadow-[0_4px_24px_rgba(0,0,0,0.03)] hover:shadow-md transition-shadow">
+                <div className="relative aspect-[16/9] w-full">
+                  <Image
+                    src="/images/saleloop-05-merchant-experience.png"
+                    alt="SaleLoop Merchant Experience — Built to Make Store Management Easier"
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 650px"
+                    className="object-cover group-hover:scale-[1.01] transition-transform duration-300"
+                  />
+                </div>
+                <div className="p-3.5 bg-[#FAFBFC] border-t border-[#E2E6EB] flex items-center justify-between text-xs text-slate-500">
+                  <span className="flex items-center gap-1.5 font-medium text-slate-700">
+                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
+                    Merchant Experience · Unified Admin
+                  </span>
+                  <span className="text-[11px] font-mono text-slate-400">1600 × 900</span>
+                </div>
+              </div>
             </div>
           </div>
         </section>
