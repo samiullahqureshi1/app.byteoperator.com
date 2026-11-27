@@ -20,8 +20,9 @@ export const siteConfig = {
     tagline: "Technology & Software Solutions",
   },
   contact: {
-    supportEmail: "support@byteoperator.com", // Configurable contact placeholder
-    salesEmail: "sales@byteoperator.com",     // Configurable contact placeholder
+    supportEmail: "info@byteoperator.com",
+    salesEmail: "info@byteoperator.com",
+    email: "info@byteoperator.com",
   },
   nav: [
     { label: "Home", href: "/" },
