@@ -11,7 +11,6 @@ import {
   Clock,
   ArrowRight,
   Check,
-  ImageIcon,
 } from "lucide-react";
 
 export const metadata: Metadata = {
@@ -29,61 +28,6 @@ export const metadata: Metadata = {
   },
 };
 
-interface ChapterPreviewProps {
-  chapterNumber: string;
-  label: string;
-  description: string;
-}
-
-function ChapterVisualFrame({
-  chapterNumber,
-  label,
-  description,
-}: ChapterPreviewProps) {
-  return (
-    <div className="relative w-full aspect-[16/10] rounded-[16px] overflow-hidden border border-[#E2E6EB] bg-white shadow-[0_4px_24px_rgba(0,0,0,0.03)] flex flex-col justify-between p-6 sm:p-8 group hover:border-slate-300 transition-colors">
-      {/* Top Header of the Visual Frame */}
-      <div className="flex items-center justify-between">
-        <div className="flex items-center gap-1.5">
-          <span className="w-2.5 h-2.5 rounded-full bg-slate-200" />
-          <span className="w-2.5 h-2.5 rounded-full bg-slate-200" />
-          <span className="w-2.5 h-2.5 rounded-full bg-slate-200" />
-        </div>
-        <span className="text-[11px] font-mono font-semibold uppercase tracking-wider text-slate-400">
-          Visual Preview · {chapterNumber}
-        </span>
-      </div>
-
-      {/* Center Visual Mockup Area */}
-      <div className="my-auto text-center py-6 px-4">
-        <div className="w-12 h-12 rounded-[12px] bg-[#F7F8FA] border border-[#E2E6EB] text-slate-400 flex items-center justify-center mx-auto mb-3 shadow-2xs group-hover:text-[#111319] group-hover:scale-105 transition-all">
-          <ImageIcon className="w-6 h-6 stroke-[1.6]" />
-        </div>
-        <h4
-          style={{
-            fontFamily:
-              '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
-          }}
-          className="text-base font-[600] text-[#111319]"
-        >
-          {label}
-        </h4>
-        <p className="text-xs text-slate-500 max-w-xs mx-auto mt-1 leading-relaxed">
-          {description}
-        </p>
-      </div>
-
-      {/* Bottom Frame Badge */}
-      <div className="flex items-center justify-between pt-3 border-t border-[#F1F3F6] text-[11px] text-slate-400 font-medium">
-        <span className="flex items-center gap-1.5">
-          <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
-          SaleLoop Application UI
-        </span>
-        <span>Awaiting image upload</span>
-      </div>
-    </div>
-  );
-}
 
 export default function SaleLoopPage() {
   const app = appsData.find((a) => a.slug === "saleloop") || appsData[0];
@@ -649,11 +593,24 @@ export default function SaleLoopPage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
             {/* Left: Image Frame */}
             <div className="lg:col-span-6 order-2 lg:order-1">
-              <ChapterVisualFrame
-                chapterNumber="Chapter 06"
-                label="Customer Account Portal"
-                description="Self-service portal where customers skip, pause, resume, or adjust upcoming deliveries."
-              />
+              <div className="group relative rounded-[16px] overflow-hidden border border-[#E2E6EB] bg-white shadow-[0_4px_24px_rgba(0,0,0,0.03)] hover:shadow-md transition-shadow">
+                <div className="relative aspect-[16/9] w-full">
+                  <Image
+                    src="/images/saleloop-06-customer-experience.png"
+                    alt="SaleLoop Customer Experience — A Better Way to Shop and Subscribe"
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 650px"
+                    className="object-cover group-hover:scale-[1.01] transition-transform duration-300"
+                  />
+                </div>
+                <div className="p-3.5 bg-[#FAFBFC] border-t border-[#E2E6EB] flex items-center justify-between text-xs text-slate-500">
+                  <span className="flex items-center gap-1.5 font-medium text-slate-700">
+                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
+                    Customer Experience · Self-Service Portal
+                  </span>
+                  <span className="text-[11px] font-mono text-slate-400">1600 × 900</span>
+                </div>
+              </div>
             </div>
 
             {/* Right: Content */}
@@ -742,11 +699,24 @@ export default function SaleLoopPage() {
 
             {/* Right: Image Frame */}
             <div className="lg:col-span-6">
-              <ChapterVisualFrame
-                chapterNumber="Chapter 07"
-                label="Shopify Functions & Extensibility"
-                description="Architecture diagram showing checkout functions, theme app extensions, and customer account portal."
-              />
+              <div className="group relative rounded-[16px] overflow-hidden border border-[#E2E6EB] bg-white shadow-[0_4px_24px_rgba(0,0,0,0.03)] hover:shadow-md transition-shadow">
+                <div className="relative aspect-[16/9] w-full">
+                  <Image
+                    src="/images/saleloop-07-technical-approach.png"
+                    alt="SaleLoop Technical Approach — Built for the Shopify Ecosystem"
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 650px"
+                    className="object-cover group-hover:scale-[1.01] transition-transform duration-300"
+                  />
+                </div>
+                <div className="p-3.5 bg-[#FAFBFC] border-t border-[#E2E6EB] flex items-center justify-between text-xs text-slate-500">
+                  <span className="flex items-center gap-1.5 font-medium text-slate-700">
+                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
+                    Technical Approach · Shopify Functions & Extensions
+                  </span>
+                  <span className="text-[11px] font-mono text-slate-400">1600 × 900</span>
+                </div>
+              </div>
             </div>
           </div>
         </section>
@@ -756,11 +726,24 @@ export default function SaleLoopPage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
             {/* Left: Image Frame */}
             <div className="lg:col-span-6 order-2 lg:order-1">
-              <ChapterVisualFrame
-                chapterNumber="Chapter 08"
-                label="The Two-in-One Advantage"
-                description="Comparing multiple standalone apps with SaleLoop's consolidated 2-in-1 revenue engine."
-              />
+              <div className="group relative rounded-[16px] overflow-hidden border border-[#E2E6EB] bg-white shadow-[0_4px_24px_rgba(0,0,0,0.03)] hover:shadow-md transition-shadow">
+                <div className="relative aspect-[16/9] w-full">
+                  <Image
+                    src="/images/saleloop-08-what-makes-it-different.png"
+                    alt="SaleLoop Differentiation — More Selling Capabilities. Less App Management"
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 650px"
+                    className="object-cover group-hover:scale-[1.01] transition-transform duration-300"
+                  />
+                </div>
+                <div className="p-3.5 bg-[#FAFBFC] border-t border-[#E2E6EB] flex items-center justify-between text-xs text-slate-500">
+                  <span className="flex items-center gap-1.5 font-medium text-slate-700">
+                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
+                    Why SaleLoop · Unified Architecture
+                  </span>
+                  <span className="text-[11px] font-mono text-slate-400">1600 × 900</span>
+                </div>
+              </div>
             </div>
 
             {/* Right: Content */}
@@ -867,11 +850,24 @@ export default function SaleLoopPage() {
 
             {/* Right: Image Frame */}
             <div className="lg:col-span-6">
-              <ChapterVisualFrame
-                chapterNumber="Chapter 09"
-                label="Development Store Testing & QA"
-                description="Test verification suite exercising tier calculations, selling plan enrollment, and customer portal updates."
-              />
+              <div className="group relative rounded-[16px] overflow-hidden border border-[#E2E6EB] bg-white shadow-[0_4px_24px_rgba(0,0,0,0.03)] hover:shadow-md transition-shadow">
+                <div className="relative aspect-[16/9] w-full">
+                  <Image
+                    src="/images/saleloop-09-development-validation.png"
+                    alt="SaleLoop Development & Validation — From Concept to Shopify App Store Submission"
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 650px"
+                    className="object-cover group-hover:scale-[1.01] transition-transform duration-300"
+                  />
+                </div>
+                <div className="p-3.5 bg-[#FAFBFC] border-t border-[#E2E6EB] flex items-center justify-between text-xs text-slate-500">
+                  <span className="flex items-center gap-1.5 font-medium text-slate-700">
+                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
+                    Development & Validation · Tested Milestones
+                  </span>
+                  <span className="text-[11px] font-mono text-slate-400">1600 × 900</span>
+                </div>
+              </div>
             </div>
           </div>
         </section>
@@ -881,11 +877,24 @@ export default function SaleLoopPage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
             {/* Left: Image Frame */}
             <div className="lg:col-span-6 order-2 lg:order-1">
-              <ChapterVisualFrame
-                chapterNumber="Chapter 10"
-                label="Product Roadmap & Extensibility"
-                description="Upcoming enhancements targeting advanced subscription retention analytics and checkout upsells."
-              />
+              <div className="group relative rounded-[16px] overflow-hidden border border-[#E2E6EB] bg-white shadow-[0_4px_24px_rgba(0,0,0,0.03)] hover:shadow-md transition-shadow">
+                <div className="relative aspect-[16/9] w-full">
+                  <Image
+                    src="/images/saleloop-10-vision-ahead.png"
+                    alt="SaleLoop The Vision Ahead — Helping Merchants Sell Smarter"
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 650px"
+                    className="object-cover group-hover:scale-[1.01] transition-transform duration-300"
+                  />
+                </div>
+                <div className="p-3.5 bg-[#FAFBFC] border-t border-[#E2E6EB] flex items-center justify-between text-xs text-slate-500">
+                  <span className="flex items-center gap-1.5 font-medium text-slate-700">
+                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
+                    The Vision Ahead · Roadmap & Growth
+                  </span>
+                  <span className="text-[11px] font-mono text-slate-400">1600 × 900</span>
+                </div>
+              </div>
             </div>
 
             {/* Right: Content */}
