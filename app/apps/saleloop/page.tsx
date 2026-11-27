@@ -11,6 +11,7 @@ import {
   Clock,
   ArrowRight,
   Check,
+  ImageIcon,
 } from "lucide-react";
 
 export const metadata: Metadata = {
@@ -27,6 +28,62 @@ export const metadata: Metadata = {
     url: `${siteConfig.url}/apps/saleloop`,
   },
 };
+
+interface ChapterPreviewProps {
+  chapterNumber: string;
+  label: string;
+  description: string;
+}
+
+function ChapterVisualFrame({
+  chapterNumber,
+  label,
+  description,
+}: ChapterPreviewProps) {
+  return (
+    <div className="relative w-full aspect-[16/10] rounded-[16px] overflow-hidden border border-[#E2E6EB] bg-white shadow-[0_4px_24px_rgba(0,0,0,0.03)] flex flex-col justify-between p-6 sm:p-8 group hover:border-slate-300 transition-colors">
+      {/* Top Header of the Visual Frame */}
+      <div className="flex items-center justify-between">
+        <div className="flex items-center gap-1.5">
+          <span className="w-2.5 h-2.5 rounded-full bg-slate-200" />
+          <span className="w-2.5 h-2.5 rounded-full bg-slate-200" />
+          <span className="w-2.5 h-2.5 rounded-full bg-slate-200" />
+        </div>
+        <span className="text-[11px] font-mono font-semibold uppercase tracking-wider text-slate-400">
+          Visual Preview · {chapterNumber}
+        </span>
+      </div>
+
+      {/* Center Visual Mockup Area */}
+      <div className="my-auto text-center py-6 px-4">
+        <div className="w-12 h-12 rounded-[12px] bg-[#F7F8FA] border border-[#E2E6EB] text-slate-400 flex items-center justify-center mx-auto mb-3 shadow-2xs group-hover:text-[#111319] group-hover:scale-105 transition-all">
+          <ImageIcon className="w-6 h-6 stroke-[1.6]" />
+        </div>
+        <h4
+          style={{
+            fontFamily:
+              '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
+          }}
+          className="text-base font-[600] text-[#111319]"
+        >
+          {label}
+        </h4>
+        <p className="text-xs text-slate-500 max-w-xs mx-auto mt-1 leading-relaxed">
+          {description}
+        </p>
+      </div>
+
+      {/* Bottom Frame Badge */}
+      <div className="flex items-center justify-between pt-3 border-t border-[#F1F3F6] text-[11px] text-slate-400 font-medium">
+        <span className="flex items-center gap-1.5">
+          <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
+          SaleLoop Application UI
+        </span>
+        <span>Awaiting image upload</span>
+      </div>
+    </div>
+  );
+}
 
 export default function SaleLoopPage() {
   const app = appsData.find((a) => a.slug === "saleloop") || appsData[0];
@@ -82,11 +139,11 @@ export default function SaleLoopPage() {
           <span className="text-[#111319] font-medium">SaleLoop</span>
         </nav>
 
-        {/* Hero Product Header */}
-        <div className="mb-14 sm:mb-18">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+        {/* Hero Product Header (Unboxed, Content Left, Main Image Right) */}
+        <div className="mb-16 sm:mb-24">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
             {/* Left Column: Metadata & Overview */}
-            <div className="lg:col-span-7 space-y-6">
+            <div className="lg:col-span-6 space-y-6">
               {/* Badges Bar */}
               <div className="flex flex-wrap items-center gap-2.5">
                 <div className="inline-flex items-center gap-2 px-3 py-1 rounded-[6px] bg-white border border-[#E2E6EB] shadow-2xs">
@@ -144,7 +201,7 @@ export default function SaleLoopPage() {
               </h2>
 
               {/* Description */}
-              <div className="text-[15px] sm:text-[16px] text-[#475569] leading-relaxed space-y-3 font-normal max-w-2xl">
+              <div className="text-[15px] sm:text-[16px] text-[#475569] leading-relaxed space-y-3 font-normal">
                 <p>
                   SaleLoop is a Shopify application designed to help merchants increase order value and encourage repeat purchases through two essential ecommerce strategies: quantity-based discounts and recurring subscriptions.
                 </p>
@@ -178,15 +235,15 @@ export default function SaleLoopPage() {
               </div>
             </div>
 
-            {/* Right Column: Storefront Showcase Graphic */}
-            <div className="lg:col-span-5">
+            {/* Right Column: Hero Storefront Graphic */}
+            <div className="lg:col-span-6">
               <div className="rounded-[16px] overflow-hidden border border-[#E2E6EB] bg-white shadow-[0_8px_32px_rgba(0,0,0,0.04)]">
                 <div className="relative aspect-[1024/561] w-full">
                   <Image
                     src="/images/saleloop-showcase.jpg"
                     alt="SaleLoop Product Showcase"
                     fill
-                    sizes="(max-width: 1024px) 100vw, 500px"
+                    sizes="(max-width: 1024px) 100vw, 650px"
                     className="object-cover"
                     priority
                   />
@@ -196,118 +253,144 @@ export default function SaleLoopPage() {
                     <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
                     Live Storefront & Customer Portal
                   </span>
-                  <span className="font-medium text-slate-700">v1.0 Release</span>
+                  <span className="font-medium text-slate-700">v1.0 Production Release</span>
                 </div>
               </div>
             </div>
           </div>
         </div>
 
-        {/* Section 01: The Challenge */}
-        <section className="mb-14 sm:mb-20 pt-10 border-t border-[#E2E6EB]/80">
-          <div className="rounded-[16px] bg-white border border-[#E2E6EB] p-8 sm:p-12 shadow-[0_4px_24px_rgba(0,0,0,0.02)]">
-            <span className="text-xs font-mono font-semibold tracking-wider text-slate-500 uppercase block mb-2">
-              01 — The Challenge
-            </span>
-            <h2
-              style={{
-                fontFamily:
-                  '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
-              }}
-              className="text-2xl sm:text-3xl font-[600] text-[#111319] tracking-[-0.02em] mb-4"
-            >
-              Growing Sales Shouldn&apos;t Mean Managing More Apps.
-            </h2>
-            <div className="text-[15px] sm:text-[16px] text-[#475569] leading-relaxed space-y-4 max-w-3xl font-normal">
-              <p>
-                Shopify merchants often rely on different applications to manage quantity discounts and customer subscriptions.
-              </p>
-              <p>
-                While quantity discounts encourage customers to purchase more products in a single order, subscriptions help businesses establish ongoing purchasing relationships.
-              </p>
-              <p>
-                Managing these capabilities separately can introduce additional costs, fragmented workflows, multiple configuration interfaces, and unnecessary complexity.
-              </p>
+        {/* =========================================================================
+            ALTERNATING CHAPTER SECTIONS (UNBOXED, NO MAIN CARD, ZIG-ZAG LAYOUT)
+            Chapter 1: Content Left, Image Right
+            Chapter 2: Image Left, Content Right
+            Chapter 3: Content Left, Image Right
+            ... and so forth
+           ========================================================================= */}
+
+        {/* Chapter 01: The Challenge (Image on RIGHT) */}
+        <section className="py-14 sm:py-20 border-t border-[#E2E6EB]/80">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+            {/* Left: Content */}
+            <div className="lg:col-span-6 space-y-5">
+              <span className="text-xs font-mono font-semibold tracking-wider text-slate-500 uppercase block">
+                01 — The Challenge
+              </span>
+              <h2
+                style={{
+                  fontFamily:
+                    '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
+                }}
+                className="text-2xl sm:text-4xl font-[600] text-[#111319] tracking-[-0.02em] leading-tight"
+              >
+                Growing Sales Shouldn&apos;t Mean Managing More Apps.
+              </h2>
+              <div className="text-[15px] sm:text-[16px] text-[#475569] leading-relaxed space-y-3 font-normal">
+                <p>
+                  Shopify merchants often rely on different applications to manage quantity discounts and customer subscriptions.
+                </p>
+                <p>
+                  While quantity discounts encourage customers to purchase more products in a single order, subscriptions help businesses establish ongoing purchasing relationships.
+                </p>
+                <p>
+                  Managing these capabilities separately can introduce additional costs, fragmented workflows, multiple configuration interfaces, and unnecessary complexity.
+                </p>
+              </div>
+
+              <div className="pt-4 border-t border-[#F1F3F6] space-y-3">
+                <h3 className="text-xs font-semibold text-slate-500 uppercase tracking-wider">
+                  The challenges we wanted to address:
+                </h3>
+                <div className="space-y-2.5">
+                  {[
+                    "Merchants needing separate tools for quantity discounts and recurring subscriptions.",
+                    "Complicated discount campaign configuration.",
+                    "Limited control over product-page promotional experiences.",
+                    "Customers needing convenient subscription management.",
+                    "Merchants wanting a simpler way to manage both purchasing strategies.",
+                  ].map((item, idx) => (
+                    <div key={idx} className="flex items-start gap-2.5 text-[14px] text-slate-700">
+                      <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-1" />
+                      <span>{item}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
             </div>
 
-            <div className="mt-8 pt-6 border-t border-[#F1F3F6]">
-              <h3 className="text-sm font-[600] text-[#111319] mb-4 uppercase tracking-wider text-xs">
-                The challenges we wanted to address:
-              </h3>
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
-                {[
-                  "Merchants needing separate tools for quantity discounts and recurring subscriptions.",
-                  "Complicated discount campaign configuration.",
-                  "Limited control over product-page promotional experiences.",
-                  "Customers needing convenient subscription management.",
-                  "Merchants wanting a simpler way to manage both purchasing strategies.",
-                ].map((item, idx) => (
-                  <div key={idx} className="flex items-start gap-2.5 text-[14px] text-slate-700">
-                    <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-1" />
-                    <span>{item}</span>
-                  </div>
-                ))}
+            {/* Right: Image Frame */}
+            <div className="lg:col-span-6">
+              <ChapterVisualFrame
+                chapterNumber="Chapter 01"
+                label="Fragmented Apps vs. Unified Platform"
+                description="Visualizing the transition from disjointed tools to a single unified Shopify management experience."
+              />
+            </div>
+          </div>
+        </section>
+
+        {/* Chapter 02: Our Solution (Image on LEFT) */}
+        <section className="py-14 sm:py-20 border-t border-[#E2E6EB]/80">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+            {/* Left: Image Frame */}
+            <div className="lg:col-span-6 order-2 lg:order-1">
+              <ChapterVisualFrame
+                chapterNumber="Chapter 02"
+                label="One App. Two Ways to Grow."
+                description="Unified dashboard managing both tiered volume discounts and Subscribe & Save recurring orders."
+              />
+            </div>
+
+            {/* Right: Content */}
+            <div className="lg:col-span-6 order-1 lg:order-2 space-y-5">
+              <span className="text-xs font-mono font-semibold tracking-wider text-slate-500 uppercase block">
+                02 — Our Solution
+              </span>
+              <h2
+                style={{
+                  fontFamily:
+                    '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
+                }}
+                className="text-2xl sm:text-4xl font-[600] text-[#111319] tracking-[-0.02em] leading-tight"
+              >
+                One App. Two Ways to Grow.
+              </h2>
+              <p className="text-[15px] sm:text-[16px] text-[#475569] leading-relaxed font-normal">
+                We developed SaleLoop to combine quantity discounts and recurring subscriptions in a unified merchant experience. The application enables merchants to create quantity-based offers, configure Subscribe & Save plans, customize storefront experiences, and manage subscriber activity without switching between separate applications.
+              </p>
+
+              <div className="pt-3 space-y-3">
+                <div className="p-4 rounded-[12px] bg-white border border-[#E2E6EB] shadow-2xs">
+                  <h3 className="text-sm font-[600] text-[#111319]">Simplicity</h3>
+                  <p className="text-xs text-slate-500 mt-0.5 leading-relaxed">
+                    Make advanced selling options straightforward to configure without developer intervention.
+                  </p>
+                </div>
+
+                <div className="p-4 rounded-[12px] bg-white border border-[#E2E6EB] shadow-2xs">
+                  <h3 className="text-sm font-[600] text-[#111319]">Flexibility</h3>
+                  <p className="text-xs text-slate-500 mt-0.5 leading-relaxed">
+                    Give merchants complete control over offers, subscription frequencies, and storefront presentation.
+                  </p>
+                </div>
+
+                <div className="p-4 rounded-[12px] bg-white border border-[#E2E6EB] shadow-2xs">
+                  <h3 className="text-sm font-[600] text-[#111319]">Customer Experience</h3>
+                  <p className="text-xs text-slate-500 mt-0.5 leading-relaxed">
+                    Provide clear purchasing choices and convenient self-service customer portal controls.
+                  </p>
+                </div>
               </div>
             </div>
           </div>
         </section>
 
-        {/* Section 02: Our Solution */}
-        <section className="mb-14 sm:mb-20">
-          <div className="rounded-[16px] bg-white border border-[#E2E6EB] p-8 sm:p-12 shadow-[0_4px_24px_rgba(0,0,0,0.02)]">
-            <span className="text-xs font-mono font-semibold tracking-wider text-slate-500 uppercase block mb-2">
-              02 — Our Solution
-            </span>
-            <h2
-              style={{
-                fontFamily:
-                  '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
-              }}
-              className="text-2xl sm:text-3xl font-[600] text-[#111319] tracking-[-0.02em] mb-4"
-            >
-              One App. Two Ways to Grow.
-            </h2>
-            <p className="text-[15px] sm:text-[16px] text-[#475569] leading-relaxed max-w-3xl font-normal mb-8">
-              We developed SaleLoop to combine quantity discounts and recurring subscriptions in a unified merchant experience. The application enables merchants to create quantity-based offers, configure Subscribe & Save plans, customize storefront experiences, and manage subscriber activity without switching between separate applications.
-            </p>
-
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 pt-6 border-t border-[#F1F3F6]">
-              <div className="p-5 rounded-[12px] bg-[#F7F8FA] border border-[#E2E6EB]">
-                <h3 className="text-base font-[600] text-[#111319] mb-1.5">
-                  Simplicity
-                </h3>
-                <p className="text-[13px] text-slate-600 leading-relaxed font-normal">
-                  Make advanced selling options straightforward to configure without complex developer setup.
-                </p>
-              </div>
-
-              <div className="p-5 rounded-[12px] bg-[#F7F8FA] border border-[#E2E6EB]">
-                <h3 className="text-base font-[600] text-[#111319] mb-1.5">
-                  Flexibility
-                </h3>
-                <p className="text-[13px] text-slate-600 leading-relaxed font-normal">
-                  Give merchants granular control over offers, subscription delivery frequencies, and storefront presentation.
-                </p>
-              </div>
-
-              <div className="p-5 rounded-[12px] bg-[#F7F8FA] border border-[#E2E6EB]">
-                <h3 className="text-base font-[600] text-[#111319] mb-1.5">
-                  Customer Experience
-                </h3>
-                <p className="text-[13px] text-slate-600 leading-relaxed font-normal">
-                  Provide clear purchasing choices and convenient self-service portal subscription management.
-                </p>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* Section 03 & 04: Side-by-Side Deep Dives */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-14 sm:mb-20">
-          {/* Section 03: Quantity Breaks & Volume Discounts */}
-          <div className="rounded-[16px] bg-white border border-[#E2E6EB] p-8 sm:p-10 shadow-[0_4px_24px_rgba(0,0,0,0.02)] flex flex-col justify-between">
-            <div>
-              <span className="text-xs font-mono font-semibold tracking-wider text-slate-500 uppercase block mb-2">
+        {/* Chapter 03: Quantity Breaks & Volume Discounts (Image on RIGHT) */}
+        <section className="py-14 sm:py-20 border-t border-[#E2E6EB]/80">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+            {/* Left: Content */}
+            <div className="lg:col-span-6 space-y-5">
+              <span className="text-xs font-mono font-semibold tracking-wider text-slate-500 uppercase block">
                 03 — Quantity Breaks & Volume Discounts
               </span>
               <h2
@@ -315,59 +398,82 @@ export default function SaleLoopPage() {
                   fontFamily:
                     '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
                 }}
-                className="text-2xl sm:text-3xl font-[600] text-[#111319] tracking-[-0.02em] mb-3"
+                className="text-2xl sm:text-4xl font-[600] text-[#111319] tracking-[-0.02em] leading-tight"
               >
                 Encourage Customers to Buy More.
               </h2>
-              <p className="text-[14px] sm:text-[15px] text-[#475569] leading-relaxed mb-6 font-normal">
+              <p className="text-[15px] sm:text-[16px] text-[#475569] leading-relaxed font-normal">
                 SaleLoop allows merchants to create tiered discount campaigns that reward customers for purchasing larger quantities. Merchants can define multiple quantity thresholds and choose between percentage-based or fixed-amount discounts.
               </p>
 
-              <h3 className="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-3">
-                Key capabilities:
-              </h3>
-              <ul className="space-y-2 text-xs sm:text-[13px] text-slate-700 mb-6">
-                {[
-                  "Percentage-based quantity discounts.",
-                  "Fixed-amount discounts per eligible item.",
-                  "Multiple quantity tiers.",
-                  "Product and variant targeting.",
-                  "Automatic discount application at Shopify checkout.",
-                  "Customizable product-page discount widgets.",
-                  "Discount combination settings for supported Shopify discount types.",
-                ].map((cap, i) => (
-                  <li key={i} className="flex items-start gap-2">
-                    <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0 mt-0.5" />
-                    <span>{cap}</span>
-                  </li>
-                ))}
-              </ul>
+              <div className="space-y-2 pt-2">
+                <h3 className="text-xs font-semibold text-slate-500 uppercase tracking-wider">
+                  Key capabilities:
+                </h3>
+                <div className="space-y-1.5 text-xs sm:text-[13px] text-slate-700">
+                  {[
+                    "Percentage-based quantity discounts.",
+                    "Fixed-amount discounts per eligible item.",
+                    "Multiple quantity tiers with customizable thresholds.",
+                    "Product and variant-level targeting.",
+                    "Automatic discount application at Shopify checkout.",
+                    "Customizable product-page discount widgets.",
+                    "Discount combination settings for supported Shopify discount types.",
+                  ].map((cap, i) => (
+                    <div key={i} className="flex items-start gap-2">
+                      <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0 mt-0.5" />
+                      <span>{cap}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              {/* Tier Example */}
+              <div className="p-4 rounded-[12px] bg-white border border-[#E2E6EB] shadow-2xs space-y-2 text-xs">
+                <span className="font-semibold text-slate-800 block uppercase tracking-wider text-[11px]">
+                  Example Tier Offer:
+                </span>
+                <div className="flex justify-between items-center py-1 border-b border-slate-100">
+                  <span className="text-slate-600">Buy 2 items</span>
+                  <span className="font-bold text-emerald-700">Save 10%</span>
+                </div>
+                <div className="flex justify-between items-center py-1 border-b border-slate-100">
+                  <span className="text-slate-600">Buy 3 items</span>
+                  <span className="font-bold text-emerald-700">Save 15%</span>
+                </div>
+                <div className="flex justify-between items-center py-1">
+                  <span className="text-slate-600">Buy 5 items</span>
+                  <span className="font-bold text-emerald-700">Save 20%</span>
+                </div>
+              </div>
             </div>
 
-            {/* Tier Example Table */}
-            <div className="p-4 rounded-[10px] bg-[#F7F8FA] border border-[#E2E6EB] space-y-2 text-xs">
-              <span className="font-semibold text-slate-700 block uppercase tracking-wider text-[11px]">
-                Example Tier Campaign:
-              </span>
-              <div className="flex justify-between items-center py-1 border-b border-slate-200/60">
-                <span className="text-slate-600">Buy 2 items</span>
-                <span className="font-bold text-emerald-700">Save 10%</span>
-              </div>
-              <div className="flex justify-between items-center py-1 border-b border-slate-200/60">
-                <span className="text-slate-600">Buy 3 items</span>
-                <span className="font-bold text-emerald-700">Save 15%</span>
-              </div>
-              <div className="flex justify-between items-center py-1">
-                <span className="text-slate-600">Buy 5 items</span>
-                <span className="font-bold text-emerald-700">Save 20%</span>
-              </div>
+            {/* Right: Image Frame */}
+            <div className="lg:col-span-6">
+              <ChapterVisualFrame
+                chapterNumber="Chapter 03"
+                label="Product Page Quantity Table"
+                description="Live product-page table showcasing tiered quantity options and instant discount calculation."
+              />
             </div>
           </div>
+        </section>
 
-          {/* Section 04: Subscribe & Save */}
-          <div className="rounded-[16px] bg-white border border-[#E2E6EB] p-8 sm:p-10 shadow-[0_4px_24px_rgba(0,0,0,0.02)] flex flex-col justify-between">
-            <div>
-              <span className="text-xs font-mono font-semibold tracking-wider text-slate-500 uppercase block mb-2">
+        {/* Chapter 04: Subscribe & Save (Image on LEFT) */}
+        <section className="py-14 sm:py-20 border-t border-[#E2E6EB]/80">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+            {/* Left: Image Frame */}
+            <div className="lg:col-span-6 order-2 lg:order-1">
+              <ChapterVisualFrame
+                chapterNumber="Chapter 04"
+                label="Subscribe & Save Purchasing Selector"
+                description="One-time vs. recurring delivery selector widget with custom delivery interval dropdowns."
+              />
+            </div>
+
+            {/* Right: Content */}
+            <div className="lg:col-span-6 order-1 lg:order-2 space-y-5">
+              <span className="text-xs font-mono font-semibold tracking-wider text-slate-500 uppercase block">
                 04 — Subscribe & Save
               </span>
               <h2
@@ -375,309 +481,378 @@ export default function SaleLoopPage() {
                   fontFamily:
                     '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
                 }}
-                className="text-2xl sm:text-3xl font-[600] text-[#111319] tracking-[-0.02em] mb-3"
+                className="text-2xl sm:text-4xl font-[600] text-[#111319] tracking-[-0.02em] leading-tight"
               >
                 Turn One-Time Purchases Into Repeat Opportunities.
               </h2>
-              <p className="text-[14px] sm:text-[15px] text-[#475569] leading-relaxed mb-6 font-normal">
+              <p className="text-[15px] sm:text-[16px] text-[#475569] leading-relaxed font-normal">
                 SaleLoop also provides subscription functionality that allows merchants to offer recurring purchasing options alongside standard one-time purchases. Customers can choose available subscription frequencies and receive the applicable subscription discount.
               </p>
 
-              <h3 className="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-3">
-                Key capabilities:
-              </h3>
-              <ul className="space-y-2 text-xs sm:text-[13px] text-slate-700 mb-6">
-                {[
-                  "Subscribe & Save selling plans.",
-                  "Flexible recurring delivery frequencies.",
-                  "Subscription-specific discounts.",
-                  "One-time and subscription purchase options.",
-                  "Subscription checkout through Shopify.",
-                  "Merchant-side subscriber management.",
-                  "Customer account subscription portal.",
-                  "Controls for skipping, pausing, resuming, and cancelling subscriptions.",
-                ].map((cap, i) => (
-                  <li key={i} className="flex items-start gap-2">
-                    <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0 mt-0.5" />
-                    <span>{cap}</span>
-                  </li>
-                ))}
-              </ul>
+              <div className="space-y-2 pt-2">
+                <h3 className="text-xs font-semibold text-slate-500 uppercase tracking-wider">
+                  Key capabilities:
+                </h3>
+                <div className="space-y-1.5 text-xs sm:text-[13px] text-slate-700">
+                  {[
+                    "Subscribe & Save selling plans.",
+                    "Flexible recurring delivery frequencies (days, weeks, months).",
+                    "Subscription-specific discounts.",
+                    "One-time and subscription purchase options.",
+                    "Subscription checkout through native Shopify checkout.",
+                    "Merchant-side subscriber management.",
+                    "Customer account subscription portal.",
+                    "Controls for skipping, pausing, resuming, and cancelling subscriptions.",
+                  ].map((cap, i) => (
+                    <div key={i} className="flex items-start gap-2">
+                      <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0 mt-0.5" />
+                      <span>{cap}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
             </div>
+          </div>
+        </section>
 
-            <div className="p-4 rounded-[10px] bg-[#F7F8FA] border border-[#E2E6EB] text-xs text-slate-600 space-y-1">
-              <span className="font-semibold text-slate-800 block text-[11px] uppercase tracking-wider">
-                Self-Service Customer Controls
+        {/* Chapter 05: Merchant Experience (Image on RIGHT) */}
+        <section className="py-14 sm:py-20 border-t border-[#E2E6EB]/80">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+            {/* Left: Content */}
+            <div className="lg:col-span-6 space-y-5">
+              <span className="text-xs font-mono font-semibold tracking-wider text-slate-500 uppercase block">
+                05 — Merchant Experience
               </span>
-              <p>
-                Customers manage their deliveries directly in their Shopify customer account without burdening your support inbox.
+              <h2
+                style={{
+                  fontFamily:
+                    '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
+                }}
+                className="text-2xl sm:text-4xl font-[600] text-[#111319] tracking-[-0.02em] leading-tight"
+              >
+                Built to Make Store Management Easier.
+              </h2>
+              <p className="text-[15px] sm:text-[16px] text-[#475569] leading-relaxed font-normal">
+                The merchant interface was designed around accessible workflows and practical controls. Merchants can configure discount campaigns, customize storefront widgets, create subscription plans, and review active subscribers within the Shopify administration experience.
               </p>
-            </div>
-          </div>
-        </div>
 
-        {/* Section 05 & 06: Merchant & Customer Experiences */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-14 sm:mb-20">
-          {/* Section 05: Merchant Experience */}
-          <div className="rounded-[16px] bg-white border border-[#E2E6EB] p-8 sm:p-10 shadow-[0_4px_24px_rgba(0,0,0,0.02)]">
-            <span className="text-xs font-mono font-semibold tracking-wider text-slate-500 uppercase block mb-2">
-              05 — Merchant Experience
-            </span>
-            <h2
-              style={{
-                fontFamily:
-                  '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
-              }}
-              className="text-2xl sm:text-3xl font-[600] text-[#111319] tracking-[-0.02em] mb-3"
-            >
-              Built to Make Store Management Easier.
-            </h2>
-            <p className="text-[14px] sm:text-[15px] text-[#475569] leading-relaxed mb-6 font-normal">
-              The merchant interface was designed around accessible workflows and practical controls. Merchants can configure discount campaigns, customize storefront widgets, create subscription plans, and review active subscribers within the Shopify administration experience.
-            </p>
-
-            <div className="space-y-3 pt-4 border-t border-[#F1F3F6]">
-              {[
-                {
-                  title: "Campaign Management",
-                  desc: "Create, edit, activate, and manage quantity discount campaigns.",
-                },
-                {
-                  title: "Widget Customization",
-                  desc: "Configure storefront presentation and brand-related settings.",
-                },
-                {
-                  title: "Subscription Plans",
-                  desc: "Create selling plans with selected products, frequencies, and discount options.",
-                },
-                {
-                  title: "Subscriber Management",
-                  desc: "Review subscription records, renewal information, and available management actions.",
-                },
-                {
-                  title: "App Billing",
-                  desc: "Access the application's available subscription plans.",
-                },
-              ].map((area, idx) => (
-                <div key={idx} className="p-3 rounded-[8px] bg-[#F7F8FA] border border-[#E2E6EB]">
-                  <h4 className="text-xs font-[600] text-[#111319]">{area.title}</h4>
-                  <p className="text-[12px] text-slate-500 mt-0.5">{area.desc}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-
-          {/* Section 06: Customer Experience */}
-          <div className="rounded-[16px] bg-white border border-[#E2E6EB] p-8 sm:p-10 shadow-[0_4px_24px_rgba(0,0,0,0.02)]">
-            <span className="text-xs font-mono font-semibold tracking-wider text-slate-500 uppercase block mb-2">
-              06 — Customer Experience
-            </span>
-            <h2
-              style={{
-                fontFamily:
-                  '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
-              }}
-              className="text-2xl sm:text-3xl font-[600] text-[#111319] tracking-[-0.02em] mb-3"
-            >
-              A Better Way to Shop and Subscribe.
-            </h2>
-            <p className="text-[14px] sm:text-[15px] text-[#475569] leading-relaxed mb-6 font-normal">
-              SaleLoop was developed to give customers clarity and control throughout the purchasing journey. On product pages, customers can view available quantity offers and subscription options. At checkout, eligible discounts are applied through Shopify&apos;s discount system.
-            </p>
-
-            <h3 className="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-3 pt-4 border-t border-[#F1F3F6]">
-              Customer capabilities include:
-            </h3>
-            <div className="space-y-3">
-              {[
-                "Viewing subscription details.",
-                "Reviewing upcoming renewal information.",
-                "Skipping the next scheduled order.",
-                "Pausing and resuming subscriptions.",
-                "Changing supported subscription frequency settings.",
-                "Cancelling subscriptions.",
-              ].map((cap, idx) => (
-                <div key={idx} className="flex items-start gap-2.5 text-xs sm:text-[13px] text-slate-700">
-                  <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
-                  <span>{cap}</span>
-                </div>
-              ))}
-            </div>
-          </div>
-        </div>
-
-        {/* Section 07: Technical Approach */}
-        <section className="mb-14 sm:mb-20">
-          <div className="rounded-[16px] bg-white border border-[#E2E6EB] p-8 sm:p-12 shadow-[0_4px_24px_rgba(0,0,0,0.02)]">
-            <span className="text-xs font-mono font-semibold tracking-wider text-slate-500 uppercase block mb-2">
-              07 — Technical Approach
-            </span>
-            <h2
-              style={{
-                fontFamily:
-                  '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
-              }}
-              className="text-2xl sm:text-3xl font-[600] text-[#111319] tracking-[-0.02em] mb-4"
-            >
-              Built for the Shopify Ecosystem.
-            </h2>
-            <p className="text-[15px] sm:text-[16px] text-[#475569] leading-relaxed max-w-3xl font-normal mb-8">
-              SaleLoop uses Shopify&apos;s application ecosystem to connect merchant configuration, storefront purchasing experiences, and subscription management.
-            </p>
-
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
-              {[
-                "Embedded Shopify administration interface.",
-                "Shopify Functions for eligible checkout discount logic.",
-                "Theme App Extension for storefront quantity offers.",
-                "Shopify selling plans for subscription purchasing options.",
-                "Customer account extension for subscription management.",
-                "Database-backed subscription records.",
-                "Scheduled renewal processing infrastructure.",
-                "Merchant-facing billing and plan management.",
-              ].map((tech, i) => (
-                <div key={i} className="p-4 rounded-[10px] bg-[#F7F8FA] border border-[#E2E6EB] text-xs text-slate-700 flex items-start gap-2">
-                  <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 shrink-0 mt-1.5" />
-                  <span>{tech}</span>
-                </div>
-              ))}
+              <div className="space-y-3 pt-3">
+                {[
+                  {
+                    title: "Campaign Management",
+                    desc: "Create, edit, activate, and manage quantity discount campaigns.",
+                  },
+                  {
+                    title: "Widget Customization",
+                    desc: "Configure storefront presentation and brand-related settings.",
+                  },
+                  {
+                    title: "Subscription Plans",
+                    desc: "Create selling plans with selected products, frequencies, and discount options.",
+                  },
+                  {
+                    title: "Subscriber Management",
+                    desc: "Review subscription records, renewal information, and available management actions.",
+                  },
+                  {
+                    title: "App Billing",
+                    desc: "Access the application's available subscription plans.",
+                  },
+                ].map((area, idx) => (
+                  <div key={idx} className="p-3.5 rounded-[10px] bg-white border border-[#E2E6EB] shadow-2xs">
+                    <h4 className="text-xs font-[600] text-[#111319]">{area.title}</h4>
+                    <p className="text-[12px] text-slate-500 mt-0.5">{area.desc}</p>
+                  </div>
+                ))}
+              </div>
             </div>
 
-            <div className="p-4 rounded-[10px] bg-amber-50/80 border border-amber-200/70 text-xs text-amber-900 leading-relaxed">
-              <strong>Verification note:</strong> Initial purchase flows, discounts, subscription controls, and scheduled-job execution have been exercised during development. Successful automatic renewal charging and payment-failure recovery still require full end-to-end verification before being represented as proven production outcomes.
+            {/* Right: Image Frame */}
+            <div className="lg:col-span-6">
+              <ChapterVisualFrame
+                chapterNumber="Chapter 05"
+                label="Shopify Admin Interface"
+                description="Clean embedded dashboard managing campaign tiers, selling plans, and customer records."
+              />
             </div>
           </div>
         </section>
 
-        {/* Section 08: What Makes SaleLoop Different? */}
-        <section className="mb-14 sm:mb-20">
-          <div className="rounded-[16px] bg-white border border-[#E2E6EB] p-8 sm:p-12 shadow-[0_4px_24px_rgba(0,0,0,0.02)]">
-            <span className="text-xs font-mono font-semibold tracking-wider text-slate-500 uppercase block mb-2">
-              08 — What Makes SaleLoop Different?
-            </span>
-            <h2
-              style={{
-                fontFamily:
-                  '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
-              }}
-              className="text-2xl sm:text-3xl font-[600] text-[#111319] tracking-[-0.02em] mb-4"
-            >
-              More Selling Capabilities. Less App Management.
-            </h2>
-            <p className="text-[15px] sm:text-[16px] text-[#475569] leading-relaxed max-w-3xl font-normal mb-8">
-              SaleLoop&apos;s primary value proposition is bringing quantity-based discount campaigns and recurring subscriptions into one application. Rather than focusing exclusively on volume discounts or subscription management, it supports both purchasing strategies.
-            </p>
+        {/* Chapter 06: Customer Experience (Image on LEFT) */}
+        <section className="py-14 sm:py-20 border-t border-[#E2E6EB]/80">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+            {/* Left: Image Frame */}
+            <div className="lg:col-span-6 order-2 lg:order-1">
+              <ChapterVisualFrame
+                chapterNumber="Chapter 06"
+                label="Customer Account Portal"
+                description="Self-service portal where customers skip, pause, resume, or adjust upcoming deliveries."
+              />
+            </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 pt-6 border-t border-[#F1F3F6]">
-              {[
-                {
-                  title: "Unified Management",
-                  desc: "A unified place to manage two important sales features without switching apps.",
-                },
-                {
-                  title: "Reduced Overhead",
-                  desc: "Fewer separate tools to configure, pay for, and maintain across your store.",
-                },
-                {
-                  title: "Consistent UX",
-                  desc: "Consistent product-page purchasing experiences that keep store speed fast.",
-                },
-                {
-                  title: "Maximum Flexibility",
-                  desc: "More flexibility in offering quantity incentives alongside recurring delivery subscriptions.",
-                },
-                {
-                  title: "Native Shopify Fit",
-                  desc: "One product experience designed around everyday Shopify admin and theme workflows.",
-                },
-              ].map((diff, idx) => (
-                <div key={idx} className="p-5 rounded-[12px] bg-[#F7F8FA] border border-[#E2E6EB]">
-                  <h3 className="text-sm font-[600] text-[#111319] mb-1.5">{diff.title}</h3>
-                  <p className="text-xs text-slate-600 leading-relaxed font-normal">{diff.desc}</p>
+            {/* Right: Content */}
+            <div className="lg:col-span-6 order-1 lg:order-2 space-y-5">
+              <span className="text-xs font-mono font-semibold tracking-wider text-slate-500 uppercase block">
+                06 — Customer Experience
+              </span>
+              <h2
+                style={{
+                  fontFamily:
+                    '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
+                }}
+                className="text-2xl sm:text-4xl font-[600] text-[#111319] tracking-[-0.02em] leading-tight"
+              >
+                A Better Way to Shop and Subscribe.
+              </h2>
+              <p className="text-[15px] sm:text-[16px] text-[#475569] leading-relaxed font-normal">
+                SaleLoop was developed to give customers clarity and control throughout the purchasing journey. On product pages, customers can view available quantity offers and subscription options. At checkout, eligible discounts are applied through Shopify&apos;s discount system.
+              </p>
+
+              <div className="pt-3 space-y-2.5">
+                <h3 className="text-xs font-semibold text-slate-500 uppercase tracking-wider">
+                  Customer capabilities include:
+                </h3>
+                {[
+                  "Viewing subscription details and order history.",
+                  "Reviewing upcoming renewal information and pricing.",
+                  "Skipping the next scheduled order in one click.",
+                  "Pausing and resuming subscriptions when traveling.",
+                  "Changing supported subscription frequency settings.",
+                  "Cancelling subscriptions without friction.",
+                ].map((cap, idx) => (
+                  <div key={idx} className="flex items-start gap-2.5 text-xs sm:text-[13px] text-slate-700">
+                    <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
+                    <span>{cap}</span>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Chapter 07: Technical Approach (Image on RIGHT) */}
+        <section className="py-14 sm:py-20 border-t border-[#E2E6EB]/80">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+            {/* Left: Content */}
+            <div className="lg:col-span-6 space-y-5">
+              <span className="text-xs font-mono font-semibold tracking-wider text-slate-500 uppercase block">
+                07 — Technical Approach
+              </span>
+              <h2
+                style={{
+                  fontFamily:
+                    '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
+                }}
+                className="text-2xl sm:text-4xl font-[600] text-[#111319] tracking-[-0.02em] leading-tight"
+              >
+                Built for the Shopify Ecosystem.
+              </h2>
+              <p className="text-[15px] sm:text-[16px] text-[#475569] leading-relaxed font-normal">
+                SaleLoop uses Shopify&apos;s application ecosystem to connect merchant configuration, storefront purchasing experiences, and subscription management.
+              </p>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+                {[
+                  "Embedded Shopify administration interface.",
+                  "Shopify Functions for eligible checkout discount logic.",
+                  "Theme App Extension for storefront quantity offers.",
+                  "Shopify selling plans for subscription purchasing options.",
+                  "Customer account extension for subscription management.",
+                  "Database-backed subscription records.",
+                  "Scheduled renewal processing infrastructure.",
+                  "Merchant-facing billing and plan management.",
+                ].map((tech, i) => (
+                  <div key={i} className="p-3 rounded-[8px] bg-white border border-[#E2E6EB] text-xs text-slate-700 flex items-start gap-2 shadow-2xs">
+                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 shrink-0 mt-1.5" />
+                    <span>{tech}</span>
+                  </div>
+                ))}
+              </div>
+
+              <div className="p-4 rounded-[10px] bg-amber-50/80 border border-amber-200/70 text-xs text-amber-900 leading-relaxed">
+                <strong>Verification note:</strong> Initial purchase flows, discounts, subscription controls, and scheduled-job execution have been exercised during development. Successful automatic renewal charging and payment-failure recovery still require full end-to-end verification before being represented as proven production outcomes.
+              </div>
+            </div>
+
+            {/* Right: Image Frame */}
+            <div className="lg:col-span-6">
+              <ChapterVisualFrame
+                chapterNumber="Chapter 07"
+                label="Shopify Functions & Extensibility"
+                description="Architecture diagram showing checkout functions, theme app extensions, and customer account portal."
+              />
+            </div>
+          </div>
+        </section>
+
+        {/* Chapter 08: What Makes SaleLoop Different? (Image on LEFT) */}
+        <section className="py-14 sm:py-20 border-t border-[#E2E6EB]/80">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+            {/* Left: Image Frame */}
+            <div className="lg:col-span-6 order-2 lg:order-1">
+              <ChapterVisualFrame
+                chapterNumber="Chapter 08"
+                label="The Two-in-One Advantage"
+                description="Comparing multiple standalone apps with SaleLoop's consolidated 2-in-1 revenue engine."
+              />
+            </div>
+
+            {/* Right: Content */}
+            <div className="lg:col-span-6 order-1 lg:order-2 space-y-5">
+              <span className="text-xs font-mono font-semibold tracking-wider text-slate-500 uppercase block">
+                08 — What Makes SaleLoop Different?
+              </span>
+              <h2
+                style={{
+                  fontFamily:
+                    '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
+                }}
+                className="text-2xl sm:text-4xl font-[600] text-[#111319] tracking-[-0.02em] leading-tight"
+              >
+                More Selling Capabilities. Less App Management.
+              </h2>
+              <p className="text-[15px] sm:text-[16px] text-[#475569] leading-relaxed font-normal">
+                SaleLoop&apos;s primary value proposition is bringing quantity-based discount campaigns and recurring subscriptions into one application. Rather than focusing exclusively on volume discounts or subscription management, it supports both purchasing strategies.
+              </p>
+
+              <div className="pt-3 space-y-3">
+                {[
+                  {
+                    title: "Unified Management",
+                    desc: "A unified place to manage two important sales features without switching apps.",
+                  },
+                  {
+                    title: "Fewer Separate Tools",
+                    desc: "Fewer separate tools to configure, pay for, and maintain across your store.",
+                  },
+                  {
+                    title: "Consistent Storefront UX",
+                    desc: "Consistent product-page purchasing experiences that keep store speed fast.",
+                  },
+                  {
+                    title: "Flexible Growth Options",
+                    desc: "More flexibility in offering quantity incentives alongside recurring delivery subscriptions.",
+                  },
+                  {
+                    title: "Shopify-First Workflows",
+                    desc: "One product experience designed around everyday Shopify admin and theme workflows.",
+                  },
+                ].map((item, idx) => (
+                  <div key={idx} className="p-3.5 rounded-[10px] bg-white border border-[#E2E6EB] shadow-2xs">
+                    <h3 className="text-xs font-[600] text-[#111319]">{item.title}</h3>
+                    <p className="text-xs text-slate-500 mt-0.5 leading-relaxed">{item.desc}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Chapter 09: Development & Validation (Image on RIGHT) */}
+        <section className="py-14 sm:py-20 border-t border-[#E2E6EB]/80">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+            {/* Left: Content */}
+            <div className="lg:col-span-6 space-y-5">
+              <span className="text-xs font-mono font-semibold tracking-wider text-slate-500 uppercase block">
+                09 — Development & Validation
+              </span>
+              <h2
+                style={{
+                  fontFamily:
+                    '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
+                }}
+                className="text-2xl sm:text-4xl font-[600] text-[#111319] tracking-[-0.02em] leading-tight"
+              >
+                From Concept to Shopify App Store Submission.
+              </h2>
+              <p className="text-[15px] sm:text-[16px] text-[#475569] leading-relaxed font-normal">
+                SaleLoop progressed through multiple stages of implementation and development-store testing.
+              </p>
+
+              <div className="space-y-2 pt-2">
+                <h3 className="text-xs font-semibold text-slate-500 uppercase tracking-wider">
+                  Key development milestones:
+                </h3>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-slate-700">
+                  {[
+                    "1. Tiered quantity discount functionality",
+                    "2. Shopify checkout discount sync",
+                    "3. Customizable storefront widgets",
+                    "4. Subscription selling plans",
+                    "5. Merchant subscriber controls",
+                    "6. Customer subscription portal",
+                    "7. Scheduled renewal infrastructure",
+                    "8. Purchasing & renewal testing",
+                    "9. App listing & video demonstration",
+                    "10. Submitted for Shopify review",
+                  ].map((step, idx) => (
+                    <div key={idx} className="p-2.5 rounded-[6px] bg-white border border-[#E2E6EB] shadow-2xs flex items-center gap-2">
+                      <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 shrink-0" />
+                      <span className="font-medium text-slate-800">{step}</span>
+                    </div>
+                  ))}
                 </div>
-              ))}
+              </div>
+
+              <div className="p-4 rounded-[10px] bg-slate-100 border border-slate-200 text-xs text-slate-600 leading-relaxed">
+                <strong>Current outcome:</strong> SaleLoop has reached the Shopify App Store review stage, with its two central feature areas implemented and exercised in development testing. Public merchant adoption, conversion improvement, recurring revenue performance, and long-term production reliability have not yet been measured.
+              </div>
+            </div>
+
+            {/* Right: Image Frame */}
+            <div className="lg:col-span-6">
+              <ChapterVisualFrame
+                chapterNumber="Chapter 09"
+                label="Development Store Testing & QA"
+                description="Test verification suite exercising tier calculations, selling plan enrollment, and customer portal updates."
+              />
             </div>
           </div>
         </section>
 
-        {/* Section 09: Development & Validation */}
-        <section className="mb-14 sm:mb-20">
-          <div className="rounded-[16px] bg-white border border-[#E2E6EB] p-8 sm:p-12 shadow-[0_4px_24px_rgba(0,0,0,0.02)]">
-            <span className="text-xs font-mono font-semibold tracking-wider text-slate-500 uppercase block mb-2">
-              09 — Development & Validation
-            </span>
-            <h2
-              style={{
-                fontFamily:
-                  '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
-              }}
-              className="text-2xl sm:text-3xl font-[600] text-[#111319] tracking-[-0.02em] mb-4"
-            >
-              From Concept to Shopify App Store Submission.
-            </h2>
-            <p className="text-[15px] sm:text-[16px] text-[#475569] leading-relaxed max-w-3xl font-normal mb-8">
-              SaleLoop progressed through multiple stages of implementation and development-store testing.
-            </p>
-
-            <h3 className="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-4">
-              Key development milestones:
-            </h3>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-slate-700 mb-8">
-              {[
-                "1. Building tiered quantity discount functionality.",
-                "2. Integrating discount calculations with Shopify checkout.",
-                "3. Developing customizable storefront widgets.",
-                "4. Implementing subscription selling plans.",
-                "5. Building merchant subscription-management controls.",
-                "6. Integrating a customer subscription portal.",
-                "7. Configuring scheduled renewal infrastructure.",
-                "8. Testing purchasing and subscription-management workflows.",
-                "9. Preparing Shopify App Store listing materials and a product demonstration.",
-                "10. Submitting the application for Shopify review.",
-              ].map((step, idx) => (
-                <div key={idx} className="p-3 rounded-[8px] bg-[#F7F8FA] border border-[#E2E6EB] flex items-center gap-2">
-                  <span className="font-semibold text-slate-900">{step}</span>
-                </div>
-              ))}
+        {/* Chapter 10: The Vision Ahead (Image on LEFT) */}
+        <section className="py-14 sm:py-20 border-t border-[#E2E6EB]/80">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+            {/* Left: Image Frame */}
+            <div className="lg:col-span-6 order-2 lg:order-1">
+              <ChapterVisualFrame
+                chapterNumber="Chapter 10"
+                label="Product Roadmap & Extensibility"
+                description="Upcoming enhancements targeting advanced subscription retention analytics and checkout upsells."
+              />
             </div>
 
-            <div className="p-4 rounded-[10px] bg-slate-50 border border-slate-200 text-xs text-slate-600 leading-relaxed">
-              <strong>Current outcome:</strong> SaleLoop has reached the Shopify App Store review stage, with its two central feature areas implemented and exercised in development testing. Public merchant adoption, conversion improvement, recurring revenue performance, and long-term production reliability have not yet been measured.
+            {/* Right: Content */}
+            <div className="lg:col-span-6 order-1 lg:order-2 space-y-5">
+              <span className="text-xs font-mono font-semibold tracking-wider text-slate-500 uppercase block">
+                10 — The Vision Ahead
+              </span>
+              <h2
+                style={{
+                  fontFamily:
+                    '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
+                }}
+                className="text-2xl sm:text-4xl font-[600] text-[#111319] tracking-[-0.02em] leading-tight"
+              >
+                Helping Merchants Sell Smarter.
+              </h2>
+              <div className="text-[15px] sm:text-[16px] text-[#475569] leading-relaxed space-y-3 font-normal">
+                <p>
+                  SaleLoop is designed around a straightforward idea: merchants should be able to offer attractive purchasing incentives and convenient recurring options without unnecessary software complexity.
+                </p>
+                <p>
+                  Future product improvements may include expanded discount types, advanced subscription analytics, improved retention workflows, and additional merchant integrations.
+                </p>
+                <p>
+                  Our goal is to continue developing SaleLoop into a practical ecommerce growth tool that balances capability with ease of use.
+                </p>
+              </div>
             </div>
           </div>
         </section>
 
-        {/* Section 10: The Vision Ahead */}
-        <section className="mb-14 sm:mb-20">
-          <div className="rounded-[16px] bg-white border border-[#E2E6EB] p-8 sm:p-12 shadow-[0_4px_24px_rgba(0,0,0,0.02)]">
-            <span className="text-xs font-mono font-semibold tracking-wider text-slate-500 uppercase block mb-2">
-              10 — The Vision Ahead
-            </span>
-            <h2
-              style={{
-                fontFamily:
-                  '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
-              }}
-              className="text-2xl sm:text-3xl font-[600] text-[#111319] tracking-[-0.02em] mb-4"
-            >
-              Helping Merchants Sell Smarter.
-            </h2>
-            <div className="text-[15px] sm:text-[16px] text-[#475569] leading-relaxed space-y-4 max-w-3xl font-normal">
-              <p>
-                SaleLoop is designed around a straightforward idea: merchants should be able to offer attractive purchasing incentives and convenient recurring options without unnecessary software complexity.
-              </p>
-              <p>
-                Future product improvements may include expanded discount types, advanced subscription analytics, improved retention workflows, and additional merchant integrations.
-              </p>
-              <p>
-                Our goal is to continue developing SaleLoop into a practical ecommerce growth tool that balances capability with ease of use.
-              </p>
-            </div>
-          </div>
-        </section>
-
-        {/* Built by ByteOperator Apps Banner / Footer Card */}
-        <div className="rounded-[20px] bg-white border border-[#E2E6EB] p-8 sm:p-14 text-center shadow-[0_4px_30px_rgba(0,0,0,0.03)]">
+        {/* Closing Banner: Built by ByteOperator Apps */}
+        <div className="mt-8 rounded-[20px] bg-white border border-[#E2E6EB] p-8 sm:p-14 text-center shadow-[0_4px_30px_rgba(0,0,0,0.03)]">
           <div className="max-w-2xl mx-auto space-y-4">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-[6px] bg-[#F7F8FA] border border-[#E2E6EB] text-xs font-semibold uppercase tracking-wider text-slate-600">
               Built by ByteOperator Apps
