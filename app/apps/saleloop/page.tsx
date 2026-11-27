@@ -320,11 +320,25 @@ export default function SaleLoopPage() {
 
             {/* Right: Image Frame */}
             <div className="lg:col-span-6">
-              <ChapterVisualFrame
-                chapterNumber="Chapter 01"
-                label="Fragmented Apps vs. Unified Platform"
-                description="Visualizing the transition from disjointed tools to a single unified Shopify management experience."
-              />
+              <div className="group relative rounded-[16px] overflow-hidden border border-[#E2E6EB] bg-white shadow-[0_4px_24px_rgba(0,0,0,0.03)] hover:shadow-md transition-shadow">
+                <div className="relative aspect-[16/9] w-full">
+                  <Image
+                    src="/images/saleloop-01-challenge.png"
+                    alt="SaleLoop Challenge — Growing Sales Shouldn't Mean Managing More Apps"
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 650px"
+                    className="object-cover group-hover:scale-[1.01] transition-transform duration-300"
+                    priority
+                  />
+                </div>
+                <div className="p-3.5 bg-[#FAFBFC] border-t border-[#E2E6EB] flex items-center justify-between text-xs text-slate-500">
+                  <span className="flex items-center gap-1.5 font-medium text-slate-700">
+                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
+                    The Challenge · Fragmented Apps
+                  </span>
+                  <span className="text-[11px] font-mono text-slate-400">1600 × 900</span>
+                </div>
+              </div>
             </div>
           </div>
         </section>
