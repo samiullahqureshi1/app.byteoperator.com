@@ -88,97 +88,88 @@ export function HeroSection() {
 
   return (
     <>
-      <section className="relative overflow-hidden pt-12 pb-24 md:pt-20 md:pb-36 bg-[#F7F8FA]">
+      <section className="relative overflow-hidden pt-14 pb-20 md:pt-20 md:pb-28 bg-[#F7F8FA]">
         {/* Subtle dot coordinate pattern matching SaaSFrame */}
         <div className="absolute inset-0 bg-dot-pattern opacity-40 pointer-events-none" />
 
-        <div className="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <div className="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           {/* 1. Top Metrics Capsule Pill (Exact SaaSFrame Style) */}
-          <div className="inline-flex items-center gap-2 mb-6">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#E2E6EB] shadow-2xs hover:border-slate-300 transition-colors">
-              <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-              <span className="text-xs font-semibold text-[#1e293b]">
-                Shopify Ecosystem
-              </span>
-              <span className="text-slate-300 text-xs">·</span>
-              <span className="text-xs text-slate-500 font-medium">
-                Conversion & Subscriptions
-              </span>
-              <span className="text-slate-300 text-xs">·</span>
-              <span className="text-xs text-slate-500 font-medium">
-                Active Development
+          <div className="inline-flex items-center gap-2 mb-4">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-[8px] bg-white border border-[#E2E6EB] shadow-2xs hover:border-slate-300 transition-colors">
+              <span className="w-2 h-2 rounded-full bg-emerald-500" />
+              <span className="text-[12px] font-normal text-slate-700">
+                100% Native · Shopify Checkout · High Conversion
               </span>
             </div>
           </div>
 
-          {/* 2. Sub-headline Kicker */}
-          <div className="flex items-center justify-center gap-1.5 mb-3">
-            <span className="text-[12px] font-semibold text-[#0052FF] tracking-wider uppercase">
-              ByteOperator Software Division
-            </span>
-          </div>
+          {/* 2. Sub-headline Kicker (Light, Airy, not bold) */}
+          <p className="text-[13px] font-normal text-slate-500 mb-3 tracking-normal">
+            Shopify Apps & Ecommerce Tools
+          </p>
 
-          {/* 3. Main Headline (Softened Font Weight & Logo-based Coloring) */}
-          <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-[#0B1120] tracking-tight leading-[1.12] max-w-4xl mx-auto">
-            Find the tools you <br />
-            <span className="text-[#0052FF] font-semibold">
-              need to grow your store.
+          {/* 3. Main Headline (Exact SaaSFrame Typography: font-semibold not too bold, two-tone color) */}
+          <h1 className="text-4xl sm:text-6xl lg:text-[68px] font-semibold text-[#111827] tracking-[-0.03em] leading-[1.12] max-w-3xl mx-auto">
+            Find the apps you <br />
+            <span>were </span>
+            <span className="text-[#64748B] font-normal">
+              about to build.
             </span>
           </h1>
 
-          {/* 4. Supporting Description */}
-          <p className="mt-5 text-sm sm:text-base text-slate-600 max-w-2xl mx-auto leading-relaxed font-normal">
-            The Shopify software division by ByteOperator: thoughtfully engineered applications built to increase order value, retain subscribers, and simplify everyday store management.
+          {/* 4. Supporting Description (Refined line-height and weight) */}
+          <p className="mt-5 text-[15px] sm:text-[16px] text-[#475569] max-w-xl mx-auto leading-relaxed font-normal">
+            The Shopify software library: high-utility ecommerce applications, volume discounts, and recurring subscriptions, engineered down to the checkout flow.
           </p>
 
-          {/* 5. Big Center Search Bar with ⌘K Badge (Exact SaaSFrame Hero Search) */}
-          <div className="mt-10 max-w-2xl mx-auto">
+          {/* 5. Center Search Bar with ⌘K Badge (Exact SaaSFrame Hero Search) */}
+          <div className="mt-9 max-w-xl mx-auto">
             <button
               type="button"
               onClick={() => setSearchModalOpen(true)}
-              className="w-full bg-white hover:bg-slate-50/80 border border-[#E2E6EB] hover:border-slate-300 p-3 sm:p-3.5 rounded-2xl shadow-xs transition-all flex items-center justify-between text-left group cursor-pointer"
+              className="w-full bg-white hover:bg-slate-50/70 border border-[#E2E6EB] hover:border-slate-300 py-3 px-4 rounded-[12px] shadow-[0_2px_8px_rgba(0,0,0,0.03)] transition-all flex items-center justify-between text-left group cursor-pointer"
             >
-              <div className="flex items-center gap-3 pl-1">
-                <Search className="w-4 h-4 sm:w-5 sm:h-5 text-slate-400 group-hover:text-slate-600 transition-colors" />
-                <span className="text-xs sm:text-sm text-slate-400 group-hover:text-slate-600 font-normal">
-                  Search &ldquo;SaleLoop&rdquo;, &ldquo;Quantity Breaks&rdquo;, &ldquo;Subscribe & Save&rdquo;...
+              <div className="flex items-center gap-2.5">
+                <Search className="w-4 h-4 text-slate-400 group-hover:text-slate-600 transition-colors" />
+                <span className="text-[13px] sm:text-[14px] text-slate-400 group-hover:text-slate-600 font-normal">
+                  Search &ldquo;SaleLoop&rdquo;, &ldquo;pricing page&rdquo;, &ldquo;subscriptions&rdquo;...
                 </span>
               </div>
-              <div className="flex items-center gap-1 font-mono text-[11px] bg-slate-50 border border-slate-200 px-2 py-0.5 rounded-lg text-slate-500 shadow-2xs">
+              <div className="flex items-center gap-1 font-mono text-[10px] bg-slate-50 border border-slate-200 px-1.5 py-0.5 rounded-[6px] text-slate-500 shadow-2xs">
                 <span>⌘</span>
                 <span>K</span>
               </div>
             </button>
 
-            {/* 6. Quick Category Filter Pills & Primary Action */}
-            <div className="mt-4 flex flex-wrap items-center justify-center gap-2">
+            {/* 6. Quick Category Filter Pills & Primary Action (Exact SaaSFrame Row) */}
+            <div className="mt-3.5 flex flex-wrap items-center justify-center gap-2">
               <Link
                 href="/apps/saleloop"
-                className="text-xs font-medium text-slate-700 bg-white hover:text-[#0052FF] hover:border-[#0052FF]/30 border border-[#E2E6EB] px-3.5 py-1.5 rounded-[8px] shadow-2xs transition-colors"
+                className="text-[13px] font-normal text-slate-700 bg-white hover:bg-slate-50 border border-[#E2E6EB] px-3.5 py-1.5 rounded-[8px] shadow-2xs transition-colors"
               >
-                Quantity Breaks
+                Pricing pages
               </Link>
               <Link
                 href="/apps/saleloop"
-                className="text-xs font-medium text-slate-700 bg-white hover:text-[#0052FF] hover:border-[#0052FF]/30 border border-[#E2E6EB] px-3.5 py-1.5 rounded-[8px] shadow-2xs transition-colors"
+                className="text-[13px] font-normal text-slate-700 bg-white hover:bg-slate-50 border border-[#E2E6EB] px-3.5 py-1.5 rounded-[8px] shadow-2xs transition-colors"
               >
-                Subscribe & Save
+                Quantity breaks
               </Link>
               <Link
                 href="/apps/saleloop"
-                className="text-xs font-medium text-slate-700 bg-white hover:text-[#0052FF] hover:border-[#0052FF]/30 border border-[#E2E6EB] px-3.5 py-1.5 rounded-[8px] shadow-2xs transition-colors"
+                className="text-[13px] font-normal text-slate-700 bg-white hover:bg-slate-50 border border-[#E2E6EB] px-3.5 py-1.5 rounded-[8px] shadow-2xs transition-colors"
               >
-                Tiered Discounts
+                Subscriptions
               </Link>
               <Link
                 href="/about"
-                className="text-xs font-medium text-slate-700 bg-white hover:text-[#0052FF] hover:border-[#0052FF]/30 border border-[#E2E6EB] px-3.5 py-1.5 rounded-[8px] shadow-2xs transition-colors"
+                className="text-[13px] font-normal text-slate-700 bg-white hover:bg-slate-50 border border-[#E2E6EB] px-3.5 py-1.5 rounded-[8px] shadow-2xs transition-colors"
               >
-                Native Checkout
+                Native checkout
               </Link>
               <Link
                 href="/apps"
-                className="inline-flex items-center gap-1.5 text-xs font-medium text-white bg-[#0B1120] hover:bg-[#0052FF] px-4 py-1.5 rounded-[8px] shadow-xs transition-colors"
+                className="inline-flex items-center gap-1.5 text-[13px] font-medium text-white bg-[#0B1120] hover:bg-black px-4 py-1.5 rounded-[8px] shadow-xs transition-colors"
               >
                 <span>Browse all apps</span>
                 <ArrowRight className="w-3.5 h-3.5" />
@@ -187,13 +178,12 @@ export function HeroSection() {
           </div>
 
           {/* 7. Animated Floating Tag Preview (Exact SaaSFrame Bottom Floating Element) */}
-          <div className="mt-12 inline-flex items-center gap-2 bg-white/95 border border-[#E2E6EB] px-3.5 py-1.5 rounded-[8px] shadow-2xs text-xs">
-            <span className="font-medium text-[#0B1120]">
+          <div className="mt-12 inline-flex items-center gap-2 bg-white border border-[#E2E6EB] px-3 py-1.5 rounded-[8px] shadow-2xs text-[12px]">
+            <span className="font-normal text-slate-700">
               &ldquo;saleloop&rdquo;
             </span>
-            <span className="w-1.5 h-1.5 rounded-full bg-[#0052FF] animate-pulse" />
-            <span className="text-[11px] font-medium text-[#0052FF] bg-[#0052FF]/10 border border-[#0052FF]/20 px-2 py-0.5 rounded-[6px]">
-              Live Preview Available
+            <span className="text-[11px] font-semibold text-[#0052FF] bg-[#EEF2FF] px-2 py-0.5 rounded-[6px]">
+              Live preview available
             </span>
           </div>
         </div>
