@@ -12,6 +12,7 @@ export interface AppPricingTier {
   isPopular?: boolean;
 }
 
+
 export interface SoftwareApp {
   id: string;
   name: string;
