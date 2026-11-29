@@ -6,11 +6,11 @@
 
 :root {
   --background: #F7F8FA;
-  --foreground: #0B1120;
+  --foreground: #050C1A;
   --muted: #f1f3f6;
   --muted-foreground: #475569;
   --border: #e2e8f0;
-  --primary: #0052FF;
+  --primary: #023CF8;
   --primary-foreground: #ffffff;
 }
 
@@ -22,7 +22,13 @@ html {
 }
 
 body {
-  background-color: var(--background);
+  background-color: #F7F8FA;
+  background-image: 
+    radial-gradient(ellipse 90% 55% at 50% 0%, rgba(2, 60, 248, 0.14), transparent 70%),
+    radial-gradient(ellipse 70% 40% at 85% 45%, rgba(2, 60, 248, 0.06), transparent 60%),
+    radial-gradient(ellipse 70% 40% at 15% 75%, rgba(5, 12, 26, 0.04), transparent 60%),
+    radial-gradient(ellipse 80% 50% at 50% 100%, rgba(2, 60, 248, 0.08), transparent 70%);
+  background-attachment: fixed;
   color: var(--foreground);
   font-family: "Onest Variable", "Onest", system-ui, -apple-system, "Segoe UI", sans-serif;
   overflow-x: hidden;

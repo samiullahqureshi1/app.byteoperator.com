@@ -5,7 +5,7 @@ import { Target, MousePointerClick, LayoutGrid } from "lucide-react";
 
 export function PhilosophySection() {
   return (
-    <section className="relative overflow-hidden pt-10 sm:pt-14 md:pt-16 pb-16 sm:pb-20 md:pb-24 bg-[#F7F8FA] border-t border-[#E2E6EB]/70">
+    <section className="relative overflow-hidden pt-10 sm:pt-14 md:pt-16 pb-16 sm:pb-20 md:pb-24 bg-transparent border-t border-[#E2E6EB]/80">
       {/* Subtle dot coordinate pattern matching the site */}
       <div className="absolute inset-0 bg-dot-pattern opacity-40 pointer-events-none" />
 
@@ -25,7 +25,7 @@ export function PhilosophySection() {
                 fontFamily:
                   '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
               }}
-              className="text-2xl sm:text-3xl lg:text-4xl font-[600] text-[#111319] tracking-[-0.02em] leading-snug"
+              className="text-2xl sm:text-3xl lg:text-4xl font-[600] text-[#050C1A] tracking-[-0.02em] leading-snug"
             >
               Great software should make business easier.
             </h2>
@@ -43,7 +43,7 @@ export function PhilosophySection() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 sm:gap-10">
             {/* Column 1: Purpose First */}
             <div>
-              <div className="mb-3 text-[#111319]">
+              <div className="w-9 h-9 rounded-[8px] bg-[#023CF8]/10 border border-[#023CF8]/25 text-[#023CF8] flex items-center justify-center mb-3 shadow-2xs">
                 <Target className="w-5 h-5 stroke-[1.8]" />
               </div>
               <h3
@@ -51,7 +51,7 @@ export function PhilosophySection() {
                   fontFamily:
                     '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
                 }}
-                className="text-base sm:text-lg font-[600] text-[#111319] tracking-[-0.01em]"
+                className="text-base sm:text-lg font-[600] text-[#050C1A] tracking-[-0.01em]"
               >
                 Purpose First
               </h3>
@@ -62,7 +62,7 @@ export function PhilosophySection() {
 
             {/* Column 2: Designed for People */}
             <div>
-              <div className="mb-3 text-[#111319]">
+              <div className="w-9 h-9 rounded-[8px] bg-[#023CF8]/10 border border-[#023CF8]/25 text-[#023CF8] flex items-center justify-center mb-3 shadow-2xs">
                 <MousePointerClick className="w-5 h-5 stroke-[1.8]" />
               </div>
               <h3
@@ -70,7 +70,7 @@ export function PhilosophySection() {
                   fontFamily:
                     '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
                 }}
-                className="text-base sm:text-lg font-[600] text-[#111319] tracking-[-0.01em]"
+                className="text-base sm:text-lg font-[600] text-[#050C1A] tracking-[-0.01em]"
               >
                 Designed for People
               </h3>
@@ -81,7 +81,7 @@ export function PhilosophySection() {
 
             {/* Column 3: Built to Evolve */}
             <div>
-              <div className="mb-3 text-[#111319]">
+              <div className="w-9 h-9 rounded-[8px] bg-[#023CF8]/10 border border-[#023CF8]/25 text-[#023CF8] flex items-center justify-center mb-3 shadow-2xs">
                 <LayoutGrid className="w-5 h-5 stroke-[1.8]" />
               </div>
               <h3
@@ -89,7 +89,7 @@ export function PhilosophySection() {
                   fontFamily:
                     '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
                 }}
-                className="text-base sm:text-lg font-[600] text-[#111319] tracking-[-0.01em]"
+                className="text-base sm:text-lg font-[600] text-[#050C1A] tracking-[-0.01em]"
               >
                 Built to Evolve
               </h3>

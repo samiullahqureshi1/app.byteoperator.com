@@ -83,7 +83,10 @@ export default function SupportPage() {
         );
 
   return (
-    <div className="relative overflow-hidden py-12 sm:py-16 md:py-20 bg-[#F7F8FA]">
+    <div className="relative overflow-hidden py-12 sm:py-16 md:py-20 bg-transparent">
+      {/* Royal cobalt ambient illumination at top */}
+      <div className="absolute -top-32 left-1/2 -translate-x-1/2 w-[850px] h-[400px] bg-gradient-to-b from-[#023CF8]/[0.16] via-[#023CF8]/[0.05] to-transparent rounded-full blur-3xl pointer-events-none" />
+
       {/* Background dot coordinate pattern */}
       <div className="absolute inset-0 bg-dot-pattern opacity-40 pointer-events-none" />
 
@@ -95,7 +98,7 @@ export default function SupportPage() {
           {/* Eyebrow Badge */}
           <div className="inline-flex items-center gap-2 mb-4">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-[8px] bg-white border border-[#E2E6EB] shadow-2xs hover:border-slate-300 transition-colors">
-              <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
+              <span className="w-2 h-2 rounded-full bg-[#023CF8] animate-pulse" />
               <span className="text-[12px] sm:text-[13px] font-medium text-slate-700 tracking-wide uppercase">
                 SUPPORT & ASSISTANCE
               </span>
@@ -110,7 +113,7 @@ export default function SupportPage() {
             }}
             className="text-4xl sm:text-5xl lg:text-[58px] font-[600] tracking-[-0.03em] leading-[1.1] select-none"
           >
-            <span className="text-[#111319] block">Helpful support delivered</span>
+            <span className="text-[#050C1A] block">Helpful support delivered</span>
             <span className="block mt-1 sm:mt-1.5 text-[#5B6376]">
               directly by our software engineers.
             </span>
@@ -121,7 +124,7 @@ export default function SupportPage() {
             Find quick answers about our Shopify applications, review status, setup resources, or reach our technical team directly at{" "}
             <a
               href={`mailto:${siteConfig.contact.supportEmail}`}
-              className="font-medium text-[#111319] underline underline-offset-2 hover:text-emerald-700 transition-colors"
+              className="font-medium text-[#050C1A] underline underline-offset-2 hover:text-[#023CF8] transition-colors"
             >
               {siteConfig.contact.supportEmail}
             </a>
@@ -136,10 +139,10 @@ export default function SupportPage() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-12">
             {/* Channel 1: Direct Email Support */}
             <div className="space-y-3">
-              <div className="w-10 h-10 rounded-[10px] bg-emerald-50 text-emerald-700 flex items-center justify-center">
+              <div className="w-10 h-10 rounded-[10px] bg-[#023CF8]/10 text-[#023CF8] flex items-center justify-center">
                 <Mail className="w-5 h-5" />
               </div>
-              <h3 className="text-base font-[600] text-[#111319]">
+              <h3 className="text-base font-[600] text-[#050C1A]">
                 Email Engineering Support
               </h3>
               <p className="text-[14px] text-[#5B6376] leading-relaxed">
@@ -161,7 +164,7 @@ export default function SupportPage() {
               <div className="w-10 h-10 rounded-[10px] bg-indigo-50 text-indigo-700 flex items-center justify-center">
                 <Layers className="w-5 h-5" />
               </div>
-              <h3 className="text-base font-[600] text-[#111319]">
+              <h3 className="text-base font-[600] text-[#050C1A]">
                 SaleLoop Dedicated Hub
               </h3>
               <p className="text-[14px] text-[#5B6376] leading-relaxed">
@@ -185,14 +188,14 @@ export default function SupportPage() {
               <div className="w-10 h-10 rounded-[10px] bg-slate-100 text-slate-700 flex items-center justify-center">
                 <ShieldCheck className="w-5 h-5" />
               </div>
-              <h3 className="text-base font-[600] text-[#111319]">
+              <h3 className="text-base font-[600] text-[#050C1A]">
                 Partner & Dev Store Testing
               </h3>
               <p className="text-[14px] text-[#5B6376] leading-relaxed">
                 All applications are 100% free to test, configure, and evaluate on Shopify partner and development stores before publishing live.
               </p>
-              <div className="pt-1 text-xs text-emerald-700 font-medium flex items-center gap-1.5">
-                <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
+              <div className="pt-1 text-xs text-[#023CF8] font-medium flex items-center gap-1.5">
+                <span className="w-1.5 h-1.5 rounded-full bg-[#023CF8]" />
                 <span>Zero Billing on Dev Stores</span>
               </div>
             </div>
@@ -208,7 +211,7 @@ export default function SupportPage() {
               <span className="text-xs font-mono font-semibold tracking-wider text-slate-500 uppercase block mb-1">
                 APPLICATION DIRECTORY
               </span>
-              <h2 className="text-xl sm:text-2xl font-[600] text-[#111319]">
+              <h2 className="text-xl sm:text-2xl font-[600] text-[#050C1A]">
                 Select a product for specific help
               </h2>
             </div>
@@ -222,8 +225,8 @@ export default function SupportPage() {
                   className={cn(
                     "px-3.5 py-1.5 rounded-[6px] text-xs font-semibold transition-all cursor-pointer outline-none select-none",
                     selectedProduct === app.id
-                      ? "bg-[#0B1120] text-white shadow-xs"
-                      : "bg-white text-slate-700 hover:bg-slate-50 border border-[#E2E6EB]"
+                      ? "bg-[#023CF8] text-white shadow-xs"
+                      : "bg-white text-slate-700 hover:bg-slate-50 border border-[#E2E6EB] hover:border-[#023CF8]/40 hover:text-[#023CF8]"
                   )}
                 >
                   {app.name}
@@ -250,7 +253,7 @@ export default function SupportPage() {
               <div className="pt-2 flex flex-wrap gap-4 text-xs font-semibold">
                 <Link
                   href="/apps/saleloop"
-                  className="text-emerald-700 hover:text-emerald-800 flex items-center gap-1"
+                  className="text-[#023CF8] hover:text-[#023CF8] flex items-center gap-1"
                 >
                   <span>View Case Study</span>
                   <ArrowRight className="w-3.5 h-3.5" />
@@ -317,7 +320,7 @@ export default function SupportPage() {
                     fontFamily:
                       '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
                   }}
-                  className="text-2xl sm:text-4xl font-[600] text-[#111319] tracking-[-0.02em] leading-tight"
+                  className="text-2xl sm:text-4xl font-[600] text-[#050C1A] tracking-[-0.02em] leading-tight"
                 >
                   Common questions from Shopify merchants.
                 </h2>
@@ -343,8 +346,8 @@ export default function SupportPage() {
                       className={cn(
                         "px-3.5 py-1.5 rounded-[6px] text-xs font-medium transition-all duration-150 cursor-pointer outline-none select-none hover:-translate-y-0.5",
                         selectedCategory === cat
-                          ? "bg-[#0B1120] text-white shadow-2xs hover:bg-black"
-                          : "bg-white text-slate-700 hover:bg-slate-50 border border-[#E2E6EB] hover:border-slate-400 hover:shadow-2xs"
+                          ? "bg-[#023CF8] text-white shadow-2xs hover:bg-[#0133D4]"
+                          : "bg-white text-slate-700 hover:bg-slate-50 border border-[#E2E6EB] hover:border-[#023CF8]/40 hover:text-[#023CF8] hover:shadow-2xs"
                       )}
                     >
                       {cat}
@@ -363,7 +366,7 @@ export default function SupportPage() {
                 </p>
                 <a
                   href={`mailto:${siteConfig.contact.supportEmail}?subject=Merchant Question - ByteOperator Apps`}
-                  className="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-700 hover:text-emerald-800 group transition-colors"
+                  className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#023CF8] hover:text-[#023CF8] group transition-colors"
                 >
                   <span>Ask a question via email</span>
                   <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform duration-200" />
@@ -392,7 +395,7 @@ export default function SupportPage() {
                       aria-expanded={isOpen}
                     >
                       <div className="space-y-1 pr-2">
-                        <span className="text-[11px] font-mono font-semibold uppercase tracking-wider text-slate-400 group-hover:text-emerald-700 transition-colors block">
+                        <span className="text-[11px] font-mono font-semibold uppercase tracking-wider text-slate-400 group-hover:text-[#023CF8] transition-colors block">
                           {faq.category}
                         </span>
                         <h3 className="font-[600] text-slate-900 text-[15px] sm:text-[16px] group-hover:text-black group-hover:translate-x-0.5 transition-all duration-200 leading-snug">
@@ -403,8 +406,8 @@ export default function SupportPage() {
                         className={cn(
                           "w-8 h-8 rounded-full border flex items-center justify-center shrink-0 mt-0.5 transition-all duration-200",
                           isOpen
-                            ? "bg-[#0B1120] text-white border-[#0B1120] shadow-xs rotate-180"
-                            : "bg-white text-slate-500 border-[#E2E6EB] group-hover:border-slate-400 group-hover:scale-105 group-hover:shadow-2xs"
+                            ? "bg-[#023CF8] text-white border-[#023CF8] shadow-xs rotate-180"
+                            : "bg-white text-slate-500 border-[#E2E6EB] group-hover:border-[#023CF8]/40 group-hover:text-[#023CF8] group-hover:scale-105 group-hover:shadow-2xs"
                         )}
                       >
                         <ChevronDown className="w-3.5 h-3.5 transition-transform duration-200" />
@@ -427,11 +430,12 @@ export default function SupportPage() {
         </section>
 
         {/* =========================================================================
-            5. CLOSING CTA BANNER (LIGHT THEME MATCHING HOMEPAGE)
+            5. CLOSING CTA BANNER (DEEP MIDNIGHT & ROYAL COBALT)
            ========================================================================= */}
-        <div className="mt-8 rounded-[20px] bg-white border border-[#E2E6EB] p-8 sm:p-14 text-center shadow-[0_4px_30px_rgba(0,0,0,0.03)]">
-          <div className="max-w-2xl mx-auto space-y-4">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-[6px] bg-[#F7F8FA] border border-[#E2E6EB] text-xs font-semibold uppercase tracking-wider text-slate-600">
+        <div className="mt-8 rounded-[20px] sm:rounded-[24px] bg-gradient-to-b from-[#050C1A] via-[#050C1A] to-[#081024] border border-slate-800 p-8 sm:p-14 text-center shadow-[0_20px_60px_-15px_rgba(5,12,26,0.35)] relative overflow-hidden group">
+          <div className="absolute -top-32 left-1/2 -translate-x-1/2 w-[600px] h-72 bg-gradient-to-b from-[#023CF8]/40 via-[#023CF8]/15 to-transparent rounded-full blur-3xl pointer-events-none" />
+          <div className="relative z-10 max-w-2xl mx-auto space-y-4">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-[6px] bg-white/10 border border-white/15 text-xs font-semibold uppercase tracking-wider text-white">
               Need Direct Assistance?
             </div>
             <h2
@@ -439,18 +443,18 @@ export default function SupportPage() {
                 fontFamily:
                   '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
               }}
-              className="text-3xl sm:text-4xl font-[600] text-[#111319] tracking-[-0.02em]"
+              className="text-3xl sm:text-4xl font-[600] text-white tracking-[-0.02em]"
             >
               Our software engineers are here to help.
             </h2>
-            <p className="text-[15px] text-[#475569] leading-relaxed">
+            <p className="text-[15px] text-slate-300 leading-relaxed">
               Whether you have technical questions about Shopify checkout extensibility, dev store setups, or feature inquiries, reach out directly.
             </p>
 
             <div className="pt-4 flex flex-wrap items-center justify-center gap-3">
               <a
                 href={`mailto:${siteConfig.contact.supportEmail}?subject=Support Inquiry - ByteOperator Apps`}
-                className="inline-flex items-center gap-2 bg-[#0B1120] hover:bg-black text-white text-[14px] font-medium px-6 py-3 rounded-[8px] shadow-xs hover:shadow-lg transition-all hover:-translate-y-0.5 select-none"
+                className="inline-flex items-center gap-2 bg-[#023CF8] hover:bg-[#0133D4] text-white text-[14px] font-medium px-6 py-3 rounded-[8px] shadow-[0_4px_16px_rgba(2,60,248,0.28)] hover:shadow-[0_8px_24px_rgba(2,60,248,0.38)] transition-all hover:-translate-y-0.5 select-none"
               >
                 <Mail className="w-4 h-4" />
                 <span>Contact {siteConfig.contact.supportEmail}</span>

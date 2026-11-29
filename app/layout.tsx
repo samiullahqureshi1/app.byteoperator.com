@@ -80,7 +80,7 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(orgJsonLd) }}
         />
       </head>
-      <body className="min-h-full flex flex-col bg-[#F7F8FA] text-slate-900">
+      <body className="min-h-full flex flex-col text-[#050C1A]">
         <Navbar />
         <main className="flex-1">{children}</main>
         <Footer />

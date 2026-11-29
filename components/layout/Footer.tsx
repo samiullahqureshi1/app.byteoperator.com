@@ -10,9 +10,9 @@ export function Footer() {
   const currentYear = 2026;
 
   return (
-    <footer className="relative mt-8 sm:mt-12 bg-[#0B1120] text-slate-400 rounded-t-[36px] sm:rounded-t-[48px] lg:rounded-t-[56px] border-t border-slate-800/80 shadow-[0_-8px_40px_rgba(11,17,32,0.12)] overflow-hidden">
-      {/* Subtle top edge ambient glow */}
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[700px] h-24 bg-gradient-to-b from-white/5 to-transparent blur-2xl pointer-events-none" />
+    <footer className="relative mt-8 sm:mt-12 bg-[#050C1A] text-slate-400 rounded-t-[36px] sm:rounded-t-[48px] lg:rounded-t-[56px] border-t border-slate-800/80 shadow-[0_-8px_40px_rgba(5,12,26,0.18)] overflow-hidden">
+      {/* Subtle top edge royal cobalt ambient glow */}
+      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[700px] h-24 bg-gradient-to-b from-[#023CF8]/15 via-white/5 to-transparent blur-2xl pointer-events-none" />
 
       <div className="relative z-10 w-full px-6 sm:px-10 lg:px-16 xl:px-20 pt-14 pb-12 sm:pt-18 sm:pb-14">
         {/* Top Multi-Column Structure Matching Reference */}
@@ -46,7 +46,7 @@ export function Footer() {
               </a>
 
               <div className="flex items-center gap-2 text-xs text-slate-400">
-                <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
+                <ShieldCheck className="w-3.5 h-3.5 text-[#023CF8]" />
                 <span>Software product division of ByteOperator</span>
               </div>
             </div>
@@ -66,7 +66,7 @@ export function Footer() {
                     className="hover:text-white transition-colors inline-flex items-center gap-1.5"
                   >
                     <span className="text-slate-300">SaleLoop</span>
-                    <span className="text-[10px] bg-emerald-500/15 text-emerald-400 font-medium px-1.5 py-0.5 rounded-[4px] border border-emerald-500/20">
+                    <span className="text-[10px] bg-[#023CF8]/15 text-[#023CF8] font-medium px-1.5 py-0.5 rounded-[4px] border border-[#023CF8]/30">
                       Featured
                     </span>
                   </Link>

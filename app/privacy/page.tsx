@@ -12,13 +12,16 @@ export const metadata: Metadata = {
 
 export default function PrivacyPage() {
   return (
-    <div className="py-12 sm:py-20 bg-[#F7F8FA]">
-      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+    <div className="relative overflow-hidden py-12 sm:py-20 bg-transparent">
+      {/* Royal cobalt ambient illumination at top */}
+      <div className="absolute -top-32 left-1/2 -translate-x-1/2 w-[850px] h-[400px] bg-gradient-to-b from-[#023CF8]/[0.16] via-[#023CF8]/[0.05] to-transparent rounded-full blur-3xl pointer-events-none" />
+
+      <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
         <div>
-          <span className="text-xs font-semibold tracking-wider text-blue-600 uppercase">
+          <span className="text-xs font-semibold tracking-wider text-[#023CF8] uppercase">
             Legal & Compliance
           </span>
-          <h1 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mt-2">
+          <h1 className="text-3xl sm:text-4xl font-extrabold text-[#050C1A] tracking-tight mt-2">
             Privacy Policy
           </h1>
           <p className="text-xs text-slate-500 mt-2">
@@ -26,7 +29,7 @@ export default function PrivacyPage() {
           </p>
         </div>
 
-        <div className="p-4 rounded-xl bg-amber-50 border border-amber-200/80 text-xs text-amber-900">
+        <div className="p-4 rounded-xl bg-[#023CF8]/[0.06] border border-[#023CF8]/20 text-xs text-[#050C1A]">
           <strong>Configuration Notice:</strong> This document represents the standard baseline privacy disclosure for ByteOperator Apps. Finalized legal text will be synchronized prior to public commercial distribution. Contact {siteConfig.contact.supportEmail} for inquiries.
         </div>
 
@@ -53,10 +56,10 @@ export default function PrivacyPage() {
           </section>
 
           <section className="space-y-2">
-            <h2 className="text-lg font-bold text-slate-900">4. Contact Information</h2>
+            <h2 className="text-lg font-bold text-[#050C1A]">4. Contact Information</h2>
             <p>
               Questions regarding privacy practices may be directed to our data compliance team at{" "}
-              <a href={`mailto:${siteConfig.contact.supportEmail}`} className="text-blue-600 underline">
+              <a href={`mailto:${siteConfig.contact.supportEmail}`} className="text-[#023CF8] underline">
                 {siteConfig.contact.supportEmail}
               </a>.
             </p>

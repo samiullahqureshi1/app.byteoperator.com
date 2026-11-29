@@ -48,7 +48,7 @@ const stepsData: StepItem[] = [
 
 export function HowItWorksSection() {
   return (
-    <section className="relative overflow-hidden pt-10 sm:pt-14 md:pt-16 pb-16 sm:pb-20 md:pb-24 bg-[#F7F8FA] border-t border-[#E2E6EB]/70">
+    <section className="relative overflow-hidden pt-10 sm:pt-14 md:pt-16 pb-16 sm:pb-20 md:pb-24 bg-transparent border-t border-[#E2E6EB]/80">
       {/* Subtle dot coordinate pattern matching Hero & preceding sections */}
       <div className="absolute inset-0 bg-dot-pattern opacity-40 pointer-events-none" />
 
@@ -57,9 +57,9 @@ export function HowItWorksSection() {
         <div className="max-w-3xl mx-auto text-center mb-10 sm:mb-14">
           {/* 1. Eyebrow Badge */}
           <div className="inline-flex items-center gap-2 mb-4 sm:mb-5">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-[8px] bg-white border border-[#E2E6EB] shadow-2xs hover:border-slate-300 transition-colors">
-              <span className="w-2 h-2 rounded-full bg-emerald-500" />
-              <span className="text-[12px] sm:text-[13px] font-medium text-slate-700 tracking-wide uppercase">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-[8px] bg-white border border-[#E2E6EB] shadow-2xs hover:border-[#023CF8]/40 transition-colors">
+              <span className="w-2 h-2 rounded-full bg-[#023CF8] animate-pulse" />
+              <span className="text-[12px] sm:text-[13px] font-medium text-[#050C1A] tracking-wide uppercase">
                 FROM DISCOVERY TO GROWTH, MADE SIMPLE
               </span>
             </div>
@@ -73,7 +73,7 @@ export function HowItWorksSection() {
             }}
             className="text-4xl sm:text-5xl lg:text-[56px] font-[600] tracking-[-0.03em] leading-[1.1] max-w-3xl mx-auto select-none"
           >
-            <span className="text-[#111319] block">
+            <span className="text-[#050C1A] block">
               Getting started
             </span>
             <span className="block mt-1 sm:mt-1.5 text-[#5B6376]">
@@ -95,16 +95,16 @@ export function HowItWorksSection() {
             return (
               <div
                 key={item.step}
-                className="group p-6 sm:p-7 rounded-[14px] bg-white border border-[#E2E6EB] shadow-[0_4px_20px_rgba(0,0,0,0.02)] hover:border-slate-300 hover:shadow-md transition-all duration-200 flex flex-col justify-between"
+                className="group p-6 sm:p-7 rounded-[14px] bg-white border border-[#E2E6EB] shadow-[0_4px_20px_rgba(0,0,0,0.02)] hover:border-[#023CF8]/40 hover:shadow-[0_12px_36px_rgba(2,60,248,0.08)] transition-all duration-200 flex flex-col justify-between"
               >
                 <div>
                   {/* Top Bar inside Card: Icon + Step Pill */}
                   <div className="flex items-center justify-between mb-5">
-                    <div className="w-10 h-10 rounded-[10px] bg-[#F7F8FA] border border-[#E2E6EB] text-[#111319] flex items-center justify-center group-hover:bg-[#0B1120] group-hover:text-white transition-colors duration-200 shadow-2xs">
+                    <div className="w-10 h-10 rounded-[10px] bg-[#023CF8]/10 border border-[#023CF8]/25 text-[#023CF8] flex items-center justify-center group-hover:bg-[#023CF8] group-hover:text-white group-hover:border-[#023CF8] transition-colors duration-200 shadow-2xs">
                       <Icon className="w-5 h-5 stroke-[1.8]" />
                     </div>
 
-                    <span className="px-2.5 py-1 rounded-[6px] bg-[#F7F8FA] border border-[#E2E6EB] text-[11px] font-semibold text-slate-600 tracking-wider uppercase font-mono">
+                    <span className="px-2.5 py-1 rounded-[6px] bg-[#FCFCFC] border border-[#E2E6EB] text-[11px] font-semibold text-slate-600 tracking-wider uppercase font-mono">
                       {item.step}
                     </span>
                   </div>
@@ -115,7 +115,7 @@ export function HowItWorksSection() {
                       fontFamily:
                         '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
                     }}
-                    className="text-lg font-[600] text-[#111319] tracking-[-0.01em]"
+                    className="text-lg font-[600] text-[#050C1A] tracking-[-0.01em]"
                   >
                     {item.title}
                   </h3>
@@ -127,9 +127,9 @@ export function HowItWorksSection() {
                 </div>
 
                 {/* Bottom Step Indicator */}
-                <div className="mt-6 pt-4 border-t border-[#F1F3F6] flex items-center justify-between text-xs text-slate-400 font-medium">
+                <div className="mt-6 pt-4 border-t border-[#E2E6EB]/60 flex items-center justify-between text-xs text-slate-400 font-medium">
                   <span>Phase {index + 1} of 4</span>
-                  <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#023CF8]" />
                 </div>
               </div>
             );

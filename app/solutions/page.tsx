@@ -44,7 +44,10 @@ export default function SolutionsPage() {
   };
 
   return (
-    <div className="relative overflow-hidden py-12 sm:py-16 md:py-20 bg-[#F7F8FA]">
+    <div className="relative overflow-hidden py-12 sm:py-16 md:py-20 bg-transparent">
+      {/* Royal cobalt ambient illumination at top */}
+      <div className="absolute -top-32 left-1/2 -translate-x-1/2 w-[850px] h-[400px] bg-gradient-to-b from-[#023CF8]/[0.16] via-[#023CF8]/[0.05] to-transparent rounded-full blur-3xl pointer-events-none" />
+
       {/* Background dot coordinate pattern */}
       <div className="absolute inset-0 bg-dot-pattern opacity-40 pointer-events-none" />
 
@@ -62,7 +65,7 @@ export default function SolutionsPage() {
           {/* Eyebrow Badge */}
           <div className="inline-flex items-center gap-2 mb-4">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-[8px] bg-white border border-[#E2E6EB] shadow-2xs hover:border-slate-300 transition-colors">
-              <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
+              <span className="w-2 h-2 rounded-full bg-[#023CF8] animate-pulse" />
               <span className="text-[12px] sm:text-[13px] font-medium text-slate-700 tracking-wide uppercase">
                 ECOMMERCE SOLUTIONS & CAPABILITIES
               </span>
@@ -77,7 +80,7 @@ export default function SolutionsPage() {
             }}
             className="text-4xl sm:text-5xl lg:text-[58px] font-[600] tracking-[-0.03em] leading-[1.1] select-none"
           >
-            <span className="text-[#111319] block">Practical solutions for</span>
+            <span className="text-[#050C1A] block">Practical solutions for</span>
             <span className="block mt-1 sm:mt-1.5 text-[#5B6376]">
               scalable Shopify store growth.
             </span>
@@ -99,7 +102,7 @@ export default function SolutionsPage() {
               <a
                 key={i}
                 href={pill.href}
-                className="inline-flex items-center text-xs font-medium text-slate-600 hover:text-[#111319] bg-white hover:bg-slate-50 border border-[#E2E6EB] hover:border-slate-300 px-3 py-1.5 rounded-[6px] shadow-2xs transition-colors"
+                className="inline-flex items-center text-xs font-medium text-slate-600 hover:text-[#050C1A] bg-white hover:bg-slate-50 border border-[#E2E6EB] hover:border-slate-300 px-3 py-1.5 rounded-[6px] shadow-2xs transition-colors"
               >
                 {pill.label}
               </a>
@@ -117,7 +120,7 @@ export default function SolutionsPage() {
             {/* Left: Content */}
             <div className="lg:col-span-6 space-y-5">
               <div className="flex items-center gap-2">
-                <span className="w-6 h-6 rounded-[6px] bg-emerald-50 text-emerald-700 flex items-center justify-center text-xs font-bold">
+                <span className="w-6 h-6 rounded-[6px] bg-[#023CF8]/10 text-[#023CF8] flex items-center justify-center text-xs font-bold">
                   01
                 </span>
                 <span className="text-xs font-mono font-semibold tracking-wider text-slate-500 uppercase">
@@ -130,7 +133,7 @@ export default function SolutionsPage() {
                   fontFamily:
                     '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
                 }}
-                className="text-2xl sm:text-4xl font-[600] text-[#111319] tracking-[-0.02em] leading-tight"
+                className="text-2xl sm:text-4xl font-[600] text-[#050C1A] tracking-[-0.02em] leading-tight"
               >
                 Encourage Customers to Buy More in Every Order.
               </h2>
@@ -158,7 +161,7 @@ export default function SolutionsPage() {
                     "Product, variant, and collection-level campaign targeting.",
                   ].map((item, idx) => (
                     <div key={idx} className="flex items-start gap-2.5">
-                      <Check className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
+                      <Check className="w-4 h-4 text-[#023CF8] shrink-0 mt-0.5" />
                       <span>{item}</span>
                     </div>
                   ))}
@@ -169,7 +172,7 @@ export default function SolutionsPage() {
               <div className="pt-3">
                 <Link
                   href="/apps/saleloop"
-                  className="inline-flex items-center gap-2 text-sm font-semibold text-emerald-700 hover:text-emerald-800 transition-colors"
+                  className="inline-flex items-center gap-2 text-sm font-semibold text-[#023CF8] hover:text-[#023CF8] transition-colors"
                 >
                   <span>Implemented in SaleLoop for Shopify</span>
                   <ArrowRight className="w-4 h-4" />
@@ -192,7 +195,7 @@ export default function SolutionsPage() {
                 </div>
                 <div className="p-3.5 bg-[#FAFBFC] border-t border-[#E2E6EB] flex items-center justify-between text-xs text-slate-500">
                   <span className="flex items-center gap-1.5 font-medium text-slate-700">
-                    <TrendingUp className="w-3.5 h-3.5 text-emerald-600" />
+                    <TrendingUp className="w-3.5 h-3.5 text-[#023CF8]" />
                     Tiered Volume Pricing · Average Order Value
                   </span>
                   <span className="text-[11px] font-mono text-slate-400">1600 × 900</span>
@@ -243,7 +246,7 @@ export default function SolutionsPage() {
                   fontFamily:
                     '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
                 }}
-                className="text-2xl sm:text-4xl font-[600] text-[#111319] tracking-[-0.02em] leading-tight"
+                className="text-2xl sm:text-4xl font-[600] text-[#050C1A] tracking-[-0.02em] leading-tight"
               >
                 Turn One-Time Purchases Into Ongoing Revenue.
               </h2>
@@ -271,7 +274,7 @@ export default function SolutionsPage() {
                     "Merchant renewal dashboard to monitor active subscriber health and retention.",
                   ].map((item, idx) => (
                     <div key={idx} className="flex items-start gap-2.5">
-                      <Check className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
+                      <Check className="w-4 h-4 text-[#023CF8] shrink-0 mt-0.5" />
                       <span>{item}</span>
                     </div>
                   ))}
@@ -311,7 +314,7 @@ export default function SolutionsPage() {
                   fontFamily:
                     '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
                 }}
-                className="text-2xl sm:text-4xl font-[600] text-[#111319] tracking-[-0.02em] leading-tight"
+                className="text-2xl sm:text-4xl font-[600] text-[#050C1A] tracking-[-0.02em] leading-tight"
               >
                 Less App Sprawl. One Streamlined Workflow.
               </h2>
@@ -331,7 +334,7 @@ export default function SolutionsPage() {
               {/* Unboxed Value Takeaways */}
               <div className="space-y-4 pt-2">
                 <div>
-                  <h3 className="text-[15px] font-[600] text-[#111319]">
+                  <h3 className="text-[15px] font-[600] text-[#050C1A]">
                     One Centralized Admin Interface
                   </h3>
                   <p className="text-[14px] text-[#5B6376] mt-0.5 leading-relaxed">
@@ -340,7 +343,7 @@ export default function SolutionsPage() {
                 </div>
 
                 <div>
-                  <h3 className="text-[15px] font-[600] text-[#111319]">
+                  <h3 className="text-[15px] font-[600] text-[#050C1A]">
                     Lower Total Software Cost
                   </h3>
                   <p className="text-[14px] text-[#5B6376] mt-0.5 leading-relaxed">
@@ -349,7 +352,7 @@ export default function SolutionsPage() {
                 </div>
 
                 <div>
-                  <h3 className="text-[15px] font-[600] text-[#111319]">
+                  <h3 className="text-[15px] font-[600] text-[#050C1A]">
                     Consistent Storefront Presentation
                   </h3>
                   <p className="text-[14px] text-[#5B6376] mt-0.5 leading-relaxed">
@@ -400,7 +403,7 @@ export default function SolutionsPage() {
                 </div>
                 <div className="p-3.5 bg-[#FAFBFC] border-t border-[#E2E6EB] flex items-center justify-between text-xs text-slate-500">
                   <span className="flex items-center gap-1.5 font-medium text-slate-700">
-                    <Zap className="w-3.5 h-3.5 text-emerald-600" />
+                    <Zap className="w-3.5 h-3.5 text-[#023CF8]" />
                     Shopify Functions · Server-Side Performance
                   </span>
                   <span className="text-[11px] font-mono text-slate-400">1600 × 900</span>
@@ -424,7 +427,7 @@ export default function SolutionsPage() {
                   fontFamily:
                     '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
                 }}
-                className="text-2xl sm:text-4xl font-[600] text-[#111319] tracking-[-0.02em] leading-tight"
+                className="text-2xl sm:text-4xl font-[600] text-[#050C1A] tracking-[-0.02em] leading-tight"
               >
                 Native Shopify Architecture. Zero External Bloat.
               </h2>
@@ -449,14 +452,14 @@ export default function SolutionsPage() {
                   "Automated webhook renewal infrastructure.",
                 ].map((item, idx) => (
                   <div key={idx} className="text-[14px] text-slate-700 flex items-start gap-2.5">
-                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 shrink-0 mt-2" />
+                    <span className="w-1.5 h-1.5 rounded-full bg-[#023CF8] shrink-0 mt-2" />
                     <span>{item}</span>
                   </div>
                 ))}
               </div>
 
               {/* Unboxed Performance Note */}
-              <div className="pt-2 text-[13px] text-slate-600 leading-relaxed border-l-2 border-emerald-500/80 pl-3.5">
+              <div className="pt-2 text-[13px] text-slate-600 leading-relaxed border-l-2 border-[#023CF8]/80 pl-3.5">
                 <span className="font-semibold text-slate-800">Result:</span> Your store maintains high Google Lighthouse scores and rapid mobile checkout speeds without compromise.
               </div>
             </div>
@@ -476,7 +479,7 @@ export default function SolutionsPage() {
                 fontFamily:
                   '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
               }}
-              className="text-2xl sm:text-4xl font-[600] text-[#111319] tracking-[-0.02em] leading-tight"
+              className="text-2xl sm:text-4xl font-[600] text-[#050C1A] tracking-[-0.02em] leading-tight"
             >
               The difference between fragmented tools and unified software.
             </h2>
@@ -513,27 +516,27 @@ export default function SolutionsPage() {
 
             {/* The ByteOperator Way */}
             <div className="space-y-4">
-              <div className="flex items-center gap-2 pb-2 border-b border-emerald-200">
-                <span className="w-2 h-2 rounded-full bg-emerald-500" />
+              <div className="flex items-center gap-2 pb-2 border-b border-[#023CF8]/30">
+                <span className="w-2 h-2 rounded-full bg-[#023CF8]" />
                 <h3 className="text-base font-[600] text-slate-900">
                   The ByteOperator Apps Approach
                 </h3>
               </div>
               <ul className="space-y-3 text-[14px] text-slate-700">
                 <li className="flex items-start gap-2.5">
-                  <span className="text-emerald-600 font-bold shrink-0 mt-0.5">✓</span>
+                  <span className="text-[#023CF8] font-bold shrink-0 mt-0.5">✓</span>
                   <span>Consolidated capabilities in single, focused applications.</span>
                 </li>
                 <li className="flex items-start gap-2.5">
-                  <span className="text-emerald-600 font-bold shrink-0 mt-0.5">✓</span>
+                  <span className="text-[#023CF8] font-bold shrink-0 mt-0.5">✓</span>
                   <span>Native Shopify Functions that run server-side without storefront drag.</span>
                 </li>
                 <li className="flex items-start gap-2.5">
-                  <span className="text-emerald-600 font-bold shrink-0 mt-0.5">✓</span>
+                  <span className="text-[#023CF8] font-bold shrink-0 mt-0.5">✓</span>
                   <span>Single familiar interface inside your standard Shopify admin.</span>
                 </li>
                 <li className="flex items-start gap-2.5">
-                  <span className="text-emerald-600 font-bold shrink-0 mt-0.5">✓</span>
+                  <span className="text-[#023CF8] font-bold shrink-0 mt-0.5">✓</span>
                   <span>Unified customer portal for predictable retention and fewer support tickets.</span>
                 </li>
               </ul>
@@ -542,11 +545,12 @@ export default function SolutionsPage() {
         </section>
 
         {/* =========================================================================
-            4. CLOSING CTA BANNER (LIGHT THEME MATCHING HOMEPAGE)
+            4. CLOSING CTA BANNER (DEEP MIDNIGHT & ROYAL COBALT)
            ========================================================================= */}
-        <div className="mt-8 rounded-[20px] bg-white border border-[#E2E6EB] p-8 sm:p-14 text-center shadow-[0_4px_30px_rgba(0,0,0,0.03)]">
-          <div className="max-w-2xl mx-auto space-y-4">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-[6px] bg-[#F7F8FA] border border-[#E2E6EB] text-xs font-semibold uppercase tracking-wider text-slate-600">
+        <div className="mt-8 rounded-[20px] sm:rounded-[24px] bg-gradient-to-b from-[#050C1A] via-[#050C1A] to-[#081024] border border-slate-800 p-8 sm:p-14 text-center shadow-[0_20px_60px_-15px_rgba(5,12,26,0.35)] relative overflow-hidden group">
+          <div className="absolute -top-32 left-1/2 -translate-x-1/2 w-[600px] h-72 bg-gradient-to-b from-[#023CF8]/40 via-[#023CF8]/15 to-transparent rounded-full blur-3xl pointer-events-none" />
+          <div className="relative z-10 max-w-2xl mx-auto space-y-4">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-[6px] bg-white/10 border border-white/15 text-xs font-semibold uppercase tracking-wider text-white">
               Ready to Upgrade Your Store?
             </div>
             <h2
@@ -554,18 +558,18 @@ export default function SolutionsPage() {
                 fontFamily:
                   '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
               }}
-              className="text-3xl sm:text-4xl font-[600] text-[#111319] tracking-[-0.02em]"
+              className="text-3xl sm:text-4xl font-[600] text-white tracking-[-0.02em]"
             >
               Start growing your order value and subscriber base.
             </h2>
-            <p className="text-[15px] text-[#475569] leading-relaxed">
+            <p className="text-[15px] text-slate-300 leading-relaxed">
               Explore SaleLoop or browse our complete suite of applications built exclusively for high-performing Shopify merchants.
             </p>
 
             <div className="pt-4 flex flex-wrap items-center justify-center gap-3">
               <Link
                 href="/apps/saleloop"
-                className="inline-flex items-center gap-2 bg-[#0B1120] hover:bg-black text-white text-[14px] font-medium px-6 py-3 rounded-[8px] shadow-xs hover:shadow-lg transition-all hover:-translate-y-0.5 select-none"
+                className="inline-flex items-center gap-2 bg-[#023CF8] hover:bg-[#0133D4] text-white text-[14px] font-medium px-6 py-3 rounded-[8px] shadow-[0_4px_16px_rgba(2,60,248,0.28)] hover:shadow-[0_8px_24px_rgba(2,60,248,0.38)] transition-all hover:-translate-y-0.5 select-none"
               >
                 <span>Discover SaleLoop</span>
                 <ArrowRight className="w-4 h-4" />

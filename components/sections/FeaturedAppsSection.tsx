@@ -16,8 +16,11 @@ export function FeaturedAppsSection() {
   return (
     <section
       id="apps"
-      className="relative overflow-hidden pt-8 sm:pt-10 md:pt-12 pb-16 sm:pb-20 md:pb-24 bg-[#F7F8FA] border-t border-[#E2E6EB]/70"
+      className="relative overflow-hidden pt-8 sm:pt-10 md:pt-12 pb-16 sm:pb-20 md:pb-24 bg-transparent border-t border-[#E2E6EB]/80"
     >
+      {/* Subtle royal cobalt background ambient glow */}
+      <div className="absolute top-1/2 -right-48 w-[450px] h-[450px] bg-[#023CF8]/[0.06] rounded-full blur-3xl pointer-events-none" />
+
       {/* Subtle dot coordinate pattern matching Hero */}
       <div className="absolute inset-0 bg-dot-pattern opacity-40 pointer-events-none" />
 
@@ -26,9 +29,9 @@ export function FeaturedAppsSection() {
         <div className="max-w-3xl mx-auto text-center mb-10 sm:mb-14">
           {/* 1. Eyebrow Badge */}
           <div className="inline-flex items-center gap-2 mb-4 sm:mb-5">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-[8px] bg-white border border-[#E2E6EB] shadow-2xs hover:border-slate-300 transition-colors">
-              <span className="w-2 h-2 rounded-full bg-emerald-500" />
-              <span className="text-[12px] sm:text-[13px] font-medium text-slate-700 tracking-wide uppercase">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-[8px] bg-white border border-[#E2E6EB] shadow-2xs hover:border-[#023CF8]/40 transition-colors">
+              <span className="w-2 h-2 rounded-full bg-[#023CF8] animate-pulse" />
+              <span className="text-[12px] sm:text-[13px] font-medium text-[#050C1A] tracking-wide uppercase">
                 DISCOVER OUR SHOPIFY APPLICATIONS
               </span>
             </div>
@@ -42,7 +45,7 @@ export function FeaturedAppsSection() {
             }}
             className="text-4xl sm:text-5xl lg:text-[56px] font-[600] tracking-[-0.03em] leading-[1.1] max-w-3xl mx-auto select-none"
           >
-            <span className="text-[#111319] block">
+            <span className="text-[#050C1A] block">
               Explore apps built
             </span>
             <span className="block mt-1 sm:mt-1.5 text-[#5B6376]">
@@ -78,7 +81,7 @@ export function FeaturedAppsSection() {
                       fontFamily:
                         '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
                     }}
-                    className="text-2xl sm:text-3xl font-[600] text-[#111319] tracking-[-0.02em]"
+                    className="text-2xl sm:text-3xl font-[600] text-[#050C1A] tracking-[-0.02em]"
                   >
                     SaleLoop
                   </h3>
@@ -96,9 +99,9 @@ export function FeaturedAppsSection() {
             {/* Core Features */}
             <div className="space-y-3.5">
               <div className="flex items-start gap-3">
-                <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
+                <CheckCircle2 className="w-5 h-5 text-[#023CF8] shrink-0 mt-0.5" />
                 <div>
-                  <h4 className="text-sm font-[600] text-[#111319]">
+                  <h4 className="text-sm font-[600] text-[#050C1A]">
                     Quantity Breaks & Volume Discounts
                   </h4>
                   <p className="text-xs text-slate-500 mt-0.5 leading-normal">
@@ -108,9 +111,9 @@ export function FeaturedAppsSection() {
               </div>
 
               <div className="flex items-start gap-3">
-                <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
+                <CheckCircle2 className="w-5 h-5 text-[#023CF8] shrink-0 mt-0.5" />
                 <div>
-                  <h4 className="text-sm font-[600] text-[#111319]">
+                  <h4 className="text-sm font-[600] text-[#050C1A]">
                     Subscribe & Save Subscriptions
                   </h4>
                   <p className="text-xs text-slate-500 mt-0.5 leading-normal">
@@ -124,7 +127,7 @@ export function FeaturedAppsSection() {
             <div className="pt-2 flex flex-wrap items-center gap-3">
               <Link
                 href="/apps/saleloop"
-                className="inline-flex items-center gap-2 bg-[#0B1120] hover:bg-black text-white text-[14px] font-medium px-5 py-2.5 rounded-[8px] shadow-xs hover:shadow transition-all hover:-translate-y-0.5 select-none"
+                className="inline-flex items-center gap-2 bg-[#023CF8] hover:bg-[#0133D4] text-white text-[14px] font-medium px-5 py-2.5 rounded-[8px] shadow-[0_4px_16px_rgba(2,60,248,0.28)] hover:shadow-[0_8px_24px_rgba(2,60,248,0.38)] transition-all hover:-translate-y-0.5 select-none"
               >
                 <span>Explore SaleLoop</span>
                 <ArrowRight className="w-4 h-4" />
@@ -134,17 +137,17 @@ export function FeaturedAppsSection() {
                 href={saleLoop.productWebsite}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 bg-white hover:bg-slate-50 border border-[#E2E6EB] hover:border-slate-300 text-slate-700 text-[14px] font-medium px-4 py-2.5 rounded-[8px] shadow-2xs transition-colors"
+                className="inline-flex items-center gap-1.5 bg-white hover:bg-slate-50 border border-[#E2E6EB] hover:border-[#023CF8]/40 text-[#050C1A] hover:text-[#023CF8] text-[14px] font-medium px-4 py-2.5 rounded-[8px] shadow-2xs transition-all hover:-translate-y-0.5"
               >
                 <span>Visit Site</span>
-                <ExternalLink className="w-4 h-4 text-slate-400" />
+                <ExternalLink className="w-4 h-4 text-[#023CF8]" />
               </a>
             </div>
           </div>
 
           {/* Right Column: Crisp Preview Frame */}
           <div className="lg:col-span-7">
-            <div className="group relative rounded-[14px] overflow-hidden border border-[#E2E6EB] bg-white shadow-[0_4px_24px_rgba(0,0,0,0.04)] hover:shadow-md transition-shadow">
+            <div className="group relative rounded-[14px] overflow-hidden border border-[#E2E6EB] hover:border-[#023CF8]/40 bg-white shadow-[0_4px_24px_rgba(0,0,0,0.04)] hover:shadow-[0_12px_36px_rgba(2,60,248,0.1)] transition-all duration-300">
               <Image
                 src="/images/saleloop-showcase.jpg"
                 alt="SaleLoop — Quantity Breaks and Subscriptions Preview"
@@ -166,12 +169,12 @@ export function FeaturedAppsSection() {
 
             <div className="mt-3 flex items-center justify-between text-xs text-slate-500 px-1">
               <span className="flex items-center gap-1.5">
-                <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
+                <span className="w-1.5 h-1.5 rounded-full bg-[#023CF8]" />
                 Available for testing on Shopify partner stores
               </span>
               <Link
                 href="/apps/saleloop"
-                className="font-medium text-slate-700 hover:text-[#111319] hover:underline"
+                className="font-medium text-slate-700 hover:text-[#023CF8] hover:underline transition-colors"
               >
                 View full specs →
               </Link>

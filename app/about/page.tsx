@@ -50,7 +50,10 @@ export default function AboutPage() {
   };
 
   return (
-    <div className="relative overflow-hidden py-12 sm:py-16 md:py-20 bg-[#F7F8FA]">
+    <div className="relative overflow-hidden py-12 sm:py-16 md:py-20 bg-transparent">
+      {/* Royal cobalt ambient illumination at top */}
+      <div className="absolute -top-32 left-1/2 -translate-x-1/2 w-[850px] h-[400px] bg-gradient-to-b from-[#023CF8]/[0.16] via-[#023CF8]/[0.05] to-transparent rounded-full blur-3xl pointer-events-none" />
+
       {/* Background dot coordinate pattern */}
       <div className="absolute inset-0 bg-dot-pattern opacity-40 pointer-events-none" />
 
@@ -68,7 +71,7 @@ export default function AboutPage() {
           {/* Eyebrow Badge */}
           <div className="inline-flex items-center gap-2 mb-4">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-[8px] bg-white border border-[#E2E6EB] shadow-2xs hover:border-slate-300 transition-colors">
-              <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
+              <span className="w-2 h-2 rounded-full bg-[#023CF8] animate-pulse" />
               <span className="text-[12px] sm:text-[13px] font-medium text-slate-700 tracking-wide uppercase">
                 ABOUT BYTEOPERATOR APPS
               </span>
@@ -83,7 +86,7 @@ export default function AboutPage() {
             }}
             className="text-4xl sm:text-5xl lg:text-[58px] font-[600] tracking-[-0.03em] leading-[1.1] select-none"
           >
-            <span className="text-[#111319] block">Thoughtful software engineered</span>
+            <span className="text-[#050C1A] block">Thoughtful software engineered</span>
             <span className="block mt-1 sm:mt-1.5 text-[#5B6376]">
               for simpler ecommerce.
             </span>
@@ -103,7 +106,7 @@ export default function AboutPage() {
             {/* Left: Content */}
             <div className="lg:col-span-6 space-y-5">
               <div className="flex items-center gap-2">
-                <span className="w-6 h-6 rounded-[6px] bg-emerald-50 text-emerald-700 flex items-center justify-center text-xs font-bold">
+                <span className="w-6 h-6 rounded-[6px] bg-[#023CF8]/10 text-[#023CF8] flex items-center justify-center text-xs font-bold">
                   01
                 </span>
                 <span className="text-xs font-mono font-semibold tracking-wider text-slate-500 uppercase">
@@ -116,7 +119,7 @@ export default function AboutPage() {
                   fontFamily:
                     '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
                 }}
-                className="text-2xl sm:text-4xl font-[600] text-[#111319] tracking-[-0.02em] leading-tight"
+                className="text-2xl sm:text-4xl font-[600] text-[#050C1A] tracking-[-0.02em] leading-tight"
               >
                 Built on Simplicity, Not App Clutter.
               </h2>
@@ -133,7 +136,7 @@ export default function AboutPage() {
               {/* Unboxed Principles */}
               <div className="space-y-4 pt-2">
                 <div>
-                  <h3 className="text-[15px] font-[600] text-[#111319]">
+                  <h3 className="text-[15px] font-[600] text-[#050C1A]">
                     Performance First
                   </h3>
                   <p className="text-[14px] text-[#5B6376] mt-0.5 leading-relaxed">
@@ -142,7 +145,7 @@ export default function AboutPage() {
                 </div>
 
                 <div>
-                  <h3 className="text-[15px] font-[600] text-[#111319]">
+                  <h3 className="text-[15px] font-[600] text-[#050C1A]">
                     Merchant Clarity
                   </h3>
                   <p className="text-[14px] text-[#5B6376] mt-0.5 leading-relaxed">
@@ -151,7 +154,7 @@ export default function AboutPage() {
                 </div>
 
                 <div>
-                  <h3 className="text-[15px] font-[600] text-[#111319]">
+                  <h3 className="text-[15px] font-[600] text-[#050C1A]">
                     Native Platform Alignment
                   </h3>
                   <p className="text-[14px] text-[#5B6376] mt-0.5 leading-relaxed">
@@ -176,7 +179,7 @@ export default function AboutPage() {
                 </div>
                 <div className="p-3.5 bg-[#FAFBFC] border-t border-[#E2E6EB] flex items-center justify-between text-xs text-slate-500">
                   <span className="flex items-center gap-1.5 font-medium text-slate-700">
-                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
+                    <span className="w-1.5 h-1.5 rounded-full bg-[#023CF8]" />
                     Software Architecture · Modern Shopify SaaS
                   </span>
                   <span className="text-[11px] font-mono text-slate-400">1600 × 900</span>
@@ -229,7 +232,7 @@ export default function AboutPage() {
                   fontFamily:
                     '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
                 }}
-                className="text-2xl sm:text-4xl font-[600] text-[#111319] tracking-[-0.02em] leading-tight"
+                className="text-2xl sm:text-4xl font-[600] text-[#050C1A] tracking-[-0.02em] leading-tight"
               >
                 Backed by Engineering Heritage.
               </h2>
@@ -252,7 +255,7 @@ export default function AboutPage() {
                   "Automated regression testing and development-store validation across all updates.",
                 ].map((item, idx) => (
                   <div key={idx} className="flex items-start gap-2.5 text-[14px] text-slate-700">
-                    <Check className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
+                    <Check className="w-4 h-4 text-[#023CF8] shrink-0 mt-0.5" />
                     <span>{item}</span>
                   </div>
                 ))}
@@ -272,7 +275,7 @@ export default function AboutPage() {
 
                 <Link
                   href="/apps"
-                  className="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-700 hover:text-emerald-800 transition-colors"
+                  className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#023CF8] hover:text-[#023CF8] transition-colors"
                 >
                   <span>Browse Our App Portfolio</span>
                   <ArrowRight className="w-3.5 h-3.5" />
@@ -295,7 +298,7 @@ export default function AboutPage() {
                 fontFamily:
                   '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
               }}
-              className="text-2xl sm:text-4xl font-[600] text-[#111319] tracking-[-0.02em] leading-tight"
+              className="text-2xl sm:text-4xl font-[600] text-[#050C1A] tracking-[-0.02em] leading-tight"
             >
               Four commitments guiding every product release.
             </h2>
@@ -304,7 +307,7 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
             <div className="space-y-2">
               <span className="text-xs font-mono font-bold text-slate-400">01</span>
-              <h3 className="text-base font-[600] text-[#111319]">Purpose First</h3>
+              <h3 className="text-base font-[600] text-[#050C1A]">Purpose First</h3>
               <p className="text-[14px] text-[#5B6376] leading-relaxed">
                 We never ship gimmicks or bloated feature sets. Every capability exists to solve a proven ecommerce problem.
               </p>
@@ -312,7 +315,7 @@ export default function AboutPage() {
 
             <div className="space-y-2">
               <span className="text-xs font-mono font-bold text-slate-400">02</span>
-              <h3 className="text-base font-[600] text-[#111319]">Designed for People</h3>
+              <h3 className="text-base font-[600] text-[#050C1A]">Designed for People</h3>
               <p className="text-[14px] text-[#5B6376] leading-relaxed">
                 Software should make everyday work simpler. Interfaces are built to be intuitive without requiring hours of onboarding.
               </p>
@@ -320,7 +323,7 @@ export default function AboutPage() {
 
             <div className="space-y-2">
               <span className="text-xs font-mono font-bold text-slate-400">03</span>
-              <h3 className="text-base font-[600] text-[#111319]">Built to Evolve</h3>
+              <h3 className="text-base font-[600] text-[#050C1A]">Built to Evolve</h3>
               <p className="text-[14px] text-[#5B6376] leading-relaxed">
                 We continuously maintain, test, and adapt our applications to match the latest Shopify APIs and checkout standards.
               </p>
@@ -328,7 +331,7 @@ export default function AboutPage() {
 
             <div className="space-y-2">
               <span className="text-xs font-mono font-bold text-slate-400">04</span>
-              <h3 className="text-base font-[600] text-[#111319]">Transparent Support</h3>
+              <h3 className="text-base font-[600] text-[#050C1A]">Transparent Support</h3>
               <p className="text-[14px] text-[#5B6376] leading-relaxed">
                 When merchants reach out, they speak directly with the engineers who build and maintain the codebase.
               </p>
@@ -337,11 +340,12 @@ export default function AboutPage() {
         </section>
 
         {/* =========================================================================
-            5. CLOSING CTA BANNER (LIGHT THEME MATCHING HOMEPAGE)
+            5. CLOSING CTA BANNER (DEEP MIDNIGHT & ROYAL COBALT)
            ========================================================================= */}
-        <div className="mt-8 rounded-[20px] bg-white border border-[#E2E6EB] p-8 sm:p-14 text-center shadow-[0_4px_30px_rgba(0,0,0,0.03)]">
-          <div className="max-w-2xl mx-auto space-y-4">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-[6px] bg-[#F7F8FA] border border-[#E2E6EB] text-xs font-semibold uppercase tracking-wider text-slate-600">
+        <div className="mt-8 rounded-[20px] sm:rounded-[24px] bg-gradient-to-b from-[#050C1A] via-[#050C1A] to-[#081024] border border-slate-800 p-8 sm:p-14 text-center shadow-[0_20px_60px_-15px_rgba(5,12,26,0.35)] relative overflow-hidden group">
+          <div className="absolute -top-32 left-1/2 -translate-x-1/2 w-[600px] h-72 bg-gradient-to-b from-[#023CF8]/40 via-[#023CF8]/15 to-transparent rounded-full blur-3xl pointer-events-none" />
+          <div className="relative z-10 max-w-2xl mx-auto space-y-4">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-[6px] bg-white/10 border border-white/15 text-xs font-semibold uppercase tracking-wider text-white">
               Grow Your Store With Us
             </div>
             <h2
@@ -349,18 +353,18 @@ export default function AboutPage() {
                 fontFamily:
                   '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
               }}
-              className="text-3xl sm:text-4xl font-[600] text-[#111319] tracking-[-0.02em]"
+              className="text-3xl sm:text-4xl font-[600] text-white tracking-[-0.02em]"
             >
               Explore our Shopify applications today.
             </h2>
-            <p className="text-[15px] text-[#475569] leading-relaxed">
+            <p className="text-[15px] text-slate-300 leading-relaxed">
               Discover SaleLoop, our flagship app combining volume discounts and recurring subscriptions, or learn more about our upcoming pipeline.
             </p>
 
             <div className="pt-4 flex flex-wrap items-center justify-center gap-3">
               <Link
                 href="/apps/saleloop"
-                className="inline-flex items-center gap-2 bg-[#0B1120] hover:bg-black text-white text-[14px] font-medium px-6 py-3 rounded-[8px] shadow-xs hover:shadow-lg transition-all hover:-translate-y-0.5 select-none"
+                className="inline-flex items-center gap-2 bg-[#023CF8] hover:bg-[#0133D4] text-white text-[14px] font-medium px-6 py-3 rounded-[8px] shadow-[0_4px_16px_rgba(2,60,248,0.28)] hover:shadow-[0_8px_24px_rgba(2,60,248,0.38)] transition-all hover:-translate-y-0.5 select-none"
               >
                 <span>Discover SaleLoop</span>
                 <ArrowRight className="w-4 h-4" />
