@@ -11,7 +11,7 @@ interface AppCardProps {
 }
 
 export function AppCard({ app }: AppCardProps) {
-  const isSaleLoop = app.slug === "saleloop";
+  const externalUrl = app.shopifyStoreUrl || app.productWebsite;
 
   return (
     <div className="bg-white rounded-[16px] border border-[#E2E6EB] shadow-[0_4px_24px_rgba(0,0,0,0.02)] hover:border-[#023CF8]/40 hover:shadow-[0_12px_36px_rgba(2,60,248,0.08)] transition-all duration-300 flex flex-col justify-between overflow-hidden group">
@@ -30,10 +30,10 @@ export function AppCard({ app }: AppCardProps) {
 
           {/* Logo & Title */}
           <div className="flex items-center gap-3.5 mb-3">
-            {isSaleLoop ? (
+            {app.iconPath ? (
               <div className="relative w-12 h-12 rounded-[12px] overflow-hidden shadow-2xs shrink-0 group-hover:scale-105 transition-transform duration-200 border border-[#E2E6EB] bg-white">
                 <Image
-                  src="/images/saleloop-icon.svg"
+                  src={app.iconPath}
                   alt={`${app.name} Logo`}
                   width={48}
                   height={48}
@@ -102,11 +102,12 @@ export function AppCard({ app }: AppCardProps) {
             <ArrowRight className="w-4 h-4" />
           </Link>
 
-          {app.productWebsite && (
+          {externalUrl && (
             <a
-              href={app.productWebsite}
+              href={externalUrl}
               target="_blank"
               rel="noopener noreferrer"
+              title={app.externalActionLabel || `Open ${app.name}`}
               className="inline-flex items-center justify-center gap-1.5 bg-white hover:bg-slate-50 border border-[#E2E6EB] hover:border-[#023CF8]/40 text-[#050C1A] hover:text-[#023CF8] text-[13px] font-medium py-2.5 px-3.5 rounded-[8px] shadow-2xs transition-colors"
             >
               <ExternalLink className="w-4 h-4 text-[#023CF8]" />

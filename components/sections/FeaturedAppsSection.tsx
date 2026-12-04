@@ -12,6 +12,7 @@ import {
 
 export function FeaturedAppsSection() {
   const saleLoop = appsData.find((app) => app.slug === "saleloop") || appsData[0];
+  const countless = appsData.find((app) => app.slug === "countless-options");
 
   return (
     <section
@@ -181,6 +182,131 @@ export function FeaturedAppsSection() {
             </div>
           </div>
         </div>
+
+        {/* Second Featured App: Countless Options (Alternating Layout) */}
+        {countless && (
+          <div className="mt-16 sm:mt-20 pt-14 sm:pt-18 border-t border-[#E2E6EB]/70 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+            {/* Left Column: Crisp Preview Frame */}
+            <div className="lg:col-span-7 order-2 lg:order-1">
+              <div className="group relative rounded-[14px] overflow-hidden border border-[#E2E6EB] hover:border-[#023CF8]/40 bg-white shadow-[0_4px_24px_rgba(0,0,0,0.04)] hover:shadow-[0_12px_36px_rgba(2,60,248,0.1)] transition-all duration-300">
+                <Image
+                  src="/images/countless-showcase.jpg"
+                  alt="Countless Options — Unlimited Shopify Product Options & Paid Add-Ons Preview"
+                  width={1280}
+                  height={720}
+                  className="w-full h-auto object-cover group-hover:scale-[1.01] transition-transform duration-300"
+                />
+
+                {/* Clickable overlay to Countless Options */}
+                <Link
+                  href="/apps/countless-options"
+                  className="absolute inset-0 z-10"
+                  title="Click to explore Countless Options"
+                >
+                  <span className="sr-only">Explore Countless Options details</span>
+                </Link>
+              </div>
+
+              <div className="mt-3 flex items-center justify-between text-xs text-slate-500 px-1">
+                <span className="flex items-center gap-1.5">
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#023CF8]" />
+                  Theme App Block · 12 ready-to-use templates
+                </span>
+                <Link
+                  href="/apps/countless-options"
+                  className="font-medium text-slate-700 hover:text-[#023CF8] hover:underline transition-colors"
+                >
+                  View case study →
+                </Link>
+              </div>
+            </div>
+
+            {/* Right Column: App Information, Features & CTAs */}
+            <div className="lg:col-span-5 order-1 lg:order-2 space-y-6">
+              <div>
+                <div className="flex items-center gap-3.5 mb-3">
+                  <div className="relative w-12 h-12 rounded-[12px] overflow-hidden shadow-sm shrink-0 border border-[#E2E6EB] bg-white">
+                    <Image
+                      src="/images/countless-options-icon.svg"
+                      alt="Countless Options Logo"
+                      width={48}
+                      height={48}
+                      className="w-full h-full object-contain"
+                    />
+                  </div>
+                  <div>
+                    <h3
+                      style={{
+                        fontFamily:
+                          '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
+                      }}
+                      className="text-2xl sm:text-3xl font-[600] text-[#050C1A] tracking-[-0.02em]"
+                    >
+                      Countless Options
+                    </h3>
+                    <span className="text-xs font-medium text-slate-500">
+                      Shopify Product Options & Paid Add-Ons
+                    </span>
+                  </div>
+                </div>
+
+                <p className="text-[14px] sm:text-[15px] text-[#475569] leading-relaxed">
+                  Shopify stops at three options. You don&apos;t have to. Add engraving, gift wrap, custom text, swatches, conditional logic, and paid add-ons—no variants, no code.
+                </p>
+              </div>
+
+              {/* Core Features */}
+              <div className="space-y-3.5">
+                <div className="flex items-start gap-3">
+                  <CheckCircle2 className="w-5 h-5 text-[#023CF8] shrink-0 mt-0.5" />
+                  <div>
+                    <h4 className="text-sm font-[600] text-[#050C1A]">
+                      Unlimited Options & Conditional Logic
+                    </h4>
+                    <p className="text-xs text-slate-500 mt-0.5 leading-normal">
+                      Swatches, buttons, dropdowns, dates, and text with smart follow-up rules. Hidden fields are never charged.
+                    </p>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-3">
+                  <CheckCircle2 className="w-5 h-5 text-[#023CF8] shrink-0 mt-0.5" />
+                  <div>
+                    <h4 className="text-sm font-[600] text-[#050C1A]">
+                      Paid Add-Ons & Cart-to-Order Sync
+                    </h4>
+                    <p className="text-xs text-slate-500 mt-0.5 leading-normal">
+                      Flat, per-unit, or per-letter charges update live on the product page and carry straight through checkout to fulfillment.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              {/* Action Buttons */}
+              <div className="pt-2 flex flex-wrap items-center gap-3">
+                <Link
+                  href="/apps/countless-options"
+                  className="inline-flex items-center gap-2 bg-[#023CF8] hover:bg-[#0133D4] text-white text-[14px] font-medium px-5 py-2.5 rounded-[8px] shadow-[0_4px_16px_rgba(2,60,248,0.28)] hover:shadow-[0_8px_24px_rgba(2,60,248,0.38)] transition-all hover:-translate-y-0.5 select-none"
+                >
+                  <span>Explore Countless Options</span>
+                  <ArrowRight className="w-4 h-4" />
+                </Link>
+
+                {countless.shopifyStoreUrl && (
+                  <a
+                    href={countless.shopifyStoreUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 bg-white hover:bg-slate-50 border border-[#E2E6EB] hover:border-[#023CF8]/40 text-[#050C1A] hover:text-[#023CF8] text-[14px] font-medium px-4 py-2.5 rounded-[8px] shadow-2xs transition-all hover:-translate-y-0.5"
+                  >
+                    <span>Install on Shopify</span>
+                    <ExternalLink className="w-4 h-4 text-[#023CF8]" />
+                  </a>
+                )}
+              </div>
+            </div>
+          </div>
+        )}
       </div>
     </section>
   );

@@ -25,8 +25,11 @@ export interface SoftwareApp {
   category: string;
   status: "in_review" | "live" | "development";
   statusText: string;
-  shopifyStoreUrl?: string; // only populated once approved live
-  productWebsite: string;
+  shopifyStoreUrl?: string; // install URL when available
+  productWebsite?: string; // optional dedicated subdomain/product site
+  externalActionLabel?: string;
+  iconPath: string;
+  showcaseImage: string;
   ratingNotice?: string;
   keyFeatures: string[];
   detailedFeatures: AppFeature[];
@@ -65,6 +68,9 @@ export const appsData: SoftwareApp[] = [
     status: "in_review",
     statusText: "Coming Soon — Under Shopify Review",
     productWebsite: "https://saleloop.byteoperator.com",
+    externalActionLabel: "Visit Site",
+    iconPath: "/images/saleloop-icon.svg",
+    showcaseImage: "/images/saleloop-showcase.jpg",
     keyFeatures: [
       "Quantity Breaks & Volume Discounts",
       "Subscribe & Save Subscriptions",
@@ -162,6 +168,93 @@ export const appsData: SoftwareApp[] = [
         ],
       },
     ],
+  },
+  {
+    id: "countless-options",
+    name: "Countless Options",
+    slug: "countless-options",
+    badge: "Product Options",
+    tagline: "Shopify stops at three options. You don't have to.",
+    shortDescription:
+      "Add engraving, gift wrap, custom text, swatches, conditional logic, and paid add-ons to any Shopify product. Live pricing carries through to checkout—no variants, no code.",
+    description:
+      "Countless Options lets Shopify merchants go far beyond Shopify's built-in 3-option limit. Keep size and color as native variants while managing unlimited customization fields—swatches, dropdowns, dates, text inputs, conditional follow-ups, and flat, per-unit, or per-letter paid add-ons—directly in clean option sets.",
+    platform: "Shopify",
+    category: "Product Options & Paid Add-Ons",
+    status: "live",
+    statusText: "Live on Shopify App Store",
+    shopifyStoreUrl: "https://apps.shopify.com/countless-options",
+    externalActionLabel: "Install on Shopify App Store",
+    iconPath: "/images/countless-options-icon.svg",
+    showcaseImage: "/images/countless-showcase.jpg",
+    keyFeatures: [
+      "Unlimited options: swatches, buttons, dropdowns, dates & text",
+      "Conditional logic — hidden fields are never charged",
+      "Paid add-ons: flat, per unit, or per letter pricing",
+      "Every answer & charge carries from cart to order",
+      "12 ready-to-use industry templates included",
+      "Theme app block — live in 3 steps with zero code edits",
+    ],
+    detailedFeatures: [
+      {
+        title: "Unlimited Product Options Without Variant Bloat",
+        description:
+          "Keep core options like size and color as native Shopify variants, and attach unlimited swatches, pill buttons, dropdowns, checkboxes, text inputs, and date pickers via flexible option sets.",
+      },
+      {
+        title: "Smart Conditional Logic",
+        description:
+          "Reveal follow-up inputs only when an earlier customer selection calls for them—like showing an engraving text field only when Engraving is ticked. Hidden fields are never charged.",
+      },
+      {
+        title: "Flexible Paid Add-On Pricing",
+        description:
+          "Configure flat add-on fees (e.g., Gift box +$5), per-unit multipliers (e.g., 12 stems × $3 = +$36), or per-letter pricing. Product totals update live as shoppers customize.",
+      },
+      {
+        title: "Seamless Cart-to-Order Fulfillment",
+        description:
+          "Every customer answer and add-on charge carries cleanly through the product page, cart, and Shopify checkout directly onto the fulfillment order.",
+      },
+      {
+        title: "12 Ready-to-Use Templates",
+        description:
+          "Start fast with pre-built templates for engraved jewelry, custom apparel, gift wrapping, made-to-measure curtains, custom cakes, personalized prints, monogram embroidery, pet ID tags, and more.",
+      },
+      {
+        title: "Theme App Block, Zero Theme Code Edits",
+        description:
+          "Built for Online Store 2.0. Assign option sets by product, collection, tag, or category, then drop the Product Options block straight into your Shopify Theme Editor.",
+      },
+    ],
+    corePanels: {
+      panel1: {
+        title: "Unlimited Customization",
+        subtitle: "Option Sets & Conditional Logic",
+        description:
+          "Build rich product personalization flows using swatches, buttons, dropdowns, dates, and custom text while showing follow-up fields only when relevant.",
+        badge: "Storefront Experience",
+        points: [
+          "Color swatches, pill buttons, dropdowns, checkboxes, dates & text",
+          "Conditional show/hide rules keep product pages clean",
+          "Assign sets by product, collection, tag, or category",
+          "12 ready-to-use templates to launch in minutes",
+        ],
+      },
+      panel2: {
+        title: "Live Paid Add-Ons",
+        subtitle: "Cart-to-Order Pricing Engine",
+        description:
+          "Monetize customization effortlessly with flat, per-unit, or per-letter add-on pricing that calculates live and carries straight through checkout.",
+        badge: "Higher Order Value",
+        points: [
+          "Flat fees, per-unit multipliers, and per-letter charges",
+          "Live total calculation directly on the product page",
+          "Hidden conditional fields are never charged",
+          "All customer selections saved cleanly on every Shopify order",
+        ],
+      },
+    },
   },
 ];
 

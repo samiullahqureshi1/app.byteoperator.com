@@ -34,6 +34,7 @@ export const siteConfig = {
     primaryCTA: { label: "Explore Apps", href: "/apps" },
     secondaryCTA: { label: "Visit ByteOperator", href: "https://byteoperator.com", isExternal: true },
     saleLoopSite: "https://saleloop.byteoperator.com",
+    countlessOptionsInstallUrl: "https://apps.shopify.com/countless-options",
     privacy: "/privacy",
     terms: "/terms",
   },

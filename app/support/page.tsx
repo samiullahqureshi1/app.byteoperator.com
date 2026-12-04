@@ -58,6 +58,16 @@ const faqs = [
     q: "Can customers manage their own recurring subscriptions?",
     a: "Yes. SaleLoop includes a native customer account portal extension. Customers can view upcoming renewal dates, skip the next scheduled delivery, pause or resume subscriptions, adjust delivery frequencies, and update payment details without opening merchant support tickets.",
   },
+  {
+    category: "Product Options",
+    q: "How does Countless Options bypass Shopify's 3-option limit without creating extra variants?",
+    a: "Countless Options lets you keep core attributes like size and color as native Shopify variants while attaching unlimited custom fields—swatches, dropdowns, dates, checkboxes, and text inputs—via reusable option sets rendered through a Theme App Block. Every customer answer and paid add-on charge carries cleanly through cart and checkout onto the Shopify order.",
+  },
+  {
+    category: "Product Options",
+    q: "Are hidden conditional fields in Countless Options ever charged at checkout?",
+    a: "No. Countless Options' conditional logic only reveals follow-up fields when an earlier selection calls for them (for example, showing engraving text only when Engraving is checked). Hidden fields are automatically excluded and never charged at checkout.",
+  },
 ];
 
 export default function SupportPage() {
@@ -68,6 +78,7 @@ export default function SupportPage() {
   const categories = [
     "All",
     "Installation",
+    "Product Options",
     "Architecture & Speed",
     "Billing & Testing",
     "Subscriptions",
@@ -265,6 +276,41 @@ export default function SupportPage() {
                   className="text-slate-600 hover:text-black flex items-center gap-1"
                 >
                   <span>SaleLoop Documentation</span>
+                  <ExternalLink className="w-3.5 h-3.5" />
+                </a>
+              </div>
+            </div>
+          )}
+
+          {selectedProduct === "countless-options" && (
+            <div className="space-y-3">
+              <div className="flex flex-wrap items-center gap-3">
+                <span className="text-sm font-[600] text-slate-900">
+                  Countless Options — Unlimited Product Options & Paid Add-Ons
+                </span>
+                <span className="text-xs font-medium text-[#023CF8] bg-[#023CF8]/[0.08] border border-[#023CF8]/20 px-2.5 py-0.5 rounded-[4px] inline-flex items-center gap-1.5">
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#023CF8]" />
+                  Live on Shopify App Store
+                </span>
+              </div>
+              <p className="text-[14px] text-[#5B6376] leading-relaxed max-w-3xl">
+                Add unlimited swatches, buttons, dropdowns, dates, custom text, conditional logic, and flat/per-unit/per-letter paid add-ons via an Online Store 2.0 Theme App Block—with 12 ready-to-use templates and zero theme code edits.
+              </p>
+              <div className="pt-2 flex flex-wrap gap-4 text-xs font-semibold">
+                <Link
+                  href="/apps/countless-options"
+                  className="text-[#023CF8] hover:text-[#0133D4] flex items-center gap-1"
+                >
+                  <span>View Case Study</span>
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </Link>
+                <a
+                  href="https://apps.shopify.com/countless-options"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-slate-600 hover:text-[#050C1A] flex items-center gap-1"
+                >
+                  <span>Install from Shopify App Store</span>
                   <ExternalLink className="w-3.5 h-3.5" />
                 </a>
               </div>

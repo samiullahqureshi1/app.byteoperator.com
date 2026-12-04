@@ -73,6 +73,17 @@ export function Footer() {
                 </li>
                 <li>
                   <Link
+                    href="/apps/countless-options"
+                    className="hover:text-white transition-colors inline-flex items-center gap-1.5"
+                  >
+                    <span className="text-slate-300">Countless Options</span>
+                    <span className="text-[10px] bg-[#023CF8]/15 text-[#023CF8] font-medium px-1.5 py-0.5 rounded-[4px] border border-[#023CF8]/30">
+                      New
+                    </span>
+                  </Link>
+                </li>
+                <li>
+                  <Link
                     href="/apps/saleloop"
                     className="hover:text-white transition-colors"
                   >
@@ -81,18 +92,10 @@ export function Footer() {
                 </li>
                 <li>
                   <Link
-                    href="/apps/saleloop"
+                    href="/apps/countless-options"
                     className="hover:text-white transition-colors"
                   >
-                    Subscribe & Save
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    href="/apps"
-                    className="hover:text-white transition-colors"
-                  >
-                    Volume Breaks
+                    Custom Product Options
                   </Link>
                 </li>
                 <li>

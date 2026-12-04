@@ -113,40 +113,72 @@ export function Navbar() {
 
                 {/* Dropdown Menu */}
                 {appsDropdownOpen && (
-                  <div className="absolute top-full left-1/2 -translate-x-1/2 mt-3.5 w-[380px] bg-white rounded-[16px] border border-[#E3E4E6] shadow-[0_20px_48px_-8px_rgba(17,19,25,0.12),0_1px_3px_rgba(17,19,25,0.04)] p-3.5 z-50 animate-in fade-in zoom-in-[0.98] duration-150">
+                  <div className="absolute top-full left-1/2 -translate-x-1/2 mt-3.5 w-[400px] bg-white rounded-[16px] border border-[#E3E4E6] shadow-[0_20px_48px_-8px_rgba(17,19,25,0.12),0_1px_3px_rgba(17,19,25,0.04)] p-3.5 z-50 animate-in fade-in zoom-in-[0.98] duration-150">
                     <div className="text-[11px] font-semibold uppercase tracking-wider text-slate-400 mb-2 px-1">
-                      Featured Application
+                      Shopify Applications
                     </div>
 
-                    {/* SaleLoop Flagship Card */}
-                    <Link
-                      href="/apps/saleloop"
-                      onClick={() => setAppsDropdownOpen(false)}
-                      className="flex items-start gap-3 p-2.5 rounded-[10px] hover:bg-[#F7F8FA] border border-transparent hover:border-[#E3E4E6] transition-all group w-full"
-                    >
-                      <div className="relative w-10 h-10 rounded-[8px] overflow-hidden border border-[#E3E4E6] bg-white shadow-2xs shrink-0 mt-0.5 group-hover:scale-105 transition-transform">
-                        <Image
-                          src="/images/saleloop-icon.svg"
-                          alt="SaleLoop Icon"
-                          width={40}
-                          height={40}
-                          className="w-full h-full object-contain"
-                        />
-                      </div>
-                      <div className="flex-1 min-w-0">
-                        <div className="flex items-center gap-1.5">
-                          <span className="font-[600] text-slate-900 text-[13px] group-hover:text-[#023CF8] transition-colors">
-                            SaleLoop
-                          </span>
-                          <span className="text-[10px] bg-[#023CF8]/10 text-[#023CF8] font-semibold px-1.5 py-0.5 rounded-[4px] border border-[#023CF8]/25">
-                            Shopify SaaS
-                          </span>
+                    <div className="space-y-1">
+                      {/* SaleLoop Flagship Card */}
+                      <Link
+                        href="/apps/saleloop"
+                        onClick={() => setAppsDropdownOpen(false)}
+                        className="flex items-start gap-3 p-2.5 rounded-[10px] hover:bg-[#F7F8FA] border border-transparent hover:border-[#E3E4E6] transition-all group w-full"
+                      >
+                        <div className="relative w-10 h-10 rounded-[8px] overflow-hidden border border-[#E3E4E6] bg-white shadow-2xs shrink-0 mt-0.5 group-hover:scale-105 transition-transform">
+                          <Image
+                            src="/images/saleloop-icon.svg"
+                            alt="SaleLoop Icon"
+                            width={40}
+                            height={40}
+                            className="w-full h-full object-contain"
+                          />
                         </div>
-                        <p className="text-[11px] text-[#5B6376] leading-relaxed mt-0.5">
-                          Quantity volume discounts & Subscribe & Save recurring orders.
-                        </p>
-                      </div>
-                    </Link>
+                        <div className="flex-1 min-w-0">
+                          <div className="flex items-center gap-1.5">
+                            <span className="font-[600] text-slate-900 text-[13px] group-hover:text-[#023CF8] transition-colors">
+                              SaleLoop
+                            </span>
+                            <span className="text-[10px] bg-[#023CF8]/10 text-[#023CF8] font-semibold px-1.5 py-0.5 rounded-[4px] border border-[#023CF8]/25">
+                              Discounts & Subs
+                            </span>
+                          </div>
+                          <p className="text-[11px] text-[#5B6376] leading-relaxed mt-0.5">
+                            Quantity volume discounts & Subscribe & Save recurring orders.
+                          </p>
+                        </div>
+                      </Link>
+
+                      {/* Countless Options Flagship Card */}
+                      <Link
+                        href="/apps/countless-options"
+                        onClick={() => setAppsDropdownOpen(false)}
+                        className="flex items-start gap-3 p-2.5 rounded-[10px] hover:bg-[#F7F8FA] border border-transparent hover:border-[#E3E4E6] transition-all group w-full"
+                      >
+                        <div className="relative w-10 h-10 rounded-[8px] overflow-hidden border border-[#E3E4E6] bg-white shadow-2xs shrink-0 mt-0.5 group-hover:scale-105 transition-transform">
+                          <Image
+                            src="/images/countless-options-icon.svg"
+                            alt="Countless Options Icon"
+                            width={40}
+                            height={40}
+                            className="w-full h-full object-contain"
+                          />
+                        </div>
+                        <div className="flex-1 min-w-0">
+                          <div className="flex items-center gap-1.5">
+                            <span className="font-[600] text-slate-900 text-[13px] group-hover:text-[#023CF8] transition-colors">
+                              Countless Options
+                            </span>
+                            <span className="text-[10px] bg-[#023CF8]/10 text-[#023CF8] font-semibold px-1.5 py-0.5 rounded-[4px] border border-[#023CF8]/25">
+                              New
+                            </span>
+                          </div>
+                          <p className="text-[11px] text-[#5B6376] leading-relaxed mt-0.5">
+                            Unlimited product options, conditional logic & paid add-ons.
+                          </p>
+                        </div>
+                      </Link>
+                    </div>
 
                     {/* Pipeline Apps */}
                     <div className="text-[11px] font-semibold uppercase tracking-wider text-slate-400 mt-2.5 mb-1.5 px-1">
@@ -190,7 +222,7 @@ export function Navbar() {
                         <ArrowRight className="w-3.5 h-3.5" />
                       </Link>
                       <span className="text-[11px] text-slate-400 font-medium">
-                        3 Products
+                        4 Products
                       </span>
                     </div>
                   </div>
@@ -412,8 +444,18 @@ export function Navbar() {
               className="flex items-center justify-between px-3 py-2 rounded-xl text-sm font-semibold text-slate-800 hover:bg-slate-200/60 pl-6"
             >
               <span>SaleLoop (Shopify)</span>
-              <span className="text-[10px] bg-emerald-50 text-emerald-700 font-semibold px-2 py-0.5 rounded-[4px] border border-emerald-200/60">
+              <span className="text-[10px] bg-[#023CF8]/10 text-[#023CF8] font-semibold px-2 py-0.5 rounded-[4px] border border-[#023CF8]/25">
                 Featured
+              </span>
+            </Link>
+            <Link
+              href="/apps/countless-options"
+              onClick={() => setMobileMenuOpen(false)}
+              className="flex items-center justify-between px-3 py-2 rounded-xl text-sm font-semibold text-slate-800 hover:bg-slate-200/60 pl-6"
+            >
+              <span>Countless Options (Shopify)</span>
+              <span className="text-[10px] bg-[#023CF8]/10 text-[#023CF8] font-semibold px-2 py-0.5 rounded-[4px] border border-[#023CF8]/25">
+                New
               </span>
             </Link>
             <Link

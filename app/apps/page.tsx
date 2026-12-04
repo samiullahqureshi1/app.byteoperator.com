@@ -32,6 +32,7 @@ export const metadata: Metadata = {
 
 export default function AppsPage() {
   const saleLoop = appsData.find((app) => app.slug === "saleloop") || appsData[0];
+  const countless = appsData.find((app) => app.slug === "countless-options");
 
   return (
     <div className="relative overflow-hidden py-12 sm:py-16 md:py-20 bg-transparent">
@@ -217,6 +218,149 @@ export default function AppsPage() {
           </div>
         </div>
 
+        {/* 2B. Second Flagship App Showcase: Countless Options */}
+        {countless && (
+          <div className="mb-14 sm:mb-18">
+            <div className="flex items-center justify-between mb-4">
+              <span className="text-xs font-semibold text-slate-500 uppercase tracking-wider">
+                Product Options & Personalization
+              </span>
+              <span className="text-xs text-[#023CF8] font-semibold">
+                New Release
+              </span>
+            </div>
+
+            <div className="rounded-[16px] bg-white border border-[#E2E6EB] p-6 sm:p-8 lg:p-10 shadow-[0_4px_24px_rgba(0,0,0,0.02)] hover:border-[#023CF8]/40 hover:shadow-[0_12px_36px_rgba(2,60,248,0.08)] transition-all duration-300">
+              <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+                {/* Left Column: Crisp Preview Frame */}
+                <div className="lg:col-span-7 order-2 lg:order-1">
+                  <div className="group relative rounded-[14px] overflow-hidden border border-[#E2E6EB] hover:border-[#023CF8]/40 bg-white shadow-[0_4px_24px_rgba(0,0,0,0.04)] hover:shadow-[0_12px_36px_rgba(2,60,248,0.1)] transition-all duration-300">
+                    <Image
+                      src="/images/countless-showcase.jpg"
+                      alt="Countless Options — Storefront Preview"
+                      width={1280}
+                      height={720}
+                      className="w-full h-auto object-cover group-hover:scale-[1.01] transition-transform duration-300"
+                    />
+
+                    <Link
+                      href="/apps/countless-options"
+                      className="absolute inset-0 z-10"
+                      title="Click to explore Countless Options"
+                    >
+                      <span className="sr-only">Explore Countless Options details</span>
+                    </Link>
+                  </div>
+
+                  <div className="mt-3 flex items-center justify-between text-xs text-slate-500 px-1">
+                    <span className="flex items-center gap-1.5">
+                      <span className="w-1.5 h-1.5 rounded-full bg-[#023CF8]" />
+                      Theme App Block · 12 ready-to-use templates
+                    </span>
+                    <Link
+                      href="/apps/countless-options"
+                      className="font-medium text-slate-700 hover:text-[#023CF8] hover:underline"
+                    >
+                      Read complete case study →
+                    </Link>
+                  </div>
+                </div>
+
+                {/* Right Column: App Information & Features */}
+                <div className="lg:col-span-5 order-1 lg:order-2 space-y-6">
+                  <div>
+                    <div className="flex items-center gap-3.5 mb-3">
+                      <div className="relative w-12 h-12 rounded-[12px] overflow-hidden shadow-2xs shrink-0 border border-[#E2E6EB] bg-white">
+                        <Image
+                          src="/images/countless-options-icon.svg"
+                          alt="Countless Options Logo"
+                          width={48}
+                          height={48}
+                          className="w-full h-full object-contain"
+                        />
+                      </div>
+                      <div>
+                        <h2
+                          style={{
+                            fontFamily:
+                              '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
+                          }}
+                          className="text-2xl sm:text-3xl font-[600] text-[#050C1A] tracking-[-0.02em]"
+                        >
+                          Countless Options
+                        </h2>
+                        <span className="text-xs font-medium text-slate-500">
+                          Shopify Merchant Application · Product Options & Paid Add-Ons
+                        </span>
+                      </div>
+                    </div>
+
+                    <p className="text-[14px] sm:text-[15px] text-[#475569] leading-relaxed">
+                      Shopify stops at three options. You don&apos;t have to. Add engraving, gift wrap, custom text, swatches, conditional logic, and paid add-ons—no variants, no code.
+                    </p>
+                  </div>
+
+                  {/* Features */}
+                  <div className="space-y-3">
+                    <div className="flex items-start gap-3">
+                      <CheckCircle2 className="w-5 h-5 text-[#023CF8] shrink-0 mt-0.5" />
+                      <div>
+                        <h4 className="text-sm font-[600] text-[#050C1A]">
+                          Unlimited Options & Conditional Logic
+                        </h4>
+                        <p className="text-xs text-slate-500 mt-0.5 leading-normal">
+                          Swatches, pill buttons, dropdowns, dates, and text with smart follow-up visibility.
+                        </p>
+                      </div>
+                    </div>
+
+                    <div className="flex items-start gap-3">
+                      <CheckCircle2 className="w-5 h-5 text-[#023CF8] shrink-0 mt-0.5" />
+                      <div>
+                        <h4 className="text-sm font-[600] text-[#050C1A]">
+                          Flat, Per-Unit & Per-Letter Paid Add-Ons
+                        </h4>
+                        <p className="text-xs text-slate-500 mt-0.5 leading-normal">
+                          Live pricing on product pages carrying every answer and charge to checkout & fulfillment.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* Status Notice */}
+                  <div className="p-2.5 rounded-[8px] bg-[#023CF8]/[0.06] border border-[#023CF8]/20 inline-flex items-center gap-2 text-xs text-[#023CF8] font-medium">
+                    <Clock className="w-3.5 h-3.5 text-[#023CF8] shrink-0" />
+                    <span>Live on Shopify App Store</span>
+                  </div>
+
+                  {/* Action Buttons */}
+                  <div className="pt-2 flex flex-wrap items-center gap-3">
+                    <Link
+                      href="/apps/countless-options"
+                      className="inline-flex items-center gap-2 bg-[#023CF8] hover:bg-[#0133D4] text-white text-[14px] font-medium px-5 py-2.5 rounded-[8px] shadow-[0_4px_16px_rgba(2,60,248,0.28)] hover:shadow-[0_8px_24px_rgba(2,60,248,0.38)] transition-all hover:-translate-y-0.5 select-none"
+                    >
+                      <span>Explore Countless Options</span>
+                      <ArrowRight className="w-4 h-4" />
+                    </Link>
+
+                    {countless.shopifyStoreUrl && (
+                      <a
+                        href={countless.shopifyStoreUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1.5 bg-white hover:bg-slate-50 border border-[#E2E6EB] hover:border-[#023CF8]/40 text-[#050C1A] hover:text-[#023CF8] text-[14px] font-medium px-4 py-2.5 rounded-[8px] shadow-2xs transition-colors"
+                      >
+                        <span>Install on Shopify</span>
+                        <ExternalLink className="w-4 h-4 text-[#023CF8]" />
+                      </a>
+                    )}
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        )}
+
         {/* 3. Portfolio & Development Pipeline */}
         <div className="space-y-6">
           <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 pb-4 border-b border-[#E2E6EB]">
@@ -225,13 +369,15 @@ export default function AppsPage() {
               <span>Full Portfolio & Development Pipeline</span>
             </div>
             <span className="text-xs text-slate-400">
-              Targeted Shopify checkout & conversion tools
+              Targeted Shopify checkout, personalization & conversion tools
             </span>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7">
-            {/* SaleLoop Directory Card */}
-            <AppCard app={saleLoop} />
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-7">
+            {/* Active Applications */}
+            {appsData.map((app) => (
+              <AppCard key={app.id} app={app} />
+            ))}
 
             {/* Pipeline App 1: Checkout Extensibility & Bundles */}
             <div className="p-6 sm:p-7 rounded-[16px] bg-white border border-dashed border-slate-300 hover:border-[#023CF8]/50 hover:shadow-md transition-all flex flex-col justify-between">
