@@ -5,6 +5,7 @@ import Image from "next/image";
 import { notFound } from "next/navigation";
 import { appsData } from "@/data/apps";
 import { siteConfig } from "@/data/siteConfig";
+import { ContactUsButton } from "@/components/contact/ContactModalProvider";
 import {
   ExternalLink,
   CheckCircle2,
@@ -162,15 +163,13 @@ export default function SaleLoopPage() {
 
               {/* Action Buttons */}
               <div className="pt-2 flex flex-wrap items-center gap-3">
-                <a
-                  href="https://saleloop.byteoperator.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 bg-[#023CF8] hover:bg-[#0133D4] text-white text-[14px] font-medium px-6 py-3 rounded-[8px] shadow-[0_4px_16px_rgba(2,60,248,0.28)] hover:shadow-[0_8px_24px_rgba(2,60,248,0.38)] transition-all hover:-translate-y-0.5 select-none"
-                >
-                  <span>Visit Dedicated SaleLoop Website</span>
-                  <ExternalLink className="w-4 h-4" />
-                </a>
+                <ContactUsButton
+                  label="Contact Us"
+                  defaultTopic="SaleLoop (Shopify)"
+                  showIcon
+                  showArrow
+                  className="inline-flex items-center gap-2 bg-[#023CF8] hover:bg-[#0133D4] text-white text-[14px] font-medium px-6 py-3 rounded-[8px] shadow-[0_4px_16px_rgba(2,60,248,0.28)] hover:shadow-[0_8px_24px_rgba(2,60,248,0.38)] transition-all hover:-translate-y-0.5 select-none cursor-pointer"
+                />
 
                 <Link
                   href="/apps"
@@ -952,21 +951,19 @@ export default function SaleLoopPage() {
             </p>
 
             <div className="pt-4 flex flex-wrap items-center justify-center gap-3">
-              <a
-                href="https://saleloop.byteoperator.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 bg-[#023CF8] hover:bg-[#0133D4] text-white text-[14px] font-medium px-6 py-3 rounded-[8px] shadow-[0_4px_16px_rgba(2,60,248,0.28)] hover:shadow-[0_8px_24px_rgba(2,60,248,0.38)] transition-all hover:-translate-y-0.5 select-none"
-              >
-                <span>Explore SaleLoop</span>
-                <ExternalLink className="w-4 h-4" />
-              </a>
+              <ContactUsButton
+                label="Contact Us"
+                defaultTopic="SaleLoop (Shopify)"
+                showIcon
+                showArrow
+                className="inline-flex items-center gap-2 bg-[#023CF8] hover:bg-[#0133D4] text-white text-[14px] font-medium px-6 py-3 rounded-[8px] shadow-[0_4px_16px_rgba(2,60,248,0.28)] hover:shadow-[0_8px_24px_rgba(2,60,248,0.38)] transition-all hover:-translate-y-0.5 select-none cursor-pointer"
+              />
 
               <Link
                 href="/apps"
                 className="inline-flex items-center gap-1.5 bg-white hover:bg-slate-50 border border-[#E2E6EB] hover:border-slate-300 text-slate-700 text-[14px] font-medium px-5 py-3 rounded-[8px] shadow-2xs transition-colors"
               >
-                <span>Discover More Apps</span>
+                <span>View All Apps</span>
                 <ArrowRight className="w-4 h-4 text-slate-400" />
               </Link>
             </div>

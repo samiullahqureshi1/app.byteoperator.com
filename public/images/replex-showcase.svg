@@ -1,0 +1,126 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="rx-dot-hero" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="14" cy="14" r="1.4" fill="#CBD5E1" fill-opacity="0.55"/>
+    </pattern>
+    <filter id="rx-card-shadow" x="-12%" y="-12%" width="124%" height="130%">
+      <feDropShadow dx="0" dy="16" stdDeviation="24" flood-color="#050C1A" flood-opacity="0.08"/>
+    </filter>
+    <filter id="rx-pill-shadow" x="-15%" y="-20%" width="130%" height="150%">
+      <feDropShadow dx="0" dy="4" stdDeviation="10" flood-color="#050C1A" flood-opacity="0.06"/>
+    </filter>
+    <radialGradient id="rx-hero-glow" cx="0.72" cy="0.45" r="0.42">
+      <stop offset="0%" stop-color="#023CF8" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#023CF8" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#023CF8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1600" height="900" fill="#F7F8FA"/>
+  <rect width="1600" height="900" fill="url(#rx-hero-glow)"/>
+  <rect width="1600" height="900" fill="url(#rx-dot-hero)"/>
+
+  <!-- LEFT HERO COLUMN -->
+  <!-- Eyebrow Pill -->
+  <g filter="url(#rx-pill-shadow)">
+    <rect x="92" y="102" width="448" height="48" rx="24" fill="#FFFFFF" stroke="#E2E6EB" stroke-width="1.5"/>
+    <circle cx="122" cy="126" r="6" fill="#023CF8"/>
+    <text x="142" y="132" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="18" font-weight="600" fill="#050C1A">Built by ByteOperator · IT Agencies &amp; Partners</text>
+  </g>
+
+  <!-- Official Replex Engine Logo Lockup -->
+  <g filter="url(#rx-pill-shadow)">
+    <rect x="92" y="186" width="84" height="84" rx="20" fill="#FFFFFF" stroke="#E2E6EB" stroke-width="1.5"/>
+    <circle cx="134" cy="228" r="32" fill="#F4F5F7" stroke="#E2E6EB" stroke-width="1.5"/>
+    <path d="M 140.8 218.8 A 13.5 13.5 0 1 0 140.8 237.2" stroke="#14161A" stroke-width="8" stroke-linecap="butt" fill="none"/>
+    <circle cx="148.2" cy="228" r="7.2" fill="#14161A"/>
+  </g>
+  <text x="196" y="242" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="44" font-weight="700" letter-spacing="-1" fill="#050C1A">Replex Engine</text>
+
+  <!-- Two-Tone Headline -->
+  <text x="92" y="366" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="60" font-weight="700" letter-spacing="-1.8" fill="#050C1A">Automate your lead</text>
+  <text x="92" y="434" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="60" font-weight="700" letter-spacing="-1.8" fill="#050C1A">replies.</text>
+  <text x="92" y="502" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="60" font-weight="700" letter-spacing="-1.8" fill="#023CF8">Never miss a lead.</text>
+
+  <!-- Subtitle -->
+  <text x="92" y="564" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="22" fill="#475569">Build visual email automation flows to reply to leads</text>
+  <text x="92" y="596" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="22" fill="#475569">instantly, detect AI intent, apply smart delays, and</text>
+  <text x="92" y="628" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="22" fill="#475569">close more agency deals — without writing code.</text>
+
+  <!-- Action Buttons -->
+  <rect x="92" y="684" width="278" height="64" rx="14" fill="#023CF8"/>
+  <text x="132" y="723" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">Explore Replex Engine →</text>
+
+  <rect x="388" y="684" width="234" height="64" rx="14" fill="#FFFFFF" stroke="#E2E6EB" stroke-width="1.5"/>
+  <text x="424" y="723" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="20" font-weight="600" fill="#050C1A">Start free · No card</text>
+
+  <!-- RIGHT COLUMN: ACTIVE AGENCY LEAD SCENARIO CARD -->
+  <g filter="url(#rx-card-shadow)">
+    <rect x="786" y="138" width="722" height="624" rx="28" fill="#FFFFFF" stroke="#E2E6EB" stroke-width="1.5"/>
+
+    <!-- Top Header inside Card -->
+    <text x="832" y="196" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="600" fill="#64748B">Active pipeline</text>
+    <text x="832" y="228" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="24" font-weight="700" fill="#050C1A">Agency lead scenario</text>
+
+    <!-- Running Badge -->
+    <rect x="1338" y="180" width="126" height="40" rx="20" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.5"/>
+    <circle cx="1364" cy="200" r="5" fill="#023CF8"/>
+    <text x="1380" y="206" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="#023CF8">Running</text>
+
+    <!-- 4-Step Pipeline Connector Line -->
+    <line x1="896" y1="322" x2="1400" y2="322" stroke="#CBD5E1" stroke-width="2.5"/>
+    <line x1="896" y1="322" x2="1400" y2="322" stroke="#023CF8" stroke-width="2.5" stroke-opacity="0.5"/>
+
+    <!-- Step 01: Lead -->
+    <circle cx="896" cy="322" r="36" fill="#FFFFFF" stroke="#E2E6EB" stroke-width="2"/>
+    <text x="884" y="329" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" font-weight="700" fill="#050C1A">01</text>
+    <text x="872" y="390" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="19" font-weight="700" fill="#050C1A">Lead</text>
+    <text x="844" y="416" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" fill="#64748B">Email received</text>
+
+    <!-- Step 02: Intent -->
+    <circle cx="1064" cy="322" r="36" fill="#FFFFFF" stroke="#023CF8" stroke-width="2"/>
+    <circle cx="1090" cy="296" r="7" fill="#023CF8"/>
+    <text x="1052" y="329" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" font-weight="700" fill="#050C1A">02</text>
+    <text x="1036" y="390" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="19" font-weight="700" fill="#050C1A">Intent</text>
+    <text x="1010" y="416" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" fill="#64748B">AI intent detected</text>
+
+    <!-- Step 03: Reply -->
+    <circle cx="1232" cy="322" r="36" fill="#FFFFFF" stroke="#023CF8" stroke-width="2"/>
+    <text x="1220" y="329" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" font-weight="700" fill="#050C1A">03</text>
+    <text x="1206" y="390" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="19" font-weight="700" fill="#050C1A">Reply</text>
+    <text x="1182" y="416" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" fill="#64748B">Response sent</text>
+
+    <!-- Step 04: Follow-up (Active Cobalt Blue) -->
+    <circle cx="1400" cy="322" r="38" fill="#023CF8"/>
+    <text x="1387" y="329" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" font-weight="700" fill="#FFFFFF">04</text>
+    <circle cx="1428" cy="294" r="12" fill="#FFFFFF" stroke="#023CF8" stroke-width="2"/>
+    <text x="1423" y="299" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#023CF8">✓</text>
+    <text x="1356" y="390" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="19" font-weight="700" fill="#050C1A">Follow-up</text>
+    <text x="1352" y="416" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" fill="#64748B">Sequence done</text>
+
+    <!-- Scenario Completed Status Box -->
+    <rect x="832" y="460" width="632" height="128" rx="18" fill="#FAFBFC" stroke="#E2E6EB" stroke-width="1.5"/>
+    <rect x="858" y="492" width="52" height="52" rx="14" fill="#EFF6FF" stroke="#BFDBFE"/>
+    <rect x="871" y="509" width="26" height="18" rx="4" stroke="#023CF8" stroke-width="2.2" fill="none"/>
+    <path d="M873 511 L884 520 L895 511" stroke="#023CF8" stroke-width="2.2" fill="none"/>
+    <text x="930" y="514" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="21" font-weight="700" fill="#050C1A">Scenario completed</text>
+    <text x="930" y="544" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" fill="#5B6376">Lead captured, intent analyzed, reply sent, and</text>
+    <text x="930" y="566" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" fill="#5B6376">follow-up sequence completed automatically.</text>
+    <rect x="1340" y="486" width="102" height="34" rx="17" fill="#EFF6FF" stroke="#BFDBFE"/>
+    <text x="1357" y="508" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="700" fill="#023CF8">Delivered</text>
+
+    <!-- Bottom 3 Outcome KPIs -->
+    <rect x="832" y="616" width="198" height="106" rx="16" fill="#FFFFFF" stroke="#E2E6EB" stroke-width="1.5"/>
+    <text x="892" y="652" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="500" fill="#64748B">Reply time</text>
+    <text x="900" y="694" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="32" font-weight="700" fill="#050C1A">18s</text>
+
+    <rect x="1049" y="616" width="198" height="106" rx="16" fill="#FFFFFF" stroke="#E2E6EB" stroke-width="1.5"/>
+    <text x="1108" y="652" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="500" fill="#64748B">Lead score</text>
+    <text x="1114" y="694" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="32" font-weight="700" fill="#023CF8">92%</text>
+
+    <rect x="1266" y="616" width="198" height="106" rx="16" fill="#050C1A"/>
+    <text x="1340" y="652" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="500" fill="#94A3B8">Status</text>
+    <text x="1330" y="694" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="32" font-weight="700" fill="#FFFFFF">Won</text>
+  </g>
+</svg>

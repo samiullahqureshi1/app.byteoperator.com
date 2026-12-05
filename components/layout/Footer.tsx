@@ -84,6 +84,17 @@ export function Footer() {
                 </li>
                 <li>
                   <Link
+                    href="/apps/speedifyai"
+                    className="hover:text-white transition-colors inline-flex items-center gap-1.5"
+                  >
+                    <span className="text-slate-300">SpeedifyAI</span>
+                    <span className="text-[10px] bg-[#023CF8]/15 text-[#40AAF8] font-medium px-1.5 py-0.5 rounded-[4px] border border-[#023CF8]/30">
+                      SEO & Speed
+                    </span>
+                  </Link>
+                </li>
+                <li>
+                  <Link
                     href="/apps/collabix"
                     className="hover:text-white transition-colors inline-flex items-center gap-1.5"
                   >
@@ -95,10 +106,13 @@ export function Footer() {
                 </li>
                 <li>
                   <Link
-                    href="/apps/saleloop"
-                    className="hover:text-white transition-colors"
+                    href="/apps/replex-engine"
+                    className="hover:text-white transition-colors inline-flex items-center gap-1.5"
                   >
-                    Quantity Discounts
+                    <span className="text-slate-300">Replex Engine</span>
+                    <span className="text-[10px] bg-[#023CF8]/15 text-[#40AAF8] font-medium px-1.5 py-0.5 rounded-[4px] border border-[#023CF8]/30">
+                      Lead AI
+                    </span>
                   </Link>
                 </li>
                 <li>
@@ -223,17 +237,6 @@ export function Footer() {
                     className="hover:text-white transition-colors inline-flex items-center gap-1"
                   >
                     <span>Parent Company</span>
-                    <ArrowUpRight className="w-3 h-3 text-slate-500" />
-                  </a>
-                </li>
-                <li>
-                  <a
-                    href={siteConfig.links.saleLoopSite}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="hover:text-white transition-colors inline-flex items-center gap-1"
-                  >
-                    <span>SaleLoop Website</span>
                     <ArrowUpRight className="w-3 h-3 text-slate-500" />
                   </a>
                 </li>

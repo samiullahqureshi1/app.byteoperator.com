@@ -1,8 +1,8 @@
 "use client";
 
 import React from "react";
-import Link from "next/link";
-import { ArrowRight, ArrowUpRight, Check } from "lucide-react";
+import { ArrowUpRight, Check } from "lucide-react";
+import { ContactUsButton } from "@/components/contact/ContactModalProvider";
 
 export function CTASection() {
   return (
@@ -50,13 +50,12 @@ export function CTASection() {
 
             {/* 4. Action Buttons with Smooth Hover Animations */}
             <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
-              <Link
-                href="/apps"
-                className="group/btn inline-flex items-center gap-2.5 bg-[#023CF8] hover:bg-[#0133D4] text-white text-[14px] font-medium px-6 py-3 rounded-[8px] shadow-[0_4px_20px_rgba(2,60,248,0.4)] hover:shadow-[0_8px_28px_rgba(2,60,248,0.5)] transition-all duration-200 hover:-translate-y-0.5 select-none"
-              >
-                <span>Explore Our Apps</span>
-                <ArrowRight className="w-4 h-4 group-hover/btn:translate-x-1 transition-transform duration-200" />
-              </Link>
+              <ContactUsButton
+                label="Contact Us"
+                showIcon
+                showArrow
+                className="group/btn inline-flex items-center gap-2.5 bg-[#023CF8] hover:bg-[#0133D4] text-white text-[14px] font-medium px-6 py-3 rounded-[8px] shadow-[0_4px_20px_rgba(2,60,248,0.4)] hover:shadow-[0_8px_28px_rgba(2,60,248,0.5)] transition-all duration-200 hover:-translate-y-0.5 select-none cursor-pointer"
+              />
 
               <a
                 href="https://byteoperator.com"

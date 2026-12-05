@@ -4,6 +4,7 @@ import React from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { appsData } from "@/data/apps";
+import { ContactUsButton } from "@/components/contact/ContactModalProvider";
 import {
   ArrowRight,
   ExternalLink,
@@ -14,6 +15,8 @@ export function FeaturedAppsSection() {
   const saleLoop = appsData.find((app) => app.slug === "saleloop") || appsData[0];
   const countless = appsData.find((app) => app.slug === "countless-options");
   const collabix = appsData.find((app) => app.slug === "collabix");
+  const replex = appsData.find((app) => app.slug === "replex-engine");
+  const speedify = appsData.find((app) => app.slug === "speedifyai");
 
   return (
     <section
@@ -135,15 +138,12 @@ export function FeaturedAppsSection() {
                 <ArrowRight className="w-4 h-4" />
               </Link>
 
-              <a
-                href={saleLoop.productWebsite}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 bg-white hover:bg-slate-50 border border-[#E2E6EB] hover:border-[#023CF8]/40 text-[#050C1A] hover:text-[#023CF8] text-[14px] font-medium px-4 py-2.5 rounded-[8px] shadow-2xs transition-all hover:-translate-y-0.5"
-              >
-                <span>Visit Site</span>
-                <ExternalLink className="w-4 h-4 text-[#023CF8]" />
-              </a>
+              <ContactUsButton
+                label="Contact Us"
+                defaultTopic="SaleLoop (Shopify)"
+                showIcon
+                className="inline-flex items-center gap-1.5 bg-white hover:bg-slate-50 border border-[#E2E6EB] hover:border-[#023CF8]/40 text-[#050C1A] hover:text-[#023CF8] text-[14px] font-medium px-4 py-2.5 rounded-[8px] shadow-2xs transition-all hover:-translate-y-0.5 cursor-pointer"
+              />
             </div>
           </div>
 
@@ -428,6 +428,262 @@ export function FeaturedAppsSection() {
                 </span>
                 <Link
                   href="/apps/collabix"
+                  className="font-medium text-slate-700 hover:text-[#023CF8] hover:underline transition-colors"
+                >
+                  View case study →
+                </Link>
+              </div>
+            </div>
+          </div>
+        )}
+
+        {/* Fourth Featured Product: Replex Engine (Alternating Layout — Image Left, Content Right) */}
+        {replex && (
+          <div className="mt-16 sm:mt-20 pt-14 sm:pt-18 border-t border-[#E2E6EB]/70 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+            {/* Left Column: Crisp Preview Frame */}
+            <div className="lg:col-span-7 order-2 lg:order-1">
+              <div className="group relative rounded-[14px] overflow-hidden border border-[#E2E6EB] hover:border-[#023CF8]/40 bg-white shadow-[0_4px_24px_rgba(0,0,0,0.04)] hover:shadow-[0_12px_36px_rgba(2,60,248,0.1)] transition-all duration-300">
+                <Image
+                  src="/images/replex-showcase.svg"
+                  alt="Replex Engine — Lead Email Automation for IT Agencies Preview"
+                  width={1600}
+                  height={900}
+                  className="w-full h-auto object-cover group-hover:scale-[1.01] transition-transform duration-300"
+                />
+
+                {/* Clickable overlay to Replex Engine */}
+                <Link
+                  href="/apps/replex-engine"
+                  className="absolute inset-0 z-10"
+                  title="Click to explore Replex Engine"
+                >
+                  <span className="sr-only">Explore Replex Engine details</span>
+                </Link>
+              </div>
+
+              <div className="mt-3 flex items-center justify-between text-xs text-slate-500 px-1">
+                <span className="flex items-center gap-1.5">
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#023CF8]" />
+                  No-code AI lead workflows · Free to start, no card required
+                </span>
+                <Link
+                  href="/apps/replex-engine"
+                  className="font-medium text-slate-700 hover:text-[#023CF8] hover:underline transition-colors"
+                >
+                  View case study →
+                </Link>
+              </div>
+            </div>
+
+            {/* Right Column: App Information, Features & CTAs */}
+            <div className="lg:col-span-5 order-1 lg:order-2 space-y-6">
+              <div>
+                <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-[6px] bg-[#023CF8]/10 text-[#023CF8] border border-[#023CF8]/25 text-[11px] font-semibold tracking-wide uppercase mb-3">
+                  <span>Web SaaS · IT Agencies & Shopify Partners</span>
+                </div>
+                <div className="flex items-center gap-3.5 mb-3">
+                  <div className="relative w-12 h-12 rounded-[12px] overflow-hidden shadow-sm shrink-0 border border-[#E2E6EB] bg-white">
+                    <Image
+                      src="/images/replex-icon.svg"
+                      alt="Replex Engine Logo"
+                      width={48}
+                      height={48}
+                      className="w-full h-full object-contain"
+                    />
+                  </div>
+                  <div>
+                    <h3
+                      style={{
+                        fontFamily:
+                          '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
+                      }}
+                      className="text-2xl sm:text-3xl font-[600] text-[#050C1A] tracking-[-0.02em]"
+                    >
+                      Replex Engine
+                    </h3>
+                    <span className="text-xs font-medium text-slate-500">
+                      AI Email & Lead Reply Automation
+                    </span>
+                  </div>
+                </div>
+
+                <p className="text-[14px] sm:text-[15px] text-[#475569] leading-relaxed">
+                  Automate your lead replies and never miss a lead again. Build visual no-code flows to detect AI intent, reply to prospects in seconds, apply smart delays, and automate follow-ups.
+                </p>
+              </div>
+
+              {/* Core Features */}
+              <div className="space-y-3.5">
+                <div className="flex items-start gap-3">
+                  <CheckCircle2 className="w-5 h-5 text-[#023CF8] shrink-0 mt-0.5" />
+                  <div>
+                    <h4 className="text-sm font-[600] text-[#050C1A]">
+                      Instant AI Replies & Intent Detection
+                    </h4>
+                    <p className="text-xs text-slate-500 mt-0.5 leading-normal">
+                      Connect your lead inbox, detect project urgency and context, and deliver contextual replies in seconds.
+                    </p>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-3">
+                  <CheckCircle2 className="w-5 h-5 text-[#023CF8] shrink-0 mt-0.5" />
+                  <div>
+                    <h4 className="text-sm font-[600] text-[#050C1A]">
+                      Visual Flows & Automated Follow-Ups
+                    </h4>
+                    <p className="text-xs text-slate-500 mt-0.5 leading-normal">
+                      Apply smart delays and run multi-step follow-up sequences that auto-stop the moment a lead responds.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              {/* Action Buttons */}
+              <div className="pt-2 flex flex-wrap items-center gap-3">
+                <Link
+                  href="/apps/replex-engine"
+                  className="inline-flex items-center gap-2 bg-[#023CF8] hover:bg-[#0133D4] text-white text-[14px] font-medium px-5 py-2.5 rounded-[8px] shadow-[0_4px_16px_rgba(2,60,248,0.28)] hover:shadow-[0_8px_24px_rgba(2,60,248,0.38)] transition-all hover:-translate-y-0.5 select-none"
+                >
+                  <span>Explore Replex Engine</span>
+                  <ArrowRight className="w-4 h-4" />
+                </Link>
+
+                {replex.productWebsite && (
+                  <a
+                    href={replex.productWebsite}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 bg-white hover:bg-slate-50 border border-[#E2E6EB] hover:border-[#023CF8]/40 text-[#050C1A] hover:text-[#023CF8] text-[14px] font-medium px-4 py-2.5 rounded-[8px] shadow-2xs transition-all hover:-translate-y-0.5"
+                  >
+                    <span>Visit replexengine.com</span>
+                    <ExternalLink className="w-4 h-4 text-[#023CF8]" />
+                  </a>
+                )}
+              </div>
+            </div>
+          </div>
+        )}
+
+        {/* Fifth Featured Product: SpeedifyAI (Alternating Layout — Content Left, Preview Right) */}
+        {speedify && (
+          <div className="mt-16 sm:mt-20 pt-14 sm:pt-18 border-t border-[#E2E6EB]/70 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+            {/* Left Column: App Information, Features & CTAs */}
+            <div className="lg:col-span-5 space-y-6">
+              <div>
+                <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-[6px] bg-[#023CF8]/10 text-[#023CF8] border border-[#023CF8]/25 text-[11px] font-semibold tracking-wide uppercase mb-3">
+                  <span>Shopify App · AI Page Speed & SEO</span>
+                </div>
+                <div className="flex items-center gap-3.5 mb-3">
+                  <div className="relative w-12 h-12 rounded-[12px] overflow-hidden shadow-sm shrink-0 border border-[#E2E6EB] bg-[#050C1A]">
+                    <Image
+                      src="/images/speedifyai-icon.png"
+                      alt="SpeedifyAI: Boost SEO & Speed Logo"
+                      width={48}
+                      height={48}
+                      className="w-full h-full object-cover"
+                    />
+                  </div>
+                  <div>
+                    <h3
+                      style={{
+                        fontFamily:
+                          '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
+                      }}
+                      className="text-2xl sm:text-3xl font-[600] text-[#050C1A] tracking-[-0.02em]"
+                    >
+                      SpeedifyAI
+                    </h3>
+                    <span className="text-xs font-medium text-slate-500">
+                      Boost SEO & Speed for Shopify Stores
+                    </span>
+                  </div>
+                </div>
+
+                <p className="text-[14px] sm:text-[15px] text-[#475569] leading-relaxed">
+                  Boost your Shopify store speed instantly with AI. Run instant mobile and desktop speed tests, get personalized AI recommendations, and automatically optimize images, scripts, and apps—no coding needed.
+                </p>
+              </div>
+
+              {/* Core Features */}
+              <div className="space-y-3.5">
+                <div className="flex items-start gap-3">
+                  <CheckCircle2 className="w-5 h-5 text-[#023CF8] shrink-0 mt-0.5" />
+                  <div>
+                    <h4 className="text-sm font-[600] text-[#050C1A]">
+                      Instant Speed Tests & AI Smart Recommendations
+                    </h4>
+                    <p className="text-xs text-slate-500 mt-0.5 leading-normal">
+                      Run real-time mobile & desktop diagnostics and automatically optimize images, scripts, and third-party apps.
+                    </p>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-3">
+                  <CheckCircle2 className="w-5 h-5 text-[#023CF8] shrink-0 mt-0.5" />
+                  <div>
+                    <h4 className="text-sm font-[600] text-[#050C1A]">
+                      Faster Shopify Store, Higher Sales & SEO
+                    </h4>
+                    <p className="text-xs text-slate-500 mt-0.5 leading-normal">
+                      Deliver smooth storefront navigation, stronger Core Web Vitals, and higher add-to-cart engagement.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              {/* Action Buttons */}
+              <div className="pt-2 flex flex-wrap items-center gap-3">
+                <Link
+                  href="/apps/speedifyai"
+                  className="inline-flex items-center gap-2 bg-[#023CF8] hover:bg-[#0133D4] text-white text-[14px] font-medium px-5 py-2.5 rounded-[8px] shadow-[0_4px_16px_rgba(2,60,248,0.28)] hover:shadow-[0_8px_24px_rgba(2,60,248,0.38)] transition-all hover:-translate-y-0.5 select-none"
+                >
+                  <span>Explore SpeedifyAI</span>
+                  <ArrowRight className="w-4 h-4" />
+                </Link>
+
+                {speedify.shopifyStoreUrl && (
+                  <a
+                    href={speedify.shopifyStoreUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 bg-white hover:bg-slate-50 border border-[#E2E6EB] hover:border-[#023CF8]/40 text-[#050C1A] hover:text-[#023CF8] text-[14px] font-medium px-4 py-2.5 rounded-[8px] shadow-2xs transition-all hover:-translate-y-0.5"
+                  >
+                    <span>Install on Shopify</span>
+                    <ExternalLink className="w-4 h-4 text-[#023CF8]" />
+                  </a>
+                )}
+              </div>
+            </div>
+
+            {/* Right Column: Crisp Preview Frame */}
+            <div className="lg:col-span-7">
+              <div className="group relative rounded-[14px] overflow-hidden border border-[#E2E6EB] hover:border-[#023CF8]/40 bg-white shadow-[0_4px_24px_rgba(0,0,0,0.04)] hover:shadow-[0_12px_36px_rgba(2,60,248,0.1)] transition-all duration-300">
+                <Image
+                  src="/images/speedifyai-showcase.svg"
+                  alt="SpeedifyAI: Boost SEO & Speed — AI Shopify Page Speed Optimizer Preview"
+                  width={1600}
+                  height={900}
+                  className="w-full h-auto object-cover group-hover:scale-[1.01] transition-transform duration-300"
+                />
+
+                {/* Clickable overlay to SpeedifyAI */}
+                <Link
+                  href="/apps/speedifyai"
+                  className="absolute inset-0 z-10"
+                  title="Click to explore SpeedifyAI"
+                >
+                  <span className="sr-only">Explore SpeedifyAI details</span>
+                </Link>
+              </div>
+
+              <div className="mt-3 flex items-center justify-between text-xs text-slate-500 px-1">
+                <span className="flex items-center gap-1.5">
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#023CF8]" />
+                  Live on Shopify App Store · Zero coding needed
+                </span>
+                <Link
+                  href="/apps/speedifyai"
                   className="font-medium text-slate-700 hover:text-[#023CF8] hover:underline transition-colors"
                 >
                   View case study →

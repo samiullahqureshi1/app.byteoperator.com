@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import { siteConfig } from "@/data/siteConfig";
+import { ContactUsButton } from "@/components/contact/ContactModalProvider";
 import {
   ArrowRight,
   ExternalLink,
@@ -377,12 +378,11 @@ export default function AboutPage() {
                 <span>Browse Apps Directory</span>
               </Link>
 
-              <Link
-                href="/support"
-                className="inline-flex items-center gap-1.5 bg-white hover:bg-slate-50 border border-[#E2E6EB] hover:border-slate-300 text-slate-700 text-[14px] font-medium px-5 py-3 rounded-[8px] shadow-2xs transition-colors"
-              >
-                <span>Contact Engineering Support</span>
-              </Link>
+              <ContactUsButton
+                label="Contact Us"
+                showIcon
+                className="inline-flex items-center gap-1.5 bg-white hover:bg-slate-50 border border-[#E2E6EB] hover:border-slate-300 text-[#050C1A] hover:text-[#023CF8] text-[14px] font-medium px-5 py-3 rounded-[8px] shadow-2xs transition-colors cursor-pointer"
+              />
             </div>
           </div>
         </div>

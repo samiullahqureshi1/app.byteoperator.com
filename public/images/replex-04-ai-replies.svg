@@ -1,0 +1,83 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="rx-dot-4" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="14" cy="14" r="1.4" fill="#CBD5E1" fill-opacity="0.55"/>
+    </pattern>
+    <filter id="rx-shadow-4" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="22" flood-color="#050C1A" flood-opacity="0.08"/>
+    </filter>
+    <radialGradient id="rx-glow-4" cx="0.7" cy="0.3" r="0.45">
+      <stop offset="0%" stop-color="#023CF8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#023CF8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="#F7F8FA"/>
+  <rect width="1600" height="900" fill="url(#rx-glow-4)"/>
+  <rect width="1600" height="900" fill="url(#rx-dot-4)"/>
+
+  <!-- LEFT CARD: Prospect Inquiry -->
+  <g filter="url(#rx-shadow-4)">
+    <rect x="88" y="146" width="560" height="608" rx="24" fill="#FFFFFF" stroke="#E2E6EB" stroke-width="1.5"/>
+    <text x="128" y="204" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#64748B">INCOMING AGENCY LEAD</text>
+    <text x="128" y="242" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="26" font-weight="700" fill="#050C1A">Custom Web App &amp; Shopify Store</text>
+    <text x="128" y="274" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" fill="#5B6376">Received 11:42 PM GMT · London, UK</text>
+    <line x1="128" y1="302" x2="608" y2="302" stroke="#E2E6EB" stroke-width="1.5"/>
+
+    <text x="128" y="346" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="17" fill="#334155">Hi team,</text>
+    <text x="128" y="388" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="17" fill="#334155">We found your agency through the Shopify</text>
+    <text x="128" y="418" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="17" fill="#334155">Partners directory. We need a redesign and</text>
+    <text x="128" y="448" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="17" fill="#334155">custom subscription integration for our store.</text>
+    <text x="128" y="490" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="17" fill="#334155">Can we schedule a scoping call this week?</text>
+
+    <!-- AI Tags -->
+    <text x="128" y="556" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="700" letter-spacing="0.8" fill="#94A3B8">AI EXTRACTED CONTEXT</text>
+    <rect x="128" y="576" width="166" height="36" rx="8" fill="#EFF6FF" stroke="#BFDBFE"/>
+    <text x="144" y="599" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="700" fill="#023CF8">Shopify Redesign</text>
+    <rect x="306" y="576" width="154" height="36" rx="8" fill="#EFF6FF" stroke="#BFDBFE"/>
+    <text x="322" y="599" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="700" fill="#023CF8">Call Requested</text>
+    <rect x="128" y="624" width="184" height="36" rx="8" fill="#F8FAFC" stroke="#E2E6EB"/>
+    <text x="144" y="647" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="600" fill="#050C1A">Timezone: UK (GMT)</text>
+  </g>
+
+  <!-- Connector -->
+  <path d="M654 450 L748 450" stroke="#023CF8" stroke-width="3" stroke-dasharray="8 8"/>
+  <polygon points="756,450 742,442 742,458" fill="#023CF8"/>
+
+  <!-- RIGHT CARD: Instant AI Reply Sent by Replex Engine -->
+  <g filter="url(#rx-shadow-4)">
+    <rect x="760" y="146" width="752" height="608" rx="24" fill="#FFFFFF" stroke="#023CF8" stroke-opacity="0.45" stroke-width="2"/>
+
+    <!-- Official Replex Engine Logo Header -->
+    <circle cx="822" cy="206" r="24" fill="#F4F5F7" stroke="#E2E6EB" stroke-width="1.5"/>
+    <path d="M 827.2 199.1 A 10 10 0 1 0 827.2 212.9" stroke="#14161A" stroke-width="6" stroke-linecap="butt" fill="none"/>
+    <circle cx="832.6" cy="206" r="5.4" fill="#14161A"/>
+    <text x="862" y="200" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#023CF8">REPLEX ENGINE · INSTANT AI REPLY</text>
+    <text x="862" y="230" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="25" font-weight="700" fill="#050C1A">Contextual Response Delivered</text>
+
+    <rect x="1338" y="186" width="134" height="38" rx="19" fill="#023CF8"/>
+    <text x="1360" y="211" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Sent in 18s</text>
+
+    <line x1="800" y1="262" x2="1472" y2="262" stroke="#E2E6EB" stroke-width="1.5"/>
+
+    <!-- Reply Body -->
+    <text x="800" y="308" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="18" font-weight="600" fill="#050C1A">Hi Sarah — thanks for reaching out via Shopify Partners!</text>
+    <text x="800" y="352" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="17" fill="#334155">We specialize in high-converting Shopify store redesigns and native</text>
+    <text x="800" y="382" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="17" fill="#334155">subscription integrations. I've attached two recent UK case studies</text>
+    <text x="800" y="412" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="17" fill="#334155">matching your exact scope.</text>
+    <text x="800" y="456" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="17" fill="#334155">Grab a 20-minute scoping slot directly on our calendar below:</text>
+
+    <!-- Embedded Calendar & Case Study Pill -->
+    <rect x="800" y="492" width="672" height="74" rx="14" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.5"/>
+    <text x="828" y="535" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#023CF8">Book Discovery Call (GMT Slots Available) →</text>
+    <rect x="1324" y="510" width="128" height="38" rx="10" fill="#023CF8"/>
+    <text x="1348" y="534" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Auto-Linked</text>
+
+    <!-- Bottom Metrics Bar -->
+    <rect x="800" y="602" width="672" height="110" rx="16" fill="#050C1A"/>
+    <text x="836" y="644" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="600" fill="#94A3B8">DELIVERY STATUS</text>
+    <text x="836" y="682" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">Delivered &amp; Opened · Meeting Booked</text>
+    <rect x="1320" y="634" width="126" height="44" rx="10" fill="#023CF8"/>
+    <text x="1346" y="662" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Lead Won ✓</text>
+  </g>
+</svg>

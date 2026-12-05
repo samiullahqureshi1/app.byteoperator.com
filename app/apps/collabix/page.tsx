@@ -5,6 +5,7 @@ import Image from "next/image";
 import { notFound } from "next/navigation";
 import { appsData } from "@/data/apps";
 import { siteConfig } from "@/data/siteConfig";
+import { ContactUsButton } from "@/components/contact/ContactModalProvider";
 import {
   ExternalLink,
   CheckCircle2,
@@ -750,13 +751,12 @@ export default function CollabixPage() {
                 <ExternalLink className="w-4 h-4" />
               </a>
 
-              <Link
-                href="/apps"
-                className="inline-flex items-center gap-1.5 bg-white/10 hover:bg-white/15 border border-white/15 hover:border-white/30 text-white text-[14px] font-medium px-5 py-3 rounded-[8px] shadow-2xs transition-colors"
-              >
-                <span>Discover More Products</span>
-                <ArrowRight className="w-4 h-4 text-[#023CF8]" />
-              </Link>
+              <ContactUsButton
+                label="Contact Us"
+                defaultTopic="Collabix (Web & Desktop SaaS)"
+                showIcon
+                className="inline-flex items-center gap-1.5 bg-white/10 hover:bg-white/15 border border-white/15 hover:border-white/30 text-white text-[14px] font-medium px-5 py-3 rounded-[8px] shadow-2xs transition-colors cursor-pointer"
+              />
             </div>
           </div>
         </div>

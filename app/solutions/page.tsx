@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import { siteConfig } from "@/data/siteConfig";
+import { ContactUsButton } from "@/components/contact/ContactModalProvider";
 import {
   ArrowRight,
   ExternalLink,
@@ -575,22 +576,11 @@ export default function SolutionsPage() {
                 <ArrowRight className="w-4 h-4" />
               </Link>
 
-              <a
-                href="https://saleloop.byteoperator.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 bg-white hover:bg-slate-50 border border-[#E2E6EB] hover:border-slate-300 text-slate-700 text-[14px] font-medium px-5 py-3 rounded-[8px] shadow-2xs transition-colors"
-              >
-                <span>Visit SaleLoop Website</span>
-                <ExternalLink className="w-4 h-4 text-slate-400" />
-              </a>
-
-              <Link
-                href="/apps"
-                className="inline-flex items-center gap-1.5 bg-white hover:bg-slate-50 border border-[#E2E6EB] hover:border-slate-300 text-slate-700 text-[14px] font-medium px-5 py-3 rounded-[8px] shadow-2xs transition-colors"
-              >
-                <span>All Apps</span>
-              </Link>
+              <ContactUsButton
+                label="Contact Us"
+                showIcon
+                className="inline-flex items-center gap-1.5 bg-white hover:bg-slate-50 border border-[#E2E6EB] hover:border-slate-300 text-[#050C1A] hover:text-[#023CF8] text-[14px] font-medium px-5 py-3 rounded-[8px] shadow-2xs transition-colors cursor-pointer"
+              />
             </div>
           </div>
         </div>

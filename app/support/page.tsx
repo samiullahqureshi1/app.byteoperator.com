@@ -16,17 +16,18 @@ import {
   Zap,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { ContactUsButton } from "@/components/contact/ContactModalProvider";
 
 const faqs = [
   {
     category: "Installation",
     q: "How do I install ByteOperator apps on my Shopify store?",
-    a: "Once an app has completed the Shopify App Store review process, you can install it directly from the Shopify App Store with one click. For apps currently in review like SaleLoop, merchants can request early access or install immediately onto Shopify partner/development stores via the dedicated product site.",
+    a: "Once an app has completed the Shopify App Store review process, you can install it directly from the Shopify App Store with one click. For apps currently in review like SaleLoop, merchants can request early access or development store testing directly by emailing info@byteoperator.com.",
   },
   {
     category: "Review Status",
     q: "What is the current status of SaleLoop?",
-    a: "SaleLoop has been submitted for official Shopify App Store review. During this review phase, full documentation, interactive demos, and development store access are available on https://saleloop.byteoperator.com.",
+    a: "SaleLoop has been submitted for official Shopify App Store review. During this review phase, full technical specifications are available on our SaleLoop case study page, and development store access can be requested at info@byteoperator.com.",
   },
   {
     category: "Architecture & Speed",
@@ -78,6 +79,26 @@ const faqs = [
     q: "How does Collabix's desktop proof-of-work tracking work?",
     a: "Team members log project hours through the lightweight Collabix Desktop App, which automatically captures 10-minute Work Diary activity snapshots, detects idle and sleep states, and updates milestone budgets and live team capacity heatmaps in real time.",
   },
+  {
+    category: "Lead Automation",
+    q: "Who is Replex Engine built for?",
+    a: "Replex Engine is built for IT agencies, software studios, and Shopify Partners who want to never miss an inbound lead again. It connects to your lead inbox or forwarding address, detects AI intent and urgency, replies in seconds, and runs timed follow-up sequences automatically.",
+  },
+  {
+    category: "Lead Automation",
+    q: "Do I need to write code to build email workflows in Replex Engine?",
+    a: "No. Replex Engine includes a visual no-code workflow builder where you configure triggers, AI intent routing, instant replies, and smart delays in minutes—and sequences automatically pause the moment a prospect replies.",
+  },
+  {
+    category: "SEO & Speed",
+    q: "How does SpeedifyAI optimize my Shopify store without editing Liquid code?",
+    a: "SpeedifyAI runs instant mobile and desktop speed tests across your storefront, generates AI-powered smart recommendations, and automatically optimizes heavy product images, render-blocking scripts, and third-party app drag—all without requiring manual Liquid or theme code edits.",
+  },
+  {
+    category: "SEO & Speed",
+    q: "Will SpeedifyAI improve both mobile and desktop Core Web Vitals?",
+    a: "Yes. SpeedifyAI diagnoses both mobile and desktop templates independently, prioritizing fixes that improve Largest Contentful Paint (LCP), smooth out storefront navigation, strengthen organic SEO visibility, and keep shoppers active through add-to-cart.",
+  },
 ];
 
 export default function SupportPage() {
@@ -90,6 +111,8 @@ export default function SupportPage() {
     "Installation",
     "Product Options",
     "Collabix SaaS",
+    "Lead Automation",
+    "SEO & Speed",
     "Architecture & Speed",
     "Billing & Testing",
     "Subscriptions",
@@ -181,27 +204,25 @@ export default function SupportPage() {
               </div>
             </div>
 
-            {/* Channel 2: Dedicated Product Hub */}
+            {/* Channel 2: Product Case Studies & Guides */}
             <div className="space-y-3">
               <div className="w-10 h-10 rounded-[10px] bg-indigo-50 text-indigo-700 flex items-center justify-center">
                 <Layers className="w-5 h-5" />
               </div>
               <h3 className="text-base font-[600] text-[#050C1A]">
-                SaleLoop Dedicated Hub
+                Apps &amp; Case Studies Hub
               </h3>
               <p className="text-[14px] text-[#5B6376] leading-relaxed">
-                Access product documentation, interactive storefront demos, video walkthroughs, and development-store guides.
+                Explore technical walkthroughs, architecture guides, and product specifications across every ByteOperator application.
               </p>
               <div className="pt-1">
-                <a
-                  href={siteConfig.links.saleLoopSite}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                <Link
+                  href="/apps"
                   className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-800 hover:text-black bg-white border border-[#E2E6EB] hover:border-slate-300 px-3.5 py-2 rounded-[6px] shadow-2xs transition-colors"
                 >
-                  <span>saleloop.byteoperator.com</span>
-                  <ExternalLink className="w-3 h-3 text-slate-400" />
-                </a>
+                  <span>Browse Apps Directory</span>
+                  <ArrowRight className="w-3 h-3 text-slate-400" />
+                </Link>
               </div>
             </div>
 
@@ -281,13 +302,11 @@ export default function SupportPage() {
                   <ArrowRight className="w-3.5 h-3.5" />
                 </Link>
                 <a
-                  href="https://saleloop.byteoperator.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href={`mailto:${siteConfig.contact.supportEmail}?subject=SaleLoop%20Early%20Access`}
                   className="text-slate-600 hover:text-black flex items-center gap-1"
                 >
-                  <span>SaleLoop Documentation</span>
-                  <ExternalLink className="w-3.5 h-3.5" />
+                  <span>Request Dev Store Access</span>
+                  <Mail className="w-3.5 h-3.5" />
                 </a>
               </div>
             </div>
@@ -357,6 +376,76 @@ export default function SupportPage() {
                   className="text-slate-600 hover:text-[#050C1A] flex items-center gap-1"
                 >
                   <span>Visit thecollabix.com</span>
+                  <ExternalLink className="w-3.5 h-3.5" />
+                </a>
+              </div>
+            </div>
+          )}
+
+          {selectedProduct === "replex-engine" && (
+            <div className="space-y-3">
+              <div className="flex flex-wrap items-center gap-3">
+                <span className="text-sm font-[600] text-slate-900">
+                  Replex Engine — AI Email & Lead Reply Automation
+                </span>
+                <span className="text-xs font-medium text-[#023CF8] bg-[#023CF8]/[0.08] border border-[#023CF8]/20 px-2.5 py-0.5 rounded-[4px] inline-flex items-center gap-1.5">
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#023CF8]" />
+                  Web SaaS · Free to Start
+                </span>
+              </div>
+              <p className="text-[14px] text-[#5B6376] leading-relaxed max-w-3xl">
+                Built for IT agencies and Shopify Partners to never miss a lead again. Connect your lead inbox, let AI detect intent and urgency, reply in seconds, and run timed no-code follow-up sequences automatically.
+              </p>
+              <div className="pt-2 flex flex-wrap gap-4 text-xs font-semibold">
+                <Link
+                  href="/apps/replex-engine"
+                  className="text-[#023CF8] hover:text-[#0133D4] flex items-center gap-1"
+                >
+                  <span>View Case Study</span>
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </Link>
+                <a
+                  href="https://replexengine.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-slate-600 hover:text-[#050C1A] flex items-center gap-1"
+                >
+                  <span>Visit replexengine.com</span>
+                  <ExternalLink className="w-3.5 h-3.5" />
+                </a>
+              </div>
+            </div>
+          )}
+
+          {selectedProduct === "speedifyai" && (
+            <div className="space-y-3">
+              <div className="flex flex-wrap items-center gap-3">
+                <span className="text-sm font-[600] text-slate-900">
+                  SpeedifyAI: Boost SEO & Speed — AI Page Speed Optimizer
+                </span>
+                <span className="text-xs font-medium text-[#023CF8] bg-[#023CF8]/[0.08] border border-[#023CF8]/20 px-2.5 py-0.5 rounded-[4px] inline-flex items-center gap-1.5">
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#023CF8]" />
+                  Live on Shopify App Store
+                </span>
+              </div>
+              <p className="text-[14px] text-[#5B6376] leading-relaxed max-w-3xl">
+                Run instant mobile and desktop page speed tests, apply AI-powered smart recommendations, and automatically optimize images, scripts, and third-party apps with zero coding needed for stronger SEO and higher add-to-cart rates.
+              </p>
+              <div className="pt-2 flex flex-wrap gap-4 text-xs font-semibold">
+                <Link
+                  href="/apps/speedifyai"
+                  className="text-[#023CF8] hover:text-[#0133D4] flex items-center gap-1"
+                >
+                  <span>View Case Study</span>
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </Link>
+                <a
+                  href="https://apps.shopify.com/ai-page-speed-optimizer"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-slate-600 hover:text-[#050C1A] flex items-center gap-1"
+                >
+                  <span>Install from Shopify App Store</span>
                   <ExternalLink className="w-3.5 h-3.5" />
                 </a>
               </div>
@@ -544,23 +633,18 @@ export default function SupportPage() {
             </p>
 
             <div className="pt-4 flex flex-wrap items-center justify-center gap-3">
-              <a
-                href={`mailto:${siteConfig.contact.supportEmail}?subject=Support Inquiry - ByteOperator Apps`}
-                className="inline-flex items-center gap-2 bg-[#023CF8] hover:bg-[#0133D4] text-white text-[14px] font-medium px-6 py-3 rounded-[8px] shadow-[0_4px_16px_rgba(2,60,248,0.28)] hover:shadow-[0_8px_24px_rgba(2,60,248,0.38)] transition-all hover:-translate-y-0.5 select-none"
-              >
-                <Mail className="w-4 h-4" />
-                <span>Contact {siteConfig.contact.supportEmail}</span>
-              </a>
+              <ContactUsButton
+                label={`Contact Us (${siteConfig.contact.supportEmail})`}
+                showIcon
+                className="inline-flex items-center gap-2 bg-[#023CF8] hover:bg-[#0133D4] text-white text-[14px] font-medium px-6 py-3 rounded-[8px] shadow-[0_4px_16px_rgba(2,60,248,0.28)] hover:shadow-[0_8px_24px_rgba(2,60,248,0.38)] transition-all hover:-translate-y-0.5 select-none cursor-pointer"
+              />
 
-              <a
-                href="https://saleloop.byteoperator.com"
-                target="_blank"
-                rel="noopener noreferrer"
+              <Link
+                href="/apps"
                 className="inline-flex items-center gap-1.5 bg-white hover:bg-slate-50 border border-[#E2E6EB] hover:border-slate-300 text-slate-700 text-[14px] font-medium px-5 py-3 rounded-[8px] shadow-2xs transition-colors"
               >
-                <span>SaleLoop Product Site</span>
-                <ExternalLink className="w-4 h-4 text-slate-400" />
-              </a>
+                <span>Browse All Apps</span>
+              </Link>
 
               <Link
                 href="/solutions"

@@ -1,0 +1,95 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="rx-dot-5" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="14" cy="14" r="1.4" fill="#CBD5E1" fill-opacity="0.55"/>
+    </pattern>
+    <filter id="rx-shadow-5" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="22" flood-color="#050C1A" flood-opacity="0.08"/>
+    </filter>
+    <radialGradient id="rx-glow-5" cx="0.5" cy="0.2" r="0.5">
+      <stop offset="0%" stop-color="#023CF8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#023CF8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="#F7F8FA"/>
+  <rect width="1600" height="900" fill="url(#rx-glow-5)"/>
+  <rect width="1600" height="900" fill="url(#rx-dot-5)"/>
+
+  <!-- Centered Header -->
+  <g filter="url(#rx-shadow-5)">
+    <rect x="96" y="92" width="1408" height="716" rx="28" fill="#FFFFFF" stroke="#E2E6EB" stroke-width="1.5"/>
+
+    <!-- Official Replex Engine Header -->
+    <circle cx="164" cy="162" r="26" fill="#F4F5F7" stroke="#E2E6EB" stroke-width="1.5"/>
+    <path d="M 169.6 154.5 A 11 11 0 1 0 169.6 169.5" stroke="#14161A" stroke-width="6.5" stroke-linecap="butt" fill="none"/>
+    <circle cx="175.6" cy="162" r="5.8" fill="#14161A"/>
+    <text x="208" y="156" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#023CF8">REPLEX ENGINE · AUTOMATED FOLLOW-UPS</text>
+    <text x="208" y="190" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="30" font-weight="700" fill="#050C1A">Smart Delays &amp; Multi-Step Conversion Sequence</text>
+
+    <rect x="1220" y="144" width="240" height="44" rx="22" fill="#050C1A"/>
+    <circle cx="1248" cy="166" r="5" fill="#40AAF8"/>
+    <text x="1264" y="172" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="600" fill="#FFFFFF">Global Timezone Ready</text>
+
+    <line x1="138" y1="226" x2="1462" y2="226" stroke="#E2E6EB" stroke-width="1.5"/>
+
+    <!-- Horizontal Timeline Rail -->
+    <line x1="250" y1="312" x2="1350" y2="312" stroke="#E2E8F0" stroke-width="4"/>
+    <line x1="250" y1="312" x2="1050" y2="312" stroke="#023CF8" stroke-width="4"/>
+
+    <!-- Step 1 Card -->
+    <circle cx="290" cy="312" r="24" fill="#023CF8"/>
+    <text x="278" y="319" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="700" fill="#FFFFFF">01</text>
+    <rect x="138" y="366" width="308" height="248" rx="18" fill="#FAFBFC" stroke="#E2E6EB" stroke-width="1.5"/>
+    <text x="166" y="408" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" fill="#023CF8">T + 18 SECONDS</text>
+    <text x="166" y="444" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="22" font-weight="700" fill="#050C1A">Instant AI Reply</text>
+    <text x="166" y="478" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" fill="#475569">Acknowledges scope,</text>
+    <text x="166" y="504" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" fill="#475569">answers initial questions,</text>
+    <text x="166" y="530" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" fill="#475569">and shares booking link.</text>
+    <rect x="166" y="556" width="136" height="32" rx="8" fill="#EFF6FF" stroke="#BFDBFE"/>
+    <text x="184" y="577" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#023CF8">Delivered ✓</text>
+
+    <!-- Step 2 Card -->
+    <circle cx="634" cy="312" r="24" fill="#023CF8"/>
+    <text x="622" y="319" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="700" fill="#FFFFFF">02</text>
+    <rect x="480" y="366" width="308" height="248" rx="18" fill="#FAFBFC" stroke="#E2E6EB" stroke-width="1.5"/>
+    <text x="508" y="408" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" fill="#023CF8">T + 48 HOURS DELAY</text>
+    <text x="508" y="444" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="22" font-weight="700" fill="#050C1A">Value Follow-Up</text>
+    <text x="508" y="478" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" fill="#475569">Sends relevant portfolio</text>
+    <text x="508" y="504" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" fill="#475569">case study matched to</text>
+    <text x="508" y="530" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" fill="#475569">prospect's exact industry.</text>
+    <rect x="508" y="556" width="136" height="32" rx="8" fill="#EFF6FF" stroke="#BFDBFE"/>
+    <text x="526" y="577" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#023CF8">Opened 2×</text>
+
+    <!-- Step 3 Card -->
+    <circle cx="976" cy="312" r="24" fill="#023CF8"/>
+    <text x="964" y="319" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="700" fill="#FFFFFF">03</text>
+    <rect x="822" y="366" width="308" height="248" rx="18" fill="#EFF6FF" stroke="#023CF8" stroke-opacity="0.4" stroke-width="2"/>
+    <text x="850" y="408" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" fill="#023CF8">PROSPECT REPLIED</text>
+    <text x="850" y="444" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="22" font-weight="700" fill="#050C1A">Auto-Pause &amp; Handoff</text>
+    <text x="850" y="478" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" fill="#475569">Detects incoming reply,</text>
+    <text x="850" y="504" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" fill="#475569">halts remaining nudges,</text>
+    <text x="850" y="530" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" fill="#475569">and alerts sales owner.</text>
+    <rect x="850" y="556" width="150" height="32" rx="8" fill="#023CF8"/>
+    <text x="868" y="577" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Status: Won ✓</text>
+
+    <!-- Step 4 Card (Skipped cleanly) -->
+    <circle cx="1314" cy="312" r="24" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="2"/>
+    <text x="1302" y="319" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="700" fill="#64748B">04</text>
+    <rect x="1164" y="366" width="298" height="248" rx="18" fill="#FAFBFC" stroke="#E2E6EB" stroke-dasharray="6 6" stroke-width="1.5"/>
+    <text x="1192" y="408" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" fill="#94A3B8">T + 5 DAYS (SKIPPED)</text>
+    <text x="1192" y="444" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="22" font-weight="700" fill="#64748B">Gentle Check-In</text>
+    <text x="1192" y="478" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" fill="#94A3B8">Automatically skipped</text>
+    <text x="1192" y="504" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" fill="#94A3B8">so your agency never</text>
+    <text x="1192" y="530" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" fill="#94A3B8">double-emails warm leads.</text>
+    <rect x="1192" y="556" width="136" height="32" rx="8" fill="#F1F5F9"/>
+    <text x="1212" y="577" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#64748B">Auto-Skipped</text>
+
+    <!-- Bottom Global Agency Strip -->
+    <rect x="138" y="652" width="1324" height="114" rx="18" fill="#050C1A"/>
+    <text x="178" y="700" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">Built for Global IT Agencies &amp; Shopify Partners</text>
+    <text x="178" y="734" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" fill="#94A3B8">24/7 automated lead coverage across United States · United Kingdom · Germany · Canada · Australia</text>
+    <rect x="1248" y="684" width="178" height="48" rx="12" fill="#023CF8"/>
+    <text x="1276" y="714" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">Never Miss a Lead</text>
+  </g>
+</svg>

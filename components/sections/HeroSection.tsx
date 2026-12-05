@@ -1,8 +1,8 @@
 "use client";
 
 import React from "react";
-import Link from "next/link";
-import { ArrowRight, ArrowUpRight } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
+import { ContactUsButton } from "@/components/contact/ContactModalProvider";
 
 export function HeroSection() {
   return (
@@ -48,13 +48,12 @@ export function HeroSection() {
 
         {/* 4. Action Buttons */}
         <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
-          <Link
-            href="/apps"
-            className="inline-flex items-center gap-2 bg-[#023CF8] hover:bg-[#0133D4] text-white text-[14px] font-medium px-5 py-2.5 rounded-[8px] shadow-[0_4px_16px_rgba(2,60,248,0.28)] hover:shadow-[0_8px_24px_rgba(2,60,248,0.38)] transition-all hover:-translate-y-0.5 select-none"
-          >
-            <span>Explore Our Apps</span>
-            <ArrowRight className="w-4 h-4" />
-          </Link>
+          <ContactUsButton
+            label="Contact Us"
+            showIcon
+            showArrow
+            className="inline-flex items-center gap-2 bg-[#023CF8] hover:bg-[#0133D4] text-white text-[14px] font-medium px-5 py-2.5 rounded-[8px] shadow-[0_4px_16px_rgba(2,60,248,0.28)] hover:shadow-[0_8px_24px_rgba(2,60,248,0.38)] transition-all hover:-translate-y-0.5 select-none cursor-pointer"
+          />
 
           <a
             href="https://byteoperator.com"

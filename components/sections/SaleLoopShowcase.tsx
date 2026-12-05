@@ -72,7 +72,7 @@ export function SaleLoopShowcase({ app }: SaleLoopShowcaseProps) {
                 <span>Shopify App Store Review Status</span>
               </div>
               <p>
-                SaleLoop has been submitted for official Shopify App Store review. Early access and development store previews are accessible via the product website.
+                SaleLoop has been submitted for official Shopify App Store review. Early access and development store previews can be requested directly via info@byteoperator.com.
               </p>
             </div>
 
@@ -83,13 +83,11 @@ export function SaleLoopShowcase({ app }: SaleLoopShowcaseProps) {
                 <ArrowRight className="w-4 h-4 ml-1" />
               </Button>
               <Button
-                href={app.productWebsite}
+                href="mailto:info@byteoperator.com?subject=SaleLoop%20Early%20Access"
                 variant="outline"
                 size="lg"
-                isExternal
               >
-                <span>Visit SaleLoop.com</span>
-                <ExternalLink className="w-4 h-4 ml-1" />
+                <span>Contact Us</span>
               </Button>
             </div>
           </div>

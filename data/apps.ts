@@ -67,8 +67,6 @@ export const appsData: SoftwareApp[] = [
     category: "Quantity Discounts & Subscriptions",
     status: "in_review",
     statusText: "Coming Soon — Under Shopify Review",
-    productWebsite: "https://saleloop.byteoperator.com",
-    externalActionLabel: "Visit Site",
     iconPath: "/images/saleloop-icon.svg",
     showcaseImage: "/images/saleloop-showcase.jpg",
     keyFeatures: [
@@ -339,6 +337,180 @@ export const appsData: SoftwareApp[] = [
           "Automatic idle & sleep detection plus active/overtime tracking",
           "Weekly team capacity heatmaps showing booked vs. available hours",
           "Dedicated project channels & granular client/guest permissions",
+        ],
+      },
+    },
+  },
+  {
+    id: "replex-engine",
+    name: "Replex Engine",
+    slug: "replex-engine",
+    badge: "Lead Automation",
+    tagline: "Automate your lead replies. Never miss a lead again.",
+    shortDescription:
+      "AI-powered email and lead reply automation built for IT agencies and Shopify Partners. Build visual no-code flows to detect intent, reply in seconds, apply smart delays, and run automated follow-ups.",
+    description:
+      "Replex Engine turns your agency inbox into an automated 24/7 sales workflow. Built for IT agencies and Shopify Partners, it connects to your lead inbox or forwarding address, detects customer intent and urgency with AI, sends instant contextual replies in seconds, and continues timed follow-up sequences automatically—without writing a single line of code.",
+    platform: "Web SaaS Platform",
+    category: "Email & Lead Automation for IT Agencies",
+    status: "live",
+    statusText: "Live — Free to Start (No Credit Card Required)",
+    productWebsite: "https://replexengine.com/",
+    externalActionLabel: "Visit replexengine.com",
+    iconPath: "/images/replex-icon.svg",
+    showcaseImage: "/images/replex-showcase.svg",
+    keyFeatures: [
+      "Visual no-code automation builder for agency lead workflows",
+      "Instant AI lead replies in seconds — never miss a lead across timezones",
+      "AI intent, urgency, lead scoring & customer context detection",
+      "Smart delays & automated multi-step email follow-up sequences",
+      "One-click inbox or forwarding address connection for IT agencies",
+      "Auto-pause sequences the moment a prospect replies",
+    ],
+    detailedFeatures: [
+      {
+        title: "No-Code Visual Automation Flows",
+        description:
+          "Design end-to-end agency lead pipelines visually—connect triggers, AI intent classifiers, instant responses, and timed delays without writing code.",
+      },
+      {
+        title: "Instant AI Replies (24/7 Coverage)",
+        description:
+          "Respond to high-intent Shopify Partner and IT agency inquiries in seconds, even overnight or across international timezones (US, UK, Germany, Canada, Australia).",
+      },
+      {
+        title: "AI Intent, Urgency & Lead Scoring",
+        description:
+          "Automatically analyze incoming inquiries to detect project scope, urgency, template match, and lead fit score so your sales team focuses on winning deals.",
+      },
+      {
+        title: "Smart Delays & Automated Follow-Ups",
+        description:
+          "Apply business-hour delays and schedule multi-step follow-up sequences that automatically stop the moment a prospect responds.",
+      },
+      {
+        title: "Frictionless Inbox Connection",
+        description:
+          "Connect your agency lead inbox or forwarding address in minutes—turning shared inboxes into structured, accountable sales pipelines.",
+      },
+      {
+        title: "Built for IT Agencies & Shopify Partners",
+        description:
+          "Tailored specifically for agency sales teams handling technical RFPs, directory inquiries, and custom development leads.",
+      },
+    ],
+    corePanels: {
+      panel1: {
+        title: "Capture & Understand",
+        subtitle: "Inbox Sync & AI Intent Engine",
+        description:
+          "Turn every inbound agency inquiry into a qualified opportunity by detecting intent, urgency, and context the moment an email lands.",
+        badge: "Lead Qualification",
+        points: [
+          "Connect lead inboxes or forwarding addresses in minutes",
+          "AI detects project scope, urgency, and customer context",
+          "Automatic template matching and lead fit scoring",
+          "24/7 coverage across global client timezones",
+        ],
+      },
+      panel2: {
+        title: "Reply & Convert",
+        subtitle: "Visual Flows & Timed Follow-Ups",
+        description:
+          "Reply in seconds and nurture every prospect with smart delays and automated follow-up sequences that never drop a deal.",
+        badge: "Sales Automation",
+        points: [
+          "Visual no-code workflow builder with triggers & delays",
+          "Instant personalized replies with calendar & portfolio links",
+          "Multi-step automated follow-up sequences",
+          "Auto-stops immediately when a prospect replies",
+        ],
+      },
+    },
+  },
+  {
+    id: "speedifyai",
+    name: "SpeedifyAI: Boost SEO & Speed",
+    slug: "speedifyai",
+    badge: "SEO & Speed",
+    tagline: "Boost your Shopify store speed instantly with AI.",
+    shortDescription:
+      "AI-powered Shopify page speed and SEO optimizer. Run instant mobile & desktop speed tests, get personalized AI recommendations, and automatically optimize images, scripts, and apps—no coding needed.",
+    description:
+      "SpeedifyAI: Boost SEO & Speed helps Shopify merchants eliminate storefront sluggishness and climb organic search rankings effortlessly. Run instant page speed tests, apply AI-powered smart recommendations across images, scripts, and third-party apps, and deliver a faster mobile and desktop shopping experience that improves add-to-cart rate and engagement.",
+    platform: "Shopify",
+    category: "AI Page Speed & SEO Optimization",
+    status: "live",
+    statusText: "Live on Shopify App Store",
+    shopifyStoreUrl: "https://apps.shopify.com/ai-page-speed-optimizer",
+    externalActionLabel: "Install on Shopify App Store",
+    iconPath: "/images/speedifyai-icon.png",
+    showcaseImage: "/images/speedifyai-showcase.svg",
+    keyFeatures: [
+      "Run instant mobile & desktop Shopify page speed tests",
+      "AI-powered smart recommendations & personalized speed fixes",
+      "Automatically optimize images, scripts & third-party apps",
+      "Improve Core Web Vitals & SEO with zero coding needed",
+      "Smooth storefront navigation for better shopping flow",
+      "Higher add-to-cart rate & active customer engagement",
+    ],
+    detailedFeatures: [
+      {
+        title: "Instant Page Speed Testing",
+        description:
+          "Run real-time mobile and desktop speed diagnostics across your homepage, collection pages, and product pages to identify exact load bottlenecks.",
+      },
+      {
+        title: "AI-Powered Smart Recommendations",
+        description:
+          "Receive tailored, actionable speed fixes prioritized by real storefront impact—no developer or manual code auditing required.",
+      },
+      {
+        title: "Automated Image, Script & App Optimization",
+        description:
+          "Compress heavy product imagery, defer render-blocking JavaScript, and reduce third-party app drag automatically without touching Liquid files.",
+      },
+      {
+        title: "Stronger Organic SEO & Core Web Vitals",
+        description:
+          "Faster Largest Contentful Paint (LCP) and responsive interactions help Shopify stores pass Google Core Web Vitals and rank higher organically.",
+      },
+      {
+        title: "Mobile & Desktop Shopping Flow",
+        description:
+          "Deliver smooth page transitions and instant tap responsiveness across phones and desktops so shoppers never bounce while waiting.",
+      },
+      {
+        title: "Higher Add-to-Cart Rate & Sales",
+        description:
+          "Keep customers active on your store longer and convert more traffic into completed checkouts through effortless performance gains.",
+      },
+    ],
+    corePanels: {
+      panel1: {
+        title: "Instant AI Speed Fixes",
+        subtitle: "Diagnostics & Automated Optimization",
+        description:
+          "Analyze your Shopify store in seconds and let AI automatically optimize heavy images, scripts, and app assets with zero coding.",
+        badge: "Store Performance",
+        points: [
+          "Instant mobile & desktop page speed testing",
+          "Personalized AI speed & SEO recommendations",
+          "Automated image, script & third-party app optimization",
+          "Zero theme code modifications required",
+        ],
+      },
+      panel2: {
+        title: "Faster Store, Higher Sales",
+        subtitle: "Conversions & Organic SEO Growth",
+        description:
+          "Create a smooth, frictionless shopping experience that keeps visitors engaged, lifts add-to-cart rates, and boosts SEO visibility.",
+        badge: "Conversions & SEO",
+        points: [
+          "Optimized mobile and desktop shopping experience",
+          "Smooth storefront navigation and instant page transitions",
+          "Improved add-to-cart rate and session engagement",
+          "Stronger Core Web Vitals for organic search rankings",
         ],
       },
     },

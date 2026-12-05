@@ -18,6 +18,7 @@ import {
   Clock,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { ContactUsButton } from "@/components/contact/ContactModalProvider";
 
 export function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -178,41 +179,102 @@ export function Navbar() {
                           </p>
                         </div>
                       </Link>
+
+                      {/* SpeedifyAI Shopify App Card */}
+                      <Link
+                        href="/apps/speedifyai"
+                        onClick={() => setAppsDropdownOpen(false)}
+                        className="flex items-start gap-3 p-2.5 rounded-[10px] hover:bg-[#F7F8FA] border border-transparent hover:border-[#E3E4E6] transition-all group w-full"
+                      >
+                        <div className="relative w-10 h-10 rounded-[8px] overflow-hidden border border-[#E3E4E6] bg-white shadow-2xs shrink-0 mt-0.5 group-hover:scale-105 transition-transform">
+                          <Image
+                            src="/images/speedifyai-icon.png"
+                            alt="SpeedifyAI Icon"
+                            width={40}
+                            height={40}
+                            className="w-full h-full object-contain"
+                          />
+                        </div>
+                        <div className="flex-1 min-w-0">
+                          <div className="flex items-center gap-1.5">
+                            <span className="font-[600] text-slate-900 text-[13px] group-hover:text-[#023CF8] transition-colors">
+                              SpeedifyAI
+                            </span>
+                            <span className="text-[10px] bg-[#023CF8]/10 text-[#023CF8] font-semibold px-1.5 py-0.5 rounded-[4px] border border-[#023CF8]/25">
+                              SEO & Speed
+                            </span>
+                          </div>
+                          <p className="text-[11px] text-[#5B6376] leading-relaxed mt-0.5">
+                            AI page speed tests, smart fixes & image/script optimization.
+                          </p>
+                        </div>
+                      </Link>
                     </div>
 
-                    {/* Standalone SaaS Platform */}
+                    {/* Standalone SaaS Platforms */}
                     <div className="text-[11px] font-semibold uppercase tracking-wider text-slate-400 mt-2.5 mb-1.5 px-1">
                       Web & Desktop SaaS
                     </div>
 
-                    <Link
-                      href="/apps/collabix"
-                      onClick={() => setAppsDropdownOpen(false)}
-                      className="flex items-start gap-3 p-2.5 rounded-[10px] hover:bg-[#F7F8FA] border border-transparent hover:border-[#E3E4E6] transition-all group w-full"
-                    >
-                      <div className="relative w-10 h-10 rounded-[8px] overflow-hidden border border-[#E3E4E6] bg-white shadow-2xs shrink-0 mt-0.5 group-hover:scale-105 transition-transform">
-                        <Image
-                          src="/images/collabix-icon.png"
-                          alt="Collabix Icon"
-                          width={40}
-                          height={40}
-                          className="w-full h-full object-contain"
-                        />
-                      </div>
-                      <div className="flex-1 min-w-0">
-                        <div className="flex items-center gap-1.5">
-                          <span className="font-[600] text-slate-900 text-[13px] group-hover:text-[#023CF8] transition-colors">
-                            Collabix
-                          </span>
-                          <span className="text-[10px] bg-[#050C1A] text-white font-semibold px-1.5 py-0.5 rounded-[4px]">
-                            SaaS Platform
-                          </span>
+                    <div className="space-y-1">
+                      <Link
+                        href="/apps/collabix"
+                        onClick={() => setAppsDropdownOpen(false)}
+                        className="flex items-start gap-3 p-2.5 rounded-[10px] hover:bg-[#F7F8FA] border border-transparent hover:border-[#E3E4E6] transition-all group w-full"
+                      >
+                        <div className="relative w-10 h-10 rounded-[8px] overflow-hidden border border-[#E3E4E6] bg-white shadow-2xs shrink-0 mt-0.5 group-hover:scale-105 transition-transform">
+                          <Image
+                            src="/images/collabix-icon.png"
+                            alt="Collabix Icon"
+                            width={40}
+                            height={40}
+                            className="w-full h-full object-contain"
+                          />
                         </div>
-                        <p className="text-[11px] text-[#5B6376] leading-relaxed mt-0.5">
-                          Agency operations, desktop proof of work & team capacity.
-                        </p>
-                      </div>
-                    </Link>
+                        <div className="flex-1 min-w-0">
+                          <div className="flex items-center gap-1.5">
+                            <span className="font-[600] text-slate-900 text-[13px] group-hover:text-[#023CF8] transition-colors">
+                              Collabix
+                            </span>
+                            <span className="text-[10px] bg-[#050C1A] text-white font-semibold px-1.5 py-0.5 rounded-[4px]">
+                              Agency Ops
+                            </span>
+                          </div>
+                          <p className="text-[11px] text-[#5B6376] leading-relaxed mt-0.5">
+                            Agency operations, desktop proof of work & team capacity.
+                          </p>
+                        </div>
+                      </Link>
+
+                      <Link
+                        href="/apps/replex-engine"
+                        onClick={() => setAppsDropdownOpen(false)}
+                        className="flex items-start gap-3 p-2.5 rounded-[10px] hover:bg-[#F7F8FA] border border-transparent hover:border-[#E3E4E6] transition-all group w-full"
+                      >
+                        <div className="relative w-10 h-10 rounded-[8px] overflow-hidden border border-[#E3E4E6] bg-white shadow-2xs shrink-0 mt-0.5 group-hover:scale-105 transition-transform">
+                          <Image
+                            src="/images/replex-icon.svg"
+                            alt="Replex Engine Icon"
+                            width={40}
+                            height={40}
+                            className="w-full h-full object-contain"
+                          />
+                        </div>
+                        <div className="flex-1 min-w-0">
+                          <div className="flex items-center gap-1.5">
+                            <span className="font-[600] text-slate-900 text-[13px] group-hover:text-[#023CF8] transition-colors">
+                              Replex Engine
+                            </span>
+                            <span className="text-[10px] bg-[#023CF8]/10 text-[#023CF8] font-semibold px-1.5 py-0.5 rounded-[4px] border border-[#023CF8]/25">
+                              Lead AI
+                            </span>
+                          </div>
+                          <p className="text-[11px] text-[#5B6376] leading-relaxed mt-0.5">
+                            Automated AI lead replies & email follow-ups for IT agencies.
+                          </p>
+                        </div>
+                      </Link>
+                    </div>
 
                     {/* Pipeline Apps */}
                     <div className="text-[11px] font-semibold uppercase tracking-wider text-slate-400 mt-2.5 mb-1.5 px-1">
@@ -256,7 +318,7 @@ export function Navbar() {
                         <ArrowRight className="w-3.5 h-3.5" />
                       </Link>
                       <span className="text-[11px] text-slate-400 font-medium">
-                        5 Products
+                        7 Products
                       </span>
                     </div>
                   </div>
@@ -414,7 +476,7 @@ export function Navbar() {
             </nav>
           </div>
 
-          {/* 3. Right: Action Buttons (ByteOperator.com, Explore Apps) */}
+          {/* 3. Right: Action Buttons (ByteOperator.com, Contact Us) */}
           <div className="flex items-center gap-2.5 shrink-0">
             {/* Secondary link: ByteOperator.com */}
             <a
@@ -428,13 +490,12 @@ export function Navbar() {
               <ArrowUpRight className="w-3 h-3 text-slate-400" />
             </a>
 
-            {/* Primary Royal Cobalt Button */}
-            <Link
-              href="/apps"
-              className="bg-[#023CF8] hover:bg-[#0133D4] text-white text-xs font-semibold px-4 py-2.5 rounded-[8px] shadow-[0_2px_12px_rgba(2,60,248,0.28)] transition-all hover:shadow-[0_4px_18px_rgba(2,60,248,0.38)] hover:-translate-y-0.5 select-none"
-            >
-              Explore Apps
-            </Link>
+            {/* Primary Royal Cobalt Button: Contact Us */}
+            <ContactUsButton
+              label="Contact Us"
+              showIcon
+              className="inline-flex items-center gap-1.5 bg-[#023CF8] hover:bg-[#0133D4] text-white text-xs font-semibold px-4 py-2.5 rounded-[8px] shadow-[0_2px_12px_rgba(2,60,248,0.28)] transition-all hover:shadow-[0_4px_18px_rgba(2,60,248,0.38)] hover:-translate-y-0.5 select-none cursor-pointer"
+            />
 
             {/* Mobile Menu Hamburger */}
             <button
@@ -493,12 +554,32 @@ export function Navbar() {
               </span>
             </Link>
             <Link
+              href="/apps/speedifyai"
+              onClick={() => setMobileMenuOpen(false)}
+              className="flex items-center justify-between px-3 py-2 rounded-xl text-sm font-semibold text-slate-800 hover:bg-slate-200/60 pl-6"
+            >
+              <span>SpeedifyAI (Shopify)</span>
+              <span className="text-[10px] bg-[#023CF8]/10 text-[#023CF8] font-semibold px-2 py-0.5 rounded-[4px] border border-[#023CF8]/25">
+                SEO & Speed
+              </span>
+            </Link>
+            <Link
               href="/apps/collabix"
               onClick={() => setMobileMenuOpen(false)}
               className="flex items-center justify-between px-3 py-2 rounded-xl text-sm font-semibold text-slate-800 hover:bg-slate-200/60 pl-6"
             >
               <span>Collabix (Web & Desktop)</span>
               <span className="text-[10px] bg-[#050C1A] text-white font-semibold px-2 py-0.5 rounded-[4px]">
+                SaaS
+              </span>
+            </Link>
+            <Link
+              href="/apps/replex-engine"
+              onClick={() => setMobileMenuOpen(false)}
+              className="flex items-center justify-between px-3 py-2 rounded-xl text-sm font-semibold text-slate-800 hover:bg-slate-200/60 pl-6"
+            >
+              <span>Replex Engine (Lead AI)</span>
+              <span className="text-[10px] bg-[#023CF8]/10 text-[#023CF8] font-semibold px-2 py-0.5 rounded-[4px] border border-[#023CF8]/25">
                 SaaS
               </span>
             </Link>
@@ -526,6 +607,12 @@ export function Navbar() {
           </div>
 
           <div className="pt-3 border-t border-slate-200 flex flex-col gap-2">
+            <ContactUsButton
+              label="Contact Us — info@byteoperator.com"
+              showIcon
+              onAfterClick={() => setMobileMenuOpen(false)}
+              className="w-full inline-flex items-center justify-center gap-2 bg-[#023CF8] hover:bg-[#0133D4] text-white text-xs font-semibold px-4 py-2.5 rounded-[8px] shadow-[0_2px_12px_rgba(2,60,248,0.28)] transition-all cursor-pointer"
+            />
             <a
               href={siteConfig.parentCompany.url}
               target="_blank"

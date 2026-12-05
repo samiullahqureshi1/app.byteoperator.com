@@ -1,0 +1,95 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="rx-dot-2" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="14" cy="14" r="1.4" fill="#CBD5E1" fill-opacity="0.55"/>
+    </pattern>
+    <filter id="rx-shadow-2" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="22" flood-color="#050C1A" flood-opacity="0.08"/>
+    </filter>
+    <radialGradient id="rx-glow-2" cx="0.3" cy="0.3" r="0.45">
+      <stop offset="0%" stop-color="#023CF8" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#023CF8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="#F7F8FA"/>
+  <rect width="1600" height="900" fill="url(#rx-glow-2)"/>
+  <rect width="1600" height="900" fill="url(#rx-dot-2)"/>
+
+  <!-- LEFT CARD: Connected Lead Inbox -->
+  <g filter="url(#rx-shadow-2)">
+    <rect x="88" y="138" width="600" height="624" rx="24" fill="#FFFFFF" stroke="#E2E6EB" stroke-width="1.5"/>
+
+    <!-- Header with official Replex Engine logo -->
+    <circle cx="148" cy="198" r="24" fill="#F4F5F7" stroke="#E2E6EB" stroke-width="1.5"/>
+    <path d="M 153.2 191.1 A 10 10 0 1 0 153.2 204.9" stroke="#14161A" stroke-width="6" stroke-linecap="butt" fill="none"/>
+    <circle cx="158.6" cy="198" r="5.4" fill="#14161A"/>
+    <text x="188" y="192" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#64748B">REPLEX ENGINE · INBOX CAPTURE</text>
+    <text x="188" y="222" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="25" font-weight="700" fill="#050C1A">Connected Lead Sources</text>
+
+    <!-- Source 1 -->
+    <rect x="128" y="264" width="520" height="96" rx="16" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.5"/>
+    <circle cx="162" cy="312" r="8" fill="#023CF8"/>
+    <text x="186" y="304" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="19" font-weight="700" fill="#050C1A">Shopify Partner Directory Leads</text>
+    <text x="186" y="332" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#475569">leads@agency-partner.com · Synced</text>
+    <rect x="546" y="294" width="82" height="34" rx="17" fill="#023CF8"/>
+    <text x="564" y="316" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Active</text>
+
+    <!-- Source 2 -->
+    <rect x="128" y="382" width="520" height="96" rx="16" fill="#FAFBFC" stroke="#E2E6EB" stroke-width="1.5"/>
+    <circle cx="162" cy="430" r="8" fill="#023CF8"/>
+    <text x="186" y="422" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="19" font-weight="700" fill="#050C1A">Website Contact Form Forwarding</text>
+    <text x="186" y="450" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#475569">inbound@replex-forward.io · Instant</text>
+    <rect x="546" y="412" width="82" height="34" rx="17" fill="#FFFFFF" stroke="#E2E6EB"/>
+    <text x="564" y="434" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="600" fill="#050C1A">Active</text>
+
+    <!-- Source 3 -->
+    <rect x="128" y="500" width="520" height="96" rx="16" fill="#FAFBFC" stroke="#E2E6EB" stroke-width="1.5"/>
+    <circle cx="162" cy="548" r="8" fill="#023CF8"/>
+    <text x="186" y="540" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="19" font-weight="700" fill="#050C1A">Sales &amp; RFP Alias Inbox</text>
+    <text x="186" y="568" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#475569">sales@youritagency.com · OAuth Connected</text>
+    <rect x="546" y="530" width="82" height="34" rx="17" fill="#FFFFFF" stroke="#E2E6EB"/>
+    <text x="564" y="552" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="600" fill="#050C1A">Active</text>
+
+    <!-- Footer pill -->
+    <rect x="128" y="628" width="520" height="92" rx="16" fill="#050C1A"/>
+    <text x="158" y="668" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#FFFFFF">Zero Code Inbox Connection</text>
+    <text x="158" y="698" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" fill="#94A3B8">Connect Gmail, Outlook, or custom forwarding in 2 minutes</text>
+  </g>
+
+  <!-- Connector Arrow -->
+  <path d="M694 450 L786 450" stroke="#023CF8" stroke-width="3" stroke-dasharray="8 8"/>
+  <polygon points="794,450 780,442 780,458" fill="#023CF8"/>
+
+  <!-- RIGHT CARD: AI Intent & Lead Qualification Engine -->
+  <g filter="url(#rx-shadow-2)">
+    <rect x="798" y="138" width="714" height="624" rx="24" fill="#FFFFFF" stroke="#E2E6EB" stroke-width="1.5"/>
+
+    <text x="842" y="194" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#023CF8">AI INTENT &amp; CONTEXT ENGINE</text>
+    <text x="842" y="230" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="28" font-weight="700" fill="#050C1A">Real-Time Lead Analysis</text>
+
+    <!-- Parsed Prospect Context -->
+    <rect x="842" y="264" width="626" height="148" rx="16" fill="#FAFBFC" stroke="#E2E6EB" stroke-width="1.5"/>
+    <text x="870" y="302" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="700" fill="#64748B">INCOMING MESSAGE EXTRACTED</text>
+    <text x="870" y="336" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="18" font-weight="600" fill="#050C1A">"We're migrating 4,000 SKUs to Shopify Plus and need</text>
+    <text x="870" y="364" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="18" font-weight="600" fill="#050C1A">custom checkout + ERP integration within 6 weeks."</text>
+    <text x="870" y="394" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#5B6376">From: Marcus Vance · VP Ecommerce (United States)</text>
+
+    <!-- Detected Attributes Grid -->
+    <rect x="842" y="438" width="302" height="114" rx="16" fill="#EFF6FF" stroke="#BFDBFE"/>
+    <text x="868" y="472" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="700" letter-spacing="0.8" fill="#023CF8">DETECTED INTENT</text>
+    <text x="868" y="506" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="21" font-weight="700" fill="#050C1A">Shopify Plus Migration</text>
+    <text x="868" y="532" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#475569">Template: Enterprise Agency</text>
+
+    <rect x="1166" y="438" width="302" height="114" rx="16" fill="#FFFFFF" stroke="#E2E6EB" stroke-width="1.5"/>
+    <text x="1192" y="472" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="700" letter-spacing="0.8" fill="#64748B">URGENCY &amp; SCORE</text>
+    <text x="1192" y="506" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="24" font-weight="700" fill="#023CF8">High · 92% Match</text>
+    <text x="1192" y="532" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#475569">6-week timeline detected</text>
+
+    <!-- Action Triggered Bar -->
+    <rect x="842" y="580" width="626" height="140" rx="18" fill="#050C1A"/>
+    <text x="876" y="622" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#40AAF8">AUTOMATED DECISION</text>
+    <text x="876" y="658" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">Routed to "Enterprise Shopify Plus" Flow</text>
+    <text x="876" y="690" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" fill="#94A3B8">Instant personalized reply queued · Follow-ups scheduled (+2d, +5d)</text>
+  </g>
+</svg>

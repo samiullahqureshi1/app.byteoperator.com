@@ -1,0 +1,11 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Clean White Squircle Base matching ByteOperator App Icons -->
+  <rect x="4" y="4" width="112" height="112" rx="26" fill="#FFFFFF" stroke="#E2E6EB" stroke-width="2.5"/>
+
+  <!-- Official Replex Engine Circular Mark -->
+  <circle cx="60" cy="60" r="44" fill="#F4F5F7" stroke="#E2E6EB" stroke-width="2"/>
+  <!-- Bold C-Ring opening to the right -->
+  <path d="M 69.2 47.4 A 18.5 18.5 0 1 0 69.2 72.6" stroke="#14161A" stroke-width="11" stroke-linecap="butt" fill="none"/>
+  <!-- Solid Right Dot -->
+  <circle cx="79.5" cy="60" r="10" fill="#14161A"/>
+</svg>
