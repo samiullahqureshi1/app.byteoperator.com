@@ -198,7 +198,7 @@ export default function CountlessOptionsPage() {
               <div className="rounded-[16px] overflow-hidden border border-[#E2E6EB] hover:border-[#023CF8]/40 bg-white shadow-[0_8px_32px_rgba(0,0,0,0.04)] hover:shadow-[0_12px_36px_rgba(2,60,248,0.1)] transition-all duration-300">
                 <div className="relative aspect-[16/9] w-full">
                   <Image
-                    src="/images/countless-showcase.jpg"
+                    src="/images/countless-showcase-v2.jpg"
                     alt="Countless Options — Product Options & Live Pricing Showcase"
                     fill
                     sizes="(max-width: 1024px) 100vw, 650px"

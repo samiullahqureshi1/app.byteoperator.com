@@ -13,6 +13,7 @@ import {
 export function FeaturedAppsSection() {
   const saleLoop = appsData.find((app) => app.slug === "saleloop") || appsData[0];
   const countless = appsData.find((app) => app.slug === "countless-options");
+  const collabix = appsData.find((app) => app.slug === "collabix");
 
   return (
     <section
@@ -33,7 +34,7 @@ export function FeaturedAppsSection() {
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-[8px] bg-white border border-[#E2E6EB] shadow-2xs hover:border-[#023CF8]/40 transition-colors">
               <span className="w-2 h-2 rounded-full bg-[#023CF8] animate-pulse" />
               <span className="text-[12px] sm:text-[13px] font-medium text-[#050C1A] tracking-wide uppercase">
-                DISCOVER OUR SHOPIFY APPLICATIONS
+                DISCOVER OUR APPLICATIONS & SAAS PRODUCTS
               </span>
             </div>
           </div>
@@ -190,7 +191,7 @@ export function FeaturedAppsSection() {
             <div className="lg:col-span-7 order-2 lg:order-1">
               <div className="group relative rounded-[14px] overflow-hidden border border-[#E2E6EB] hover:border-[#023CF8]/40 bg-white shadow-[0_4px_24px_rgba(0,0,0,0.04)] hover:shadow-[0_12px_36px_rgba(2,60,248,0.1)] transition-all duration-300">
                 <Image
-                  src="/images/countless-showcase.jpg"
+                  src="/images/countless-showcase-v2.jpg"
                   alt="Countless Options — Unlimited Shopify Product Options & Paid Add-Ons Preview"
                   width={1280}
                   height={720}
@@ -303,6 +304,134 @@ export function FeaturedAppsSection() {
                     <ExternalLink className="w-4 h-4 text-[#023CF8]" />
                   </a>
                 )}
+              </div>
+            </div>
+          </div>
+        )}
+
+        {/* Third Featured Product: Collabix (Standalone Web & Desktop SaaS) */}
+        {collabix && (
+          <div className="mt-16 sm:mt-20 pt-14 sm:pt-18 border-t border-[#E2E6EB]/70 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+            {/* Left Column: App Information, Features & CTAs */}
+            <div className="lg:col-span-5 space-y-6">
+              <div>
+                <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-[6px] bg-[#050C1A] text-white text-[11px] font-semibold tracking-wide uppercase mb-3">
+                  <span>Web & Desktop SaaS · Independent Product</span>
+                </div>
+                <div className="flex items-center gap-3.5 mb-3">
+                  <div className="relative w-12 h-12 rounded-[12px] overflow-hidden shadow-sm shrink-0">
+                    <Image
+                      src="/images/collabix-icon.png"
+                      alt="Collabix Logo"
+                      width={48}
+                      height={48}
+                      className="w-full h-full object-contain"
+                    />
+                  </div>
+                  <div>
+                    <h3
+                      style={{
+                        fontFamily:
+                          '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
+                      }}
+                      className="text-2xl sm:text-3xl font-[600] text-[#050C1A] tracking-[-0.02em]"
+                    >
+                      Collabix
+                    </h3>
+                    <span className="text-xs font-medium text-slate-500">
+                      Agency Operations Software & Time Tracking
+                    </span>
+                  </div>
+                </div>
+
+                <p className="text-[14px] sm:text-[15px] text-[#475569] leading-relaxed">
+                  Run projects, track time with automated desktop proof of work, balance workload heatmaps, and collaborate with clients in real time—all in one workspace without tool sprawl.
+                </p>
+              </div>
+
+              {/* Core Features */}
+              <div className="space-y-3.5">
+                <div className="flex items-start gap-3">
+                  <CheckCircle2 className="w-5 h-5 text-[#023CF8] shrink-0 mt-0.5" />
+                  <div>
+                    <h4 className="text-sm font-[600] text-[#050C1A]">
+                      Kanban Boards, Milestones & Collabix AI / MCP
+                    </h4>
+                    <p className="text-xs text-slate-500 mt-0.5 leading-normal">
+                      Turn client scopes into sprint roadmaps, checklists, and live retainer budgets in seconds.
+                    </p>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-3">
+                  <CheckCircle2 className="w-5 h-5 text-[#023CF8] shrink-0 mt-0.5" />
+                  <div>
+                    <h4 className="text-sm font-[600] text-[#050C1A]">
+                      Desktop Proof of Work & Live Team Capacity
+                    </h4>
+                    <p className="text-xs text-slate-500 mt-0.5 leading-normal">
+                      10-minute work diary captures, idle & sleep detection, workload heatmaps, and scoped client channels.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              {/* Action Buttons */}
+              <div className="pt-2 flex flex-wrap items-center gap-3">
+                <Link
+                  href="/apps/collabix"
+                  className="inline-flex items-center gap-2 bg-[#023CF8] hover:bg-[#0133D4] text-white text-[14px] font-medium px-5 py-2.5 rounded-[8px] shadow-[0_4px_16px_rgba(2,60,248,0.28)] hover:shadow-[0_8px_24px_rgba(2,60,248,0.38)] transition-all hover:-translate-y-0.5 select-none"
+                >
+                  <span>Explore Collabix</span>
+                  <ArrowRight className="w-4 h-4" />
+                </Link>
+
+                {collabix.productWebsite && (
+                  <a
+                    href={collabix.productWebsite}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 bg-white hover:bg-slate-50 border border-[#E2E6EB] hover:border-[#023CF8]/40 text-[#050C1A] hover:text-[#023CF8] text-[14px] font-medium px-4 py-2.5 rounded-[8px] shadow-2xs transition-all hover:-translate-y-0.5"
+                  >
+                    <span>Visit thecollabix.com</span>
+                    <ExternalLink className="w-4 h-4 text-[#023CF8]" />
+                  </a>
+                )}
+              </div>
+            </div>
+
+            {/* Right Column: Crisp Preview Frame */}
+            <div className="lg:col-span-7">
+              <div className="group relative rounded-[14px] overflow-hidden border border-[#E2E6EB] hover:border-[#023CF8]/40 bg-white shadow-[0_4px_24px_rgba(0,0,0,0.04)] hover:shadow-[0_12px_36px_rgba(2,60,248,0.1)] transition-all duration-300">
+                <Image
+                  src="/images/collabix-showcase-v2.jpg"
+                  alt="Collabix — Agency Operations Software & Proof-of-Work Time Tracking Preview"
+                  width={1280}
+                  height={720}
+                  className="w-full h-auto object-cover group-hover:scale-[1.01] transition-transform duration-300"
+                />
+
+                {/* Clickable overlay to Collabix */}
+                <Link
+                  href="/apps/collabix"
+                  className="absolute inset-0 z-10"
+                  title="Click to explore Collabix"
+                >
+                  <span className="sr-only">Explore Collabix details</span>
+                </Link>
+              </div>
+
+              <div className="mt-3 flex items-center justify-between text-xs text-slate-500 px-1">
+                <span className="flex items-center gap-1.5">
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#023CF8]" />
+                  Live Web & Desktop SaaS · Free forever starter plan
+                </span>
+                <Link
+                  href="/apps/collabix"
+                  className="font-medium text-slate-700 hover:text-[#023CF8] hover:underline transition-colors"
+                >
+                  View case study →
+                </Link>
               </div>
             </div>
           </div>

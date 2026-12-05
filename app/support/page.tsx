@@ -68,6 +68,16 @@ const faqs = [
     q: "Are hidden conditional fields in Countless Options ever charged at checkout?",
     a: "No. Countless Options' conditional logic only reveals follow-up fields when an earlier selection calls for them (for example, showing engraving text only when Engraving is checked). Hidden fields are automatically excluded and never charged at checkout.",
   },
+  {
+    category: "Collabix SaaS",
+    q: "Is Collabix a Shopify app or a standalone software platform?",
+    a: "Collabix is an independent Web & Desktop SaaS platform built for agencies, software studios, and service teams—not a Shopify app. You can access it directly at https://thecollabix.com/ with a free forever starter plan and optional desktop time-tracking app.",
+  },
+  {
+    category: "Collabix SaaS",
+    q: "How does Collabix's desktop proof-of-work tracking work?",
+    a: "Team members log project hours through the lightweight Collabix Desktop App, which automatically captures 10-minute Work Diary activity snapshots, detects idle and sleep states, and updates milestone budgets and live team capacity heatmaps in real time.",
+  },
 ];
 
 export default function SupportPage() {
@@ -79,6 +89,7 @@ export default function SupportPage() {
     "All",
     "Installation",
     "Product Options",
+    "Collabix SaaS",
     "Architecture & Speed",
     "Billing & Testing",
     "Subscriptions",
@@ -311,6 +322,41 @@ export default function SupportPage() {
                   className="text-slate-600 hover:text-[#050C1A] flex items-center gap-1"
                 >
                   <span>Install from Shopify App Store</span>
+                  <ExternalLink className="w-3.5 h-3.5" />
+                </a>
+              </div>
+            </div>
+          )}
+
+          {selectedProduct === "collabix" && (
+            <div className="space-y-3">
+              <div className="flex flex-wrap items-center gap-3">
+                <span className="text-sm font-[600] text-slate-900">
+                  Collabix — Agency Operations Software & Time Tracking
+                </span>
+                <span className="text-xs font-medium text-white bg-[#050C1A] px-2.5 py-0.5 rounded-[4px] inline-flex items-center gap-1.5">
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#40AAF8]" />
+                  Web & Desktop SaaS · Live
+                </span>
+              </div>
+              <p className="text-[14px] text-[#5B6376] leading-relaxed max-w-3xl">
+                Standalone agency operations platform featuring Kanban boards, sprint milestones, Collabix AI & MCP workflow agents, lightweight desktop proof-of-work time tracking, live team capacity heatmaps, and scoped client channels.
+              </p>
+              <div className="pt-2 flex flex-wrap gap-4 text-xs font-semibold">
+                <Link
+                  href="/apps/collabix"
+                  className="text-[#023CF8] hover:text-[#0133D4] flex items-center gap-1"
+                >
+                  <span>View Case Study</span>
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </Link>
+                <a
+                  href="https://thecollabix.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-slate-600 hover:text-[#050C1A] flex items-center gap-1"
+                >
+                  <span>Visit thecollabix.com</span>
                   <ExternalLink className="w-3.5 h-3.5" />
                 </a>
               </div>

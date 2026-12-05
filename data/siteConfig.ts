@@ -35,6 +35,7 @@ export const siteConfig = {
     secondaryCTA: { label: "Visit ByteOperator", href: "https://byteoperator.com", isExternal: true },
     saleLoopSite: "https://saleloop.byteoperator.com",
     countlessOptionsInstallUrl: "https://apps.shopify.com/countless-options",
+    collabixSite: "https://thecollabix.com/",
     privacy: "/privacy",
     terms: "/terms",
   },

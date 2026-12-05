@@ -78,7 +78,18 @@ export function Footer() {
                   >
                     <span className="text-slate-300">Countless Options</span>
                     <span className="text-[10px] bg-[#023CF8]/15 text-[#023CF8] font-medium px-1.5 py-0.5 rounded-[4px] border border-[#023CF8]/30">
-                      New
+                      Shopify
+                    </span>
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/apps/collabix"
+                    className="hover:text-white transition-colors inline-flex items-center gap-1.5"
+                  >
+                    <span className="text-slate-300">Collabix</span>
+                    <span className="text-[10px] bg-white/10 text-slate-200 font-medium px-1.5 py-0.5 rounded-[4px] border border-white/15">
+                      SaaS
                     </span>
                   </Link>
                 </li>
@@ -92,18 +103,10 @@ export function Footer() {
                 </li>
                 <li>
                   <Link
-                    href="/apps/countless-options"
-                    className="hover:text-white transition-colors"
-                  >
-                    Custom Product Options
-                  </Link>
-                </li>
-                <li>
-                  <Link
                     href="/apps"
                     className="hover:text-white transition-colors text-slate-300 font-medium pt-1 block"
                   >
-                    Apps Directory →
+                    All Products →
                   </Link>
                 </li>
               </ul>

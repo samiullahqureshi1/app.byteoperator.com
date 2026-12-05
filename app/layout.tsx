@@ -16,6 +16,9 @@ export const metadata: Metadata = {
     "Ecommerce Software",
     "SaleLoop",
     "Countless Options",
+    "Collabix",
+    "Agency Operations Software",
+    "Proof of Work Time Tracking",
     "Shopify Product Options",
     "Shopify Paid Add-Ons",
     "Shopify Subscriptions",
@@ -76,14 +79,17 @@ export default function RootLayout({
   };
 
   return (
-    <html lang="en" className="h-full antialiased">
+    <html lang="en" className="h-full antialiased" suppressHydrationWarning>
       <head>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(orgJsonLd) }}
         />
       </head>
-      <body className="min-h-full flex flex-col text-[#050C1A]">
+      <body
+        className="min-h-full flex flex-col text-[#050C1A]"
+        suppressHydrationWarning
+      >
         <Navbar />
         <main className="flex-1">{children}</main>
         <Footer />

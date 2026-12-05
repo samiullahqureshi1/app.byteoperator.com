@@ -1,0 +1,123 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="dot-grid-5" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="14" cy="14" r="1.4" fill="#CBD5E1" fill-opacity="0.55"/>
+    </pattern>
+    <filter id="card-shadow-5" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="22" flood-color="#050C1A" flood-opacity="0.08"/>
+    </filter>
+    <radialGradient id="glow-5" cx="0.72" cy="0.35" r="0.45">
+      <stop offset="0%" stop-color="#023CF8" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#023CF8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="#F7F8FA"/>
+  <rect width="1600" height="900" fill="url(#glow-5)"/>
+  <rect width="1600" height="900" fill="url(#dot-grid-5)"/>
+
+  <!-- MAIN CARD: Team Capacity & Workload Heatmap -->
+  <g filter="url(#card-shadow-5)">
+    <rect x="88" y="110" width="1020" height="620" rx="24" fill="#FFFFFF" stroke="#E2E6EB" stroke-width="1.5"/>
+
+    <!-- Header -->
+    <rect x="132" y="148" width="60" height="60" rx="14" fill="#F8FAFC" stroke="#E2E6EB" stroke-width="1.5"/>
+    <image x="141" y="158" width="42" height="38" href="data:image/png;base64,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" preserveAspectRatio="xMidYMid meet"/>
+    <text x="210" y="170" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#64748B">COLLABIX · LIVE BANDWIDTH HEATMAP</text>
+    <text x="210" y="204" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="28" font-weight="700" fill="#050C1A">Team Capacity &amp; Member Utilization</text>
+    <rect x="938" y="160" width="128" height="38" rx="10" fill="#F8FAFC" stroke="#E2E6EB"/>
+    <text x="962" y="185" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="600" fill="#050C1A">This Week ▾</text>
+
+    <!-- Table Header -->
+    <line x1="132" y1="242" x2="1064" y2="242" stroke="#E2E6EB" stroke-width="1.5"/>
+    <text x="132" y="274" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="700" letter-spacing="0.8" fill="#94A3B8">TEAM MEMBER</text>
+    <text x="456" y="274" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="700" letter-spacing="0.8" fill="#94A3B8">BOOKED</text>
+    <text x="610" y="274" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="700" letter-spacing="0.8" fill="#94A3B8">UTILISATION</text>
+    <text x="932" y="274" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="700" letter-spacing="0.8" fill="#94A3B8">STATUS</text>
+    <line x1="132" y1="292" x2="1064" y2="292" stroke="#F1F5F9" stroke-width="1.5"/>
+
+    <!-- Row 1: Charlotte Hughes -->
+    <circle cx="158" cy="346" r="22" fill="#023CF8" fill-opacity="0.12"/>
+    <text x="145" y="352" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#023CF8">CH</text>
+    <text x="196" y="342" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="19" font-weight="700" fill="#050C1A">Charlotte Hughes</text>
+    <text x="196" y="365" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#64748B">Lead Product Designer</text>
+    <text x="456" y="352" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" font-weight="600" fill="#050C1A">38 / 40 h</text>
+    <rect x="610" y="339" width="240" height="14" rx="7" fill="#E2E8F0"/>
+    <rect x="610" y="339" width="228" height="14" rx="7" fill="#F59E0B"/>
+    <text x="866" y="352" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#050C1A">95%</text>
+    <rect x="932" y="328" width="124" height="34" rx="8" fill="#FFFBEB" stroke="#FDE68A"/>
+    <text x="954" y="350" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="700" fill="#B45309">At capacity</text>
+    <line x1="132" y1="398" x2="1064" y2="398" stroke="#F1F5F9" stroke-width="1.5"/>
+
+    <!-- Row 2: James Whitaker -->
+    <circle cx="158" cy="452" r="22" fill="#FEF2F2"/>
+    <text x="146" y="458" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#DC2626">JW</text>
+    <text x="196" y="448" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="19" font-weight="700" fill="#050C1A">James Whitaker</text>
+    <text x="196" y="471" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#64748B">Senior Frontend Engineer</text>
+    <text x="456" y="458" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" font-weight="600" fill="#DC2626">44 / 40 h</text>
+    <rect x="610" y="445" width="240" height="14" rx="7" fill="#E2E8F0"/>
+    <rect x="610" y="445" width="240" height="14" rx="7" fill="#EF4444"/>
+    <text x="866" y="458" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#DC2626">110%</text>
+    <rect x="932" y="434" width="124" height="34" rx="8" fill="#FEF2F2" stroke="#FECACA"/>
+    <text x="954" y="456" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="700" fill="#B91C1C">Overloaded</text>
+    <line x1="132" y1="504" x2="1064" y2="504" stroke="#F1F5F9" stroke-width="1.5"/>
+
+    <!-- Row 3: Amelia Clarke -->
+    <circle cx="158" cy="558" r="22" fill="#023CF8" fill-opacity="0.12"/>
+    <text x="146" y="564" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#023CF8">AC</text>
+    <text x="196" y="554" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="19" font-weight="700" fill="#050C1A">Amelia Clarke</text>
+    <text x="196" y="577" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#64748B">Brand Strategist</text>
+    <text x="456" y="564" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" font-weight="600" fill="#050C1A">30 / 40 h</text>
+    <rect x="610" y="551" width="240" height="14" rx="7" fill="#E2E8F0"/>
+    <rect x="610" y="551" width="180" height="14" rx="7" fill="#023CF8"/>
+    <text x="866" y="564" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#050C1A">75%</text>
+    <rect x="932" y="540" width="124" height="34" rx="8" fill="#EFF6FF" stroke="#BFDBFE"/>
+    <text x="960" y="562" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="700" fill="#023CF8">Available</text>
+    <line x1="132" y1="610" x2="1064" y2="610" stroke="#F1F5F9" stroke-width="1.5"/>
+
+    <!-- Row 4: Isla Morgan -->
+    <circle cx="158" cy="664" r="22" fill="#023CF8" fill-opacity="0.12"/>
+    <text x="148" y="670" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#023CF8">IM</text>
+    <text x="196" y="660" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="19" font-weight="700" fill="#050C1A">Isla Morgan</text>
+    <text x="196" y="683" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#64748B">QA &amp; Operations</text>
+    <text x="456" y="670" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" font-weight="600" fill="#050C1A">16 / 40 h</text>
+    <rect x="610" y="657" width="240" height="14" rx="7" fill="#E2E8F0"/>
+    <rect x="610" y="657" width="96" height="14" rx="7" fill="#40AAF8"/>
+    <text x="866" y="670" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#050C1A">40%</text>
+    <rect x="932" y="646" width="124" height="34" rx="8" fill="#EFF6FF" stroke="#BFDBFE"/>
+    <text x="960" y="668" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="700" fill="#023CF8">Available</text>
+  </g>
+
+  <!-- FLOATING SIDE CARD: Retainer Health & Tracked Hours -->
+  <g filter="url(#card-shadow-5)">
+    <rect x="1040" y="340" width="472" height="450" rx="24" fill="#050C1A" stroke="#1E293B" stroke-width="1.5"/>
+    <text x="1080" y="394" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="700" letter-spacing="1" fill="#94A3B8">RETAINER HEALTH</text>
+    <text x="1080" y="430" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="26" font-weight="700" fill="#FFFFFF">Tracked Hours Breakdown</text>
+
+    <!-- Donut Ring -->
+    <circle cx="1170" cy="540" r="64" stroke="#1E293B" stroke-width="18" fill="none"/>
+    <circle cx="1170" cy="540" r="64" stroke="#023CF8" stroke-width="18" stroke-dasharray="280 402" stroke-linecap="round" transform="rotate(-90 1170 540)" fill="none"/>
+    <circle cx="1170" cy="540" r="64" stroke="#40AAF8" stroke-width="18" stroke-dasharray="68 402" stroke-dashoffset="-290" stroke-linecap="round" transform="rotate(-90 1170 540)" fill="none"/>
+    <text x="1136" y="538" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="28" font-weight="700" fill="#FFFFFF">128h</text>
+    <text x="1142" y="560" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" fill="#94A3B8">Tracked</text>
+
+    <!-- Legend -->
+    <circle cx="1276" cy="508" r="5.5" fill="#023CF8"/>
+    <text x="1294" y="514" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" fill="#CBD5E1">Project Work</text>
+    <text x="1428" y="514" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="700" fill="#FFFFFF">84h</text>
+
+    <circle cx="1276" cy="544" r="5.5" fill="#40AAF8"/>
+    <text x="1294" y="550" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" fill="#CBD5E1">Meetings</text>
+    <text x="1428" y="550" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="700" fill="#FFFFFF">24h</text>
+
+    <circle cx="1276" cy="580" r="5.5" fill="#64748B"/>
+    <text x="1294" y="586" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" fill="#CBD5E1">Planning</text>
+    <text x="1428" y="586" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="700" fill="#FFFFFF">20h</text>
+
+    <!-- Alert Callout -->
+    <rect x="1080" y="654" width="392" height="94" rx="14" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <circle cx="1108" cy="686" r="5" fill="#023CF8"/>
+    <text x="1126" y="692" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">Early Burnout &amp; Budget Alerts</text>
+    <text x="1126" y="722" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#94A3B8">Rebalance tasks before deadlines slip</text>
+  </g>
+</svg>

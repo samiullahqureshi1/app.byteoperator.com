@@ -33,6 +33,7 @@ export const metadata: Metadata = {
 export default function AppsPage() {
   const saleLoop = appsData.find((app) => app.slug === "saleloop") || appsData[0];
   const countless = appsData.find((app) => app.slug === "countless-options");
+  const collabix = appsData.find((app) => app.slug === "collabix");
 
   return (
     <div className="relative overflow-hidden py-12 sm:py-16 md:py-20 bg-transparent">
@@ -236,7 +237,7 @@ export default function AppsPage() {
                 <div className="lg:col-span-7 order-2 lg:order-1">
                   <div className="group relative rounded-[14px] overflow-hidden border border-[#E2E6EB] hover:border-[#023CF8]/40 bg-white shadow-[0_4px_24px_rgba(0,0,0,0.04)] hover:shadow-[0_12px_36px_rgba(2,60,248,0.1)] transition-all duration-300">
                     <Image
-                      src="/images/countless-showcase.jpg"
+                      src="/images/countless-showcase-v2.jpg"
                       alt="Countless Options — Storefront Preview"
                       width={1280}
                       height={720}
@@ -361,23 +362,174 @@ export default function AppsPage() {
           </div>
         )}
 
+        {/* 2C. Third Flagship Showcase: Collabix (Standalone Web & Desktop SaaS) */}
+        {collabix && (
+          <div className="mb-14 sm:mb-18">
+            <div className="flex items-center justify-between mb-4">
+              <span className="text-xs font-semibold text-slate-500 uppercase tracking-wider">
+                Standalone Web & Desktop SaaS Platform
+              </span>
+              <span className="text-xs font-semibold text-[#050C1A] bg-slate-200/70 px-2.5 py-0.5 rounded-[4px]">
+                Agency Operations
+              </span>
+            </div>
+
+            <div className="rounded-[16px] bg-white border border-[#E2E6EB] p-6 sm:p-8 lg:p-10 shadow-[0_4px_24px_rgba(0,0,0,0.02)] hover:border-[#023CF8]/40 hover:shadow-[0_12px_36px_rgba(2,60,248,0.08)] transition-all duration-300">
+              <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+                {/* Left Column: App Information & Features */}
+                <div className="lg:col-span-5 space-y-6">
+                  <div>
+                    <div className="flex items-center gap-3.5 mb-3">
+                      <div className="relative w-12 h-12 rounded-[12px] overflow-hidden shadow-2xs shrink-0">
+                        <Image
+                          src="/images/collabix-icon.png"
+                          alt="Collabix Logo"
+                          width={48}
+                          height={48}
+                          className="w-full h-full object-contain"
+                        />
+                      </div>
+                      <div>
+                        <h2
+                          style={{
+                            fontFamily:
+                              '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
+                          }}
+                          className="text-2xl sm:text-3xl font-[600] text-[#050C1A] tracking-[-0.02em]"
+                        >
+                          Collabix
+                        </h2>
+                        <span className="text-xs font-medium text-slate-500">
+                          Web & Desktop SaaS · Agency Operations & Time Tracking
+                        </span>
+                      </div>
+                    </div>
+
+                    <p className="text-[14px] sm:text-[15px] text-[#475569] leading-relaxed">
+                      Run projects, track time with automated desktop proof of work, balance team capacity heatmaps, and collaborate with clients in real time without tool sprawl.
+                    </p>
+                  </div>
+
+                  {/* Features */}
+                  <div className="space-y-3">
+                    <div className="flex items-start gap-3">
+                      <CheckCircle2 className="w-5 h-5 text-[#023CF8] shrink-0 mt-0.5" />
+                      <div>
+                        <h4 className="text-sm font-[600] text-[#050C1A]">
+                          Kanban Boards, Milestones & Collabix AI / MCP
+                        </h4>
+                        <p className="text-xs text-slate-500 mt-0.5 leading-normal">
+                          Scaffold structured client scopes, sprint milestones, and checklists synced live with billable hours.
+                        </p>
+                      </div>
+                    </div>
+
+                    <div className="flex items-start gap-3">
+                      <CheckCircle2 className="w-5 h-5 text-[#023CF8] shrink-0 mt-0.5" />
+                      <div>
+                        <h4 className="text-sm font-[600] text-[#050C1A]">
+                          Desktop Proof of Work & Live Capacity Heatmaps
+                        </h4>
+                        <p className="text-xs text-slate-500 mt-0.5 leading-normal">
+                          10-minute work diary screenshots, idle & sleep detection, member utilization bars, and client channels.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* Status Notice */}
+                  <div className="p-2.5 rounded-[8px] bg-[#023CF8]/[0.06] border border-[#023CF8]/20 inline-flex items-center gap-2 text-xs text-[#023CF8] font-medium">
+                    <Clock className="w-3.5 h-3.5 text-[#023CF8] shrink-0" />
+                    <span>Live — Free Forever Plan Available</span>
+                  </div>
+
+                  {/* Action Buttons */}
+                  <div className="pt-2 flex flex-wrap items-center gap-3">
+                    <Link
+                      href="/apps/collabix"
+                      className="inline-flex items-center gap-2 bg-[#023CF8] hover:bg-[#0133D4] text-white text-[14px] font-medium px-5 py-2.5 rounded-[8px] shadow-[0_4px_16px_rgba(2,60,248,0.28)] hover:shadow-[0_8px_24px_rgba(2,60,248,0.38)] transition-all hover:-translate-y-0.5 select-none"
+                    >
+                      <span>Explore Collabix</span>
+                      <ArrowRight className="w-4 h-4" />
+                    </Link>
+
+                    {collabix.productWebsite && (
+                      <a
+                        href={collabix.productWebsite}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1.5 bg-white hover:bg-slate-50 border border-[#E2E6EB] hover:border-[#023CF8]/40 text-[#050C1A] hover:text-[#023CF8] text-[14px] font-medium px-4 py-2.5 rounded-[8px] shadow-2xs transition-colors"
+                      >
+                        <span>Visit thecollabix.com</span>
+                        <ExternalLink className="w-4 h-4 text-[#023CF8]" />
+                      </a>
+                    )}
+                  </div>
+                </div>
+
+                {/* Right Column: Crisp Preview Frame */}
+                <div className="lg:col-span-7">
+                  <div className="group relative rounded-[14px] overflow-hidden border border-[#E2E6EB] hover:border-[#023CF8]/40 bg-white shadow-[0_4px_24px_rgba(0,0,0,0.04)] hover:shadow-[0_12px_36px_rgba(2,60,248,0.1)] transition-all duration-300">
+                    <Image
+                      src="/images/collabix-showcase-v2.jpg"
+                      alt="Collabix — Agency Operations & Time Tracking Preview"
+                      width={1280}
+                      height={720}
+                      className="w-full h-auto object-cover group-hover:scale-[1.01] transition-transform duration-300"
+                    />
+
+                    <Link
+                      href="/apps/collabix"
+                      className="absolute inset-0 z-10"
+                      title="Click to explore Collabix"
+                    >
+                      <span className="sr-only">Explore Collabix details</span>
+                    </Link>
+                  </div>
+
+                  <div className="mt-3 flex items-center justify-between text-xs text-slate-500 px-1">
+                    <span className="flex items-center gap-1.5">
+                      <span className="w-1.5 h-1.5 rounded-full bg-[#023CF8]" />
+                      Web App + Desktop Time Tracker · Not a Shopify app
+                    </span>
+                    <Link
+                      href="/apps/collabix"
+                      className="font-medium text-slate-700 hover:text-[#023CF8] hover:underline"
+                    >
+                      Read complete case study →
+                    </Link>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        )}
+
         {/* 3. Portfolio & Development Pipeline */}
-        <div className="space-y-6">
+        <div className="space-y-8">
           <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 pb-4 border-b border-[#E2E6EB]">
             <div className="flex items-center gap-2 text-xs font-semibold text-slate-600 uppercase tracking-wider">
               <Layers className="w-4 h-4 text-[#023CF8]" />
-              <span>Full Portfolio & Development Pipeline</span>
+              <span>Complete Product Portfolio</span>
             </div>
             <span className="text-xs text-slate-400">
-              Targeted Shopify checkout, personalization & conversion tools
+              Shopify applications & standalone Web/Desktop SaaS platforms
             </span>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-7">
-            {/* Active Applications */}
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7">
+            {/* Active Applications & SaaS Platforms */}
             {appsData.map((app) => (
               <AppCard key={app.id} app={app} />
             ))}
+          </div>
+
+          {/* Upcoming Pipeline Row */}
+          <div className="pt-4">
+            <div className="text-xs font-semibold text-slate-500 uppercase tracking-wider mb-4">
+              Upcoming Development Pipeline
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-7">
 
             {/* Pipeline App 1: Checkout Extensibility & Bundles */}
             <div className="p-6 sm:p-7 rounded-[16px] bg-white border border-dashed border-slate-300 hover:border-[#023CF8]/50 hover:shadow-md transition-all flex flex-col justify-between">
@@ -443,6 +595,7 @@ export default function AppsPage() {
                 <span>Phase 3 Planning</span>
                 <span className="w-1.5 h-1.5 rounded-full bg-[#050C1A]/40" />
               </div>
+            </div>
             </div>
           </div>
         </div>

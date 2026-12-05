@@ -170,7 +170,7 @@ export function Navbar() {
                               Countless Options
                             </span>
                             <span className="text-[10px] bg-[#023CF8]/10 text-[#023CF8] font-semibold px-1.5 py-0.5 rounded-[4px] border border-[#023CF8]/25">
-                              New
+                              Product Options
                             </span>
                           </div>
                           <p className="text-[11px] text-[#5B6376] leading-relaxed mt-0.5">
@@ -179,6 +179,40 @@ export function Navbar() {
                         </div>
                       </Link>
                     </div>
+
+                    {/* Standalone SaaS Platform */}
+                    <div className="text-[11px] font-semibold uppercase tracking-wider text-slate-400 mt-2.5 mb-1.5 px-1">
+                      Web & Desktop SaaS
+                    </div>
+
+                    <Link
+                      href="/apps/collabix"
+                      onClick={() => setAppsDropdownOpen(false)}
+                      className="flex items-start gap-3 p-2.5 rounded-[10px] hover:bg-[#F7F8FA] border border-transparent hover:border-[#E3E4E6] transition-all group w-full"
+                    >
+                      <div className="relative w-10 h-10 rounded-[8px] overflow-hidden border border-[#E3E4E6] bg-white shadow-2xs shrink-0 mt-0.5 group-hover:scale-105 transition-transform">
+                        <Image
+                          src="/images/collabix-icon.png"
+                          alt="Collabix Icon"
+                          width={40}
+                          height={40}
+                          className="w-full h-full object-contain"
+                        />
+                      </div>
+                      <div className="flex-1 min-w-0">
+                        <div className="flex items-center gap-1.5">
+                          <span className="font-[600] text-slate-900 text-[13px] group-hover:text-[#023CF8] transition-colors">
+                            Collabix
+                          </span>
+                          <span className="text-[10px] bg-[#050C1A] text-white font-semibold px-1.5 py-0.5 rounded-[4px]">
+                            SaaS Platform
+                          </span>
+                        </div>
+                        <p className="text-[11px] text-[#5B6376] leading-relaxed mt-0.5">
+                          Agency operations, desktop proof of work & team capacity.
+                        </p>
+                      </div>
+                    </Link>
 
                     {/* Pipeline Apps */}
                     <div className="text-[11px] font-semibold uppercase tracking-wider text-slate-400 mt-2.5 mb-1.5 px-1">
@@ -222,7 +256,7 @@ export function Navbar() {
                         <ArrowRight className="w-3.5 h-3.5" />
                       </Link>
                       <span className="text-[11px] text-slate-400 font-medium">
-                        4 Products
+                        5 Products
                       </span>
                     </div>
                   </div>
@@ -455,7 +489,17 @@ export function Navbar() {
             >
               <span>Countless Options (Shopify)</span>
               <span className="text-[10px] bg-[#023CF8]/10 text-[#023CF8] font-semibold px-2 py-0.5 rounded-[4px] border border-[#023CF8]/25">
-                New
+                Live
+              </span>
+            </Link>
+            <Link
+              href="/apps/collabix"
+              onClick={() => setMobileMenuOpen(false)}
+              className="flex items-center justify-between px-3 py-2 rounded-xl text-sm font-semibold text-slate-800 hover:bg-slate-200/60 pl-6"
+            >
+              <span>Collabix (Web & Desktop)</span>
+              <span className="text-[10px] bg-[#050C1A] text-white font-semibold px-2 py-0.5 rounded-[4px]">
+                SaaS
               </span>
             </Link>
             <Link

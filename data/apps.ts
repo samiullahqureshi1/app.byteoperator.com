@@ -186,7 +186,7 @@ export const appsData: SoftwareApp[] = [
     shopifyStoreUrl: "https://apps.shopify.com/countless-options",
     externalActionLabel: "Install on Shopify App Store",
     iconPath: "/images/countless-options-icon.svg",
-    showcaseImage: "/images/countless-showcase.jpg",
+    showcaseImage: "/images/countless-showcase-v2.jpg",
     keyFeatures: [
       "Unlimited options: swatches, buttons, dropdowns, dates & text",
       "Conditional logic — hidden fields are never charged",
@@ -252,6 +252,93 @@ export const appsData: SoftwareApp[] = [
           "Live total calculation directly on the product page",
           "Hidden conditional fields are never charged",
           "All customer selections saved cleanly on every Shopify order",
+        ],
+      },
+    },
+  },
+  {
+    id: "collabix",
+    name: "Collabix",
+    slug: "collabix",
+    badge: "SaaS Platform",
+    tagline: "Run projects. Track time with proof of work. Manage team capacity.",
+    shortDescription:
+      "The all-in-one agency operations platform to manage client deliverables, capture desktop proof-of-work screenshots, balance workload heatmaps, and collaborate in real time without tool sprawl.",
+    description:
+      "Collabix is an independent Web & Desktop SaaS platform built by ByteOperator for modern agencies and service teams. It unifies project boards, sprint milestones, Collabix AI & MCP workflow scaffolding, lightweight desktop time tracking with 10-minute proof-of-work diaries, live capacity heatmaps, and client project channels in one workspace.",
+    platform: "Web & Desktop SaaS",
+    category: "Agency Operations & Time Tracking",
+    status: "live",
+    statusText: "Live — Free Forever Plan Available",
+    productWebsite: "https://thecollabix.com/",
+    externalActionLabel: "Visit Collabix",
+    iconPath: "/images/collabix-icon.png",
+    showcaseImage: "/images/collabix-showcase-v2.jpg",
+    keyFeatures: [
+      "Kanban boards, sprint milestones, subtasks, checklists & intake forms",
+      "Desktop time tracker with 10-min proof-of-work screenshots & work diary",
+      "Live team capacity heatmaps, utilization tracking & retainer health",
+      "Collabix AI & Model Context Protocol (MCP) project scaffolding",
+      "Real-time direct chat, project channels & role-based client access",
+      "Idle & sleep detection with automatic active & overtime tracking",
+    ],
+    detailedFeatures: [
+      {
+        title: "Agency Command Center",
+        description:
+          "Monitor active projects, open tasks, logged hours, available team capacity, project status breakdowns, and recent activity from one executive dashboard.",
+      },
+      {
+        title: "Kanban Boards, Milestones & Collabix AI / MCP",
+        description:
+          "Turn client scopes into structured sprint roadmaps, Kanban pipelines, and checklists in seconds with built-in Collabix AI and Model Context Protocol (MCP) agents.",
+      },
+      {
+        title: "Lightweight Desktop Tracker & Proof of Work",
+        description:
+          "Track billable hours automatically via the native desktop app with 10-minute work diary screenshots, idle & sleep detection, and active/overtime breakdowns.",
+      },
+      {
+        title: "Live Team Capacity & Workload Heatmaps",
+        description:
+          "Spot overloaded team members, upcoming burnout risks, overdue milestones, and retainer budget overruns before they affect client delivery.",
+      },
+      {
+        title: "Client Collaboration & Scoped Project Channels",
+        description:
+          "Collaborate with clients and guests inside dedicated project channels with granular role-based permissions and transparent proof-of-work billing confidence.",
+      },
+      {
+        title: "All-in-One Workspace Without Tool Sprawl",
+        description:
+          "Replace separate task trackers, time apps, capacity spreadsheets, and client chat tools with one cohesive web and desktop operations platform.",
+      },
+    ],
+    corePanels: {
+      panel1: {
+        title: "Structure Every Project",
+        subtitle: "Kanban, Milestones & AI Scaffolding",
+        description:
+          "Organize client deliverables with agile Kanban boards, sprint milestones, checklists, and Collabix AI / MCP agents that scaffold structured plans in seconds.",
+        badge: "Project Delivery",
+        points: [
+          "Kanban boards, custom stage pipelines, subtasks & checklists",
+          "Sprint milestones synced directly with tracked billable hours",
+          "Collabix AI & MCP agents for instant scope-to-plan scaffolding",
+          "Client intake forms and live deliverable approval workflows",
+        ],
+      },
+      panel2: {
+        title: "Proof of Work & Capacity",
+        subtitle: "Desktop Tracker & Workload Heatmaps",
+        description:
+          "Give clients 100% billing transparency while keeping your agency balanced with real-time bandwidth heatmaps and automated desktop work diaries.",
+        badge: "Operations & Billing",
+        points: [
+          "Lightweight desktop tracker with 10-minute proof screenshots",
+          "Automatic idle & sleep detection plus active/overtime tracking",
+          "Weekly team capacity heatmaps showing booked vs. available hours",
+          "Dedicated project channels & granular client/guest permissions",
         ],
       },
     },
