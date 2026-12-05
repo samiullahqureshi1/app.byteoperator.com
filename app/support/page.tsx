@@ -99,6 +99,16 @@ const faqs = [
     q: "Will SpeedifyAI improve both mobile and desktop Core Web Vitals?",
     a: "Yes. SpeedifyAI diagnoses both mobile and desktop templates independently, prioritizing fixes that improve Largest Contentful Paint (LCP), smooth out storefront navigation, strengthen organic SEO visibility, and keep shoppers active through add-to-cart.",
   },
+  {
+    category: "Store Audits & Schema",
+    q: "Does AI Vision Audit require access to my Shopify admin or a credit card?",
+    a: "No. You can run a free Shopify store audit at https://www.aivisionaudit.com/ simply by entering your store URL and confirming your email—no credit card and no access to your Shopify admin is required.",
+  },
+  {
+    category: "Store Audits & Schema",
+    q: "What does AI Vision Audit check in a store report?",
+    a: "AI Vision Audit runs 258 on-page and technical checks covering Site Health, mobile and desktop Core Web Vitals, broken metadata, sitemap and canonical diagnostics, Google and ChatGPT AI search visibility, prioritized Shopify fix steps, and Google-compliant JSON-LD schema markup validation.",
+  },
 ];
 
 export default function SupportPage() {
@@ -113,6 +123,7 @@ export default function SupportPage() {
     "Collabix SaaS",
     "Lead Automation",
     "SEO & Speed",
+    "Store Audits & Schema",
     "Architecture & Speed",
     "Billing & Testing",
     "Subscriptions",
@@ -446,6 +457,41 @@ export default function SupportPage() {
                   className="text-slate-600 hover:text-[#050C1A] flex items-center gap-1"
                 >
                   <span>Install from Shopify App Store</span>
+                  <ExternalLink className="w-3.5 h-3.5" />
+                </a>
+              </div>
+            </div>
+          )}
+
+          {selectedProduct === "aivisionaudit" && (
+            <div className="space-y-3">
+              <div className="flex flex-wrap items-center gap-3">
+                <span className="text-sm font-[600] text-slate-900">
+                  AI Vision Audit — Shopify Store SEO, Speed &amp; Schema Audit Platform
+                </span>
+                <span className="text-xs font-medium text-[#023CF8] bg-[#023CF8]/[0.08] border border-[#023CF8]/20 px-2.5 py-0.5 rounded-[4px] inline-flex items-center gap-1.5">
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#023CF8]" />
+                  Web SaaS · Free Audit Available
+                </span>
+              </div>
+              <p className="text-[14px] text-[#5B6376] leading-relaxed max-w-3xl">
+                Run 258 on-page, Core Web Vitals, AI search visibility, and JSON-LD schema checks on any Shopify store—with prioritized Shopify fix steps, audit comparisons, and zero Shopify admin access required.
+              </p>
+              <div className="pt-2 flex flex-wrap gap-4 text-xs font-semibold">
+                <Link
+                  href="/apps/aivisionaudit"
+                  className="text-[#023CF8] hover:text-[#0133D4] flex items-center gap-1"
+                >
+                  <span>View Case Study</span>
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </Link>
+                <a
+                  href="https://www.aivisionaudit.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-slate-600 hover:text-[#050C1A] flex items-center gap-1"
+                >
+                  <span>Visit aivisionaudit.com</span>
                   <ExternalLink className="w-3.5 h-3.5" />
                 </a>
               </div>

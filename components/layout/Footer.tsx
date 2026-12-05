@@ -117,6 +117,17 @@ export function Footer() {
                 </li>
                 <li>
                   <Link
+                    href="/apps/aivisionaudit"
+                    className="hover:text-white transition-colors inline-flex items-center gap-1.5"
+                  >
+                    <span className="text-slate-300">AI Vision Audit</span>
+                    <span className="text-[10px] bg-[#023CF8]/15 text-[#40AAF8] font-medium px-1.5 py-0.5 rounded-[4px] border border-[#023CF8]/30">
+                      SEO Audit
+                    </span>
+                  </Link>
+                </li>
+                <li>
+                  <Link
                     href="/apps"
                     className="hover:text-white transition-colors text-slate-300 font-medium pt-1 block"
                   >

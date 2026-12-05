@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" fill="none">
+  <defs>
+    <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#CBD5E1" opacity="0.55" />
+    </pattern>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#050C1A" flood-opacity="0.07" />
+    </filter>
+    <mask id="logoNotch1">
+      <rect x="0" y="0" width="40" height="40" fill="white" />
+      <circle cx="30" cy="10" r="9.5" fill="black" />
+    </mask>
+  </defs>
+
+  <rect width="1600" height="900" fill="#F7F8FA" />
+  <rect width="1600" height="900" fill="url(#dotGrid)" />
+
+  <!-- Top Header -->
+  <g transform="translate(88, 58)">
+    <g transform="translate(0, 0)">
+      <rect x="0" y="0" width="40" height="40" rx="9" fill="#FFFFFF" stroke="#E2E6EB" />
+      <rect x="5" y="11" width="24.5" height="24.5" rx="6" fill="#09172A" mask="url(#logoNotch1)" />
+      <circle cx="30" cy="10" r="5" fill="#2962FF" />
+    </g>
+    <text x="54" y="27" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="22" font-weight="700" fill="#050C1A">AI Vision Audit</text>
+    <rect x="236" y="4" width="290" height="32" rx="16" fill="#EFF4FF" stroke="#023CF8" stroke-opacity="0.25" />
+    <text x="381" y="25" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#023CF8">SPEED, VISIBILITY &amp; TRUST REPORT</text>
+  </g>
+
+  <!-- LEFT CARD: BEFORE AUDIT REPORT (58/100) -->
+  <g transform="translate(88, 134)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="664" height="690" rx="22" fill="#FFFFFF" stroke="#E2E6EB" stroke-width="2" />
+    <rect x="0" y="0" width="664" height="128" rx="22" fill="#F8FAFC" />
+    <line x1="0" y1="128" x2="664" y2="128" stroke="#E2E6EB" stroke-width="1.5" />
+
+    <text x="36" y="44" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#64748B">EXAMPLE FREE REPORT</text>
+    <text x="36" y="88" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="28" font-weight="700" fill="#050C1A">yourstore.com</text>
+
+    <text x="628" y="64" text-anchor="end" font-family="system-ui, sans-serif" font-size="42" font-weight="800" fill="#050C1A">58<tspan font-size="22" font-weight="600" fill="#94A3B8">/100</tspan></text>
+    <rect x="460" y="78" width="168" height="32" rx="8" fill="#FEF3C7" stroke="#FDE68A" />
+    <text x="544" y="99" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#B45309">Needs Improvement</text>
+
+    <!-- Diagnostic Rows matching Screenshot -->
+    <g transform="translate(36, 162)">
+      <!-- Row 1 -->
+      <rect x="0" y="0" width="592" height="96" rx="14" fill="#FFF5F5" stroke="#FECACA" stroke-width="1.5" />
+      <circle cx="34" cy="48" r="15" fill="#FEE2E2" />
+      <text x="34" y="54" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#DC2626">✕</text>
+      <text x="66" y="42" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#050C1A">Your main content takes 4.1 s to appear on phones</text>
+      <text x="66" y="68" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#64748B">Slow mobile Largest Contentful Paint pushes shoppers to bounce.</text>
+
+      <!-- Row 2 -->
+      <rect x="0" y="116" width="592" height="96" rx="14" fill="#FFF5F5" stroke="#FECACA" stroke-width="1.5" />
+      <circle cx="34" cy="164" r="15" fill="#FEE2E2" />
+      <text x="34" y="170" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#DC2626">✕</text>
+      <text x="66" y="158" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#050C1A">This product page has no description for Google</text>
+      <text x="66" y="184" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#64748B">Missing SEO metadata hides products from search &amp; shopping queries.</text>
+
+      <!-- Row 3 -->
+      <rect x="0" y="232" width="592" height="96" rx="14" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1.5" />
+      <circle cx="34" cy="280" r="15" fill="#FEF3C7" />
+      <text x="34" y="286" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#D97706">!</text>
+      <text x="66" y="274" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#050C1A">Not every image has a description for screen readers</text>
+      <text x="66" y="300" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#64748B">Missing alt attributes hurt accessibility trust and image SEO.</text>
+
+      <!-- Row 4 -->
+      <rect x="0" y="348" width="592" height="96" rx="14" fill="#F0FDF4" stroke="#BBF7D0" stroke-width="1.5" />
+      <circle cx="34" cy="396" r="15" fill="#DCFCE7" />
+      <text x="34" y="402" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#16A34A">✓</text>
+      <text x="66" y="390" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#050C1A">ChatGPT’s search can show your store.</text>
+      <text x="66" y="416" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#64748B">AI crawler access verified for generative search discovery.</text>
+    </g>
+
+    <text x="36" y="654" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#64748B">Plain-English diagnostics — zero developer jargon required</text>
+  </g>
+
+  <!-- CENTER ARROW CONNECTOR -->
+  <g transform="translate(768, 434)">
+    <circle cx="32" cy="32" r="32" fill="#023CF8" />
+    <path d="M21 32H43M35 23L44 32L35 41" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+
+  <!-- RIGHT CARD: AFTER GUIDED SHOPIFY FIXES (94/100) -->
+  <g transform="translate(848, 134)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="664" height="690" rx="22" fill="#050C1A" stroke="#1E293B" stroke-width="2" />
+    <rect x="0" y="0" width="664" height="128" rx="22" fill="#0B1736" />
+    <line x1="0" y1="128" x2="664" y2="128" stroke="#1E293B" stroke-width="1.5" />
+
+    <text x="36" y="44" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#60A5FA">AFTER AI VISION AUDIT FIXES</text>
+    <text x="36" y="88" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="28" font-weight="700" fill="#FFFFFF">Store Ready to Convert</text>
+
+    <text x="628" y="64" text-anchor="end" font-family="system-ui, sans-serif" font-size="42" font-weight="800" fill="#FFFFFF">94<tspan font-size="22" font-weight="600" fill="#64748B">/100</tspan></text>
+    <rect x="478" y="78" width="150" height="32" rx="8" fill="#023CF8" />
+    <text x="553" y="99" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">Healthy Store ✓</text>
+
+    <!-- 3 Pillar Cards -->
+    <g transform="translate(36, 162)">
+      <!-- Pillar 1 -->
+      <rect x="0" y="0" width="592" height="136" rx="16" fill="#0F1B33" stroke="#1E3A8A" stroke-width="1.5" />
+      <rect x="22" y="20" width="110" height="26" rx="6" fill="#023CF8" />
+      <text x="77" y="38" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">01 · SPEED</text>
+      <text x="22" y="78" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="21" font-weight="700" fill="#FFFFFF">Mobile LCP improved from 4.1s → 1.3s</text>
+      <text x="22" y="108" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14.5" fill="#94A3B8">Hero images optimized and render-blocking scripts deferred cleanly.</text>
+
+      <!-- Pillar 2 -->
+      <rect x="0" y="158" width="592" height="136" rx="16" fill="#0F1B33" stroke="#1E3A8A" stroke-width="1.5" />
+      <rect x="22" y="178" width="150" height="26" rx="6" fill="#023CF8" />
+      <text x="97" y="196" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">02 · VISIBILITY</text>
+      <text x="22" y="236" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="21" font-weight="700" fill="#FFFFFF">Visible in Google &amp; AI Search (ChatGPT)</text>
+      <text x="22" y="266" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14.5" fill="#94A3B8">Complete product meta descriptions, clean sitemaps, and valid JSON-LD.</text>
+
+      <!-- Pillar 3 -->
+      <rect x="0" y="316" width="592" height="136" rx="16" fill="#0F1B33" stroke="#1E3A8A" stroke-width="1.5" />
+      <rect x="22" y="336" width="136" height="26" rx="6" fill="#023CF8" />
+      <text x="90" y="354" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">03 · TRUST</text>
+      <text x="22" y="394" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="21" font-weight="700" fill="#FFFFFF">100% Accessible &amp; Buyer-Ready Pages</text>
+      <text x="22" y="424" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14.5" fill="#94A3B8">Descriptive alt text, crisp mobile UX, and zero broken buyer touchpoints.</text>
+    </g>
+
+    <text x="36" y="654" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#94A3B8">Re-audit anytime to compare score improvements side-by-side</text>
+  </g>
+</svg>

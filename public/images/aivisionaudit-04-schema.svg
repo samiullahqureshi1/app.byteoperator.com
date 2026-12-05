@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" fill="none">
+  <defs>
+    <pattern id="dotGrid4" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#CBD5E1" opacity="0.55" />
+    </pattern>
+    <filter id="cardShadow4" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#050C1A" flood-opacity="0.08" />
+    </filter>
+    <mask id="logoNotch4">
+      <rect x="0" y="0" width="40" height="40" fill="white" />
+      <circle cx="30" cy="10" r="9.5" fill="black" />
+    </mask>
+  </defs>
+
+  <rect width="1600" height="900" fill="#F7F8FA" />
+  <rect width="1600" height="900" fill="url(#dotGrid4)" />
+
+  <!-- Top Header -->
+  <g transform="translate(80, 52)">
+    <rect x="0" y="0" width="40" height="40" rx="9" fill="#FFFFFF" stroke="#E2E6EB" />
+    <rect x="5" y="11" width="24.5" height="24.5" rx="6" fill="#09172A" mask="url(#logoNotch4)" />
+    <circle cx="30" cy="10" r="5" fill="#2962FF" />
+    <text x="54" y="27" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="22" font-weight="700" fill="#050C1A">AI Vision Audit</text>
+    <rect x="236" y="4" width="338" height="32" rx="16" fill="#EFF4FF" stroke="#023CF8" stroke-opacity="0.25" />
+    <text x="405" y="25" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#023CF8">SCHEMA MARKUP &amp; RICH SNIPPETS ENGINE</text>
+  </g>
+
+  <!-- LEFT: INSTANT JSON-LD GENERATOR -->
+  <g transform="translate(80, 124)" filter="url(#cardShadow4)">
+    <rect x="0" y="0" width="760" height="714" rx="22" fill="#050C1A" stroke="#1E293B" stroke-width="2" />
+
+    <g transform="translate(36, 36)">
+      <text x="0" y="22" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">Instant JSON-LD Generator</text>
+      <text x="0" y="48" font-family="system-ui, sans-serif" font-size="14" fill="#94A3B8">Generate Google-compliant structured data for Shopify stores in one click</text>
+
+      <!-- Schema Type Pills -->
+      <g transform="translate(0, 74)">
+        <rect x="0" y="0" width="114" height="38" rx="10" fill="#023CF8" />
+        <text x="57" y="24" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">Product</text>
+
+        <rect x="126" y="0" width="90" height="38" rx="10" fill="#0F1B33" stroke="#1E293B" />
+        <text x="171" y="24" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13.5" font-weight="600" fill="#CBD5E1">FAQ</text>
+
+        <rect x="228" y="0" width="144" height="38" rx="10" fill="#0F1B33" stroke="#1E293B" />
+        <text x="300" y="24" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13.5" font-weight="600" fill="#CBD5E1">Organization</text>
+
+        <rect x="384" y="0" width="106" height="38" rx="10" fill="#0F1B33" stroke="#1E293B" />
+        <text x="437" y="24" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13.5" font-weight="600" fill="#CBD5E1">Article</text>
+
+        <rect x="502" y="0" width="156" height="38" rx="10" fill="#0F1B33" stroke="#1E293B" />
+        <text x="580" y="24" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13.5" font-weight="600" fill="#CBD5E1">Local Business</text>
+      </g>
+
+      <!-- Code Editor Box -->
+      <rect x="0" y="136" width="688" height="456" rx="16" fill="#0B1325" stroke="#1E3A8A" stroke-width="1.5" />
+      <rect x="0" y="136" width="688" height="44" rx="16" fill="#0F1B33" />
+      <text x="20" y="163" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" fill="#60A5FA">product-schema.jsonld</text>
+      <rect x="562" y="145" width="110" height="26" rx="6" fill="#023CF8" />
+      <text x="617" y="162" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">Copy Script</text>
+
+      <!-- Formatted JSON-LD Lines -->
+      <g transform="translate(24, 210)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">
+        <text x="0" y="0" fill="#94A3B8">{</text>
+        <text x="20" y="28" fill="#60A5FA">&quot;@context&quot;<tspan fill="#94A3B8">: </tspan><tspan fill="#34D399">&quot;https://schema.org&quot;</tspan><tspan fill="#94A3B8">,</tspan></text>
+        <text x="20" y="56" fill="#60A5FA">&quot;@type&quot;<tspan fill="#94A3B8">: </tspan><tspan fill="#34D399">&quot;Product&quot;</tspan><tspan fill="#94A3B8">,</tspan></text>
+        <text x="20" y="84" fill="#60A5FA">&quot;name&quot;<tspan fill="#94A3B8">: </tspan><tspan fill="#34D399">&quot;Artisan Ceramic Pour-Over Set&quot;</tspan><tspan fill="#94A3B8">,</tspan></text>
+        <text x="20" y="112" fill="#60A5FA">&quot;brand&quot;<tspan fill="#94A3B8">: { </tspan><tspan fill="#60A5FA">&quot;@type&quot;</tspan><tspan fill="#94A3B8">: </tspan><tspan fill="#34D399">&quot;Brand&quot;</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#60A5FA">&quot;name&quot;</tspan><tspan fill="#94A3B8">: </tspan><tspan fill="#34D399">&quot;YourStore&quot;</tspan><tspan fill="#94A3B8"> },</tspan></text>
+        <text x="20" y="140" fill="#60A5FA">&quot;offers&quot;<tspan fill="#94A3B8">: {</tspan></text>
+        <text x="44" y="168" fill="#60A5FA">&quot;@type&quot;<tspan fill="#94A3B8">: </tspan><tspan fill="#34D399">&quot;Offer&quot;</tspan><tspan fill="#94A3B8">,</tspan></text>
+        <text x="44" y="196" fill="#60A5FA">&quot;priceCurrency&quot;<tspan fill="#94A3B8">: </tspan><tspan fill="#34D399">&quot;USD&quot;</tspan><tspan fill="#94A3B8">,</tspan></text>
+        <text x="44" y="224" fill="#60A5FA">&quot;price&quot;<tspan fill="#94A3B8">: </tspan><tspan fill="#FBBF24">&quot;89.00&quot;</tspan><tspan fill="#94A3B8">,</tspan></text>
+        <text x="44" y="252" fill="#60A5FA">&quot;availability&quot;<tspan fill="#94A3B8">: </tspan><tspan fill="#34D399">&quot;https://schema.org/InStock&quot;</tspan></text>
+        <text x="20" y="280" fill="#94A3B8">},</text>
+        <text x="20" y="308" fill="#60A5FA">&quot;aggregateRating&quot;<tspan fill="#94A3B8">: { </tspan><tspan fill="#60A5FA">&quot;ratingValue&quot;</tspan><tspan fill="#94A3B8">: </tspan><tspan fill="#FBBF24">&quot;4.9&quot;</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#60A5FA">&quot;reviewCount&quot;</tspan><tspan fill="#94A3B8">: </tspan><tspan fill="#FBBF24">&quot;184&quot;</tspan><tspan fill="#94A3B8"> }</tspan></text>
+        <text x="0" y="336" fill="#94A3B8">}</text>
+      </g>
+
+      <!-- Footer Strip -->
+      <text x="0" y="626" font-family="system-ui, sans-serif" font-size="13.5" fill="#94A3B8">Ready to paste into Shopify theme templates or validate live store URLs</text>
+    </g>
+  </g>
+
+  <!-- RIGHT: LIVE VALIDATOR + GOOGLE & AI RICH SNIPPET PREVIEW -->
+  <g transform="translate(876, 124)" filter="url(#cardShadow4)">
+    <!-- Live Validator Card -->
+    <rect x="0" y="0" width="644" height="330" rx="22" fill="#FFFFFF" stroke="#E2E6EB" stroke-width="2" />
+    <g transform="translate(32, 34)">
+      <rect x="0" y="0" width="236" height="30" rx="15" fill="#ECFDF5" stroke="#A7F3D0" />
+      <text x="118" y="20" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#059669">LIVE SYNTAX &amp; SCHEMA VALIDATOR</text>
+
+      <text x="0" y="70" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="24" font-weight="700" fill="#050C1A">Google Rich Results Eligible</text>
+      <text x="0" y="98" font-family="system-ui, sans-serif" font-size="14.5" fill="#64748B">0 Syntax Errors · 0 Missing Required Properties · AI Search Ready</text>
+
+      <g transform="translate(0, 124)">
+        <rect x="0" y="0" width="580" height="44" rx="10" fill="#F8FAFC" stroke="#E2E6EB" />
+        <text x="18" y="27" font-family="system-ui, sans-serif" font-size="14.5" font-weight="600" fill="#050C1A">Valid JSON-LD Syntax &amp; Context</text>
+        <text x="560" y="27" text-anchor="end" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#10B981">VALID ✓</text>
+
+        <rect x="0" y="56" width="580" height="44" rx="10" fill="#F8FAFC" stroke="#E2E6EB" />
+        <text x="18" y="83" font-family="system-ui, sans-serif" font-size="14.5" font-weight="600" fill="#050C1A">Product Price, Availability &amp; Reviews</text>
+        <text x="560" y="83" text-anchor="end" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#10B981">DETECTED ✓</text>
+
+        <rect x="0" y="112" width="580" height="44" rx="10" fill="#EFF4FF" stroke="#023CF8" stroke-opacity="0.3" />
+        <text x="18" y="139" font-family="system-ui, sans-serif" font-size="14.5" font-weight="700" fill="#023CF8">AI Shopping &amp; LLM Entity Understanding</text>
+        <text x="560" y="139" text-anchor="end" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#023CF8">OPTIMIZED ✓</text>
+      </g>
+    </g>
+
+    <!-- Rich Snippet Preview Card -->
+    <rect x="0" y="358" width="644" height="356" rx="22" fill="#FFFFFF" stroke="#023CF8" stroke-opacity="0.35" stroke-width="2" />
+    <g transform="translate(32, 392)">
+      <text x="0" y="14" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#023CF8">SEARCH &amp; AI RICH SNIPPET PREVIEW</text>
+      <text x="0" y="52" font-family="system-ui, sans-serif" font-size="13.5" fill="#475569">https://yourstore.com › products › ceramic-pour-over-set</text>
+      <text x="0" y="86" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="22" font-weight="700" fill="#023CF8">Artisan Ceramic Pour-Over Set — YourStore</text>
+
+      <!-- Rating + Price + Stock Row -->
+      <text x="0" y="118" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#F59E0B">★★★★★</text>
+      <text x="92" y="118" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#334155">4.9 (184 reviews)  ·  $89.00  ·  </text>
+      <text x="312" y="118" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#059669">In stock</text>
+
+      <text x="0" y="152" font-family="system-ui, sans-serif" font-size="14.5" fill="#475569">Handcrafted stoneware coffee dripper and carafe engineered for</text>
+      <text x="0" y="176" font-family="system-ui, sans-serif" font-size="14.5" fill="#475569">clean extraction. Free express shipping &amp; 30-day guarantee.</text>
+
+      <!-- AI Search Citation Pill -->
+      <rect x="0" y="206" width="580" height="82" rx="14" fill="#F8FAFC" stroke="#E2E6EB" />
+      <rect x="18" y="224" width="128" height="24" rx="6" fill="#050C1A" />
+      <text x="82" y="240" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">AI SEARCH READY</text>
+      <text x="160" y="241" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#050C1A">Recommended cleanly in Google &amp; ChatGPT Search</text>
+      <text x="18" y="268" font-family="system-ui, sans-serif" font-size="13" fill="#64748B">Structured pricing, reviews, and availability readable by modern AI engines.</text>
+    </g>
+  </g>
+</svg>

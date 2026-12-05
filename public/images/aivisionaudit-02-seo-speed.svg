@@ -1,0 +1,188 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" fill="none">
+  <defs>
+    <pattern id="dotGrid2" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#CBD5E1" opacity="0.55" />
+    </pattern>
+    <filter id="cardShadow2" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#050C1A" flood-opacity="0.08" />
+    </filter>
+    <mask id="logoNotch2">
+      <rect x="0" y="0" width="36" height="36" fill="white" />
+      <circle cx="27" cy="9" r="8.5" fill="black" />
+    </mask>
+  </defs>
+
+  <rect width="1600" height="900" fill="#F7F8FA" />
+  <rect width="1600" height="900" fill="url(#dotGrid2)" />
+
+  <!-- Main Workspace Container -->
+  <rect x="64" y="54" width="1472" height="792" rx="22" fill="#FFFFFF" stroke="#E2E6EB" stroke-width="2" filter="url(#cardShadow2)" />
+
+  <!-- Left Sidebar -->
+  <path d="M64 76C64 63.85 73.85 54 86 54H330V846H86C73.85 846 64 836.15 64 824V76Z" fill="#050C1A" />
+  <g transform="translate(92, 84)">
+    <rect x="0" y="0" width="36" height="36" rx="8" fill="#FFFFFF" />
+    <rect x="5" y="10" width="22" height="22" rx="5.5" fill="#09172A" mask="url(#logoNotch2)" />
+    <circle cx="27" cy="9" r="4.6" fill="#2962FF" />
+    <text x="48" y="25" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">AI Vision Audit</text>
+  </g>
+
+  <!-- Sidebar Nav Items -->
+  <g transform="translate(86, 162)">
+    <text x="12" y="14" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#64748B">OVERVIEW</text>
+    <rect x="0" y="28" width="222" height="44" rx="10" fill="#023CF8" />
+    <text x="18" y="56" font-family="system-ui, sans-serif" font-size="14.5" font-weight="600" fill="#FFFFFF">Performance &amp; Health</text>
+
+    <text x="12" y="112" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#64748B">258 TECHNICAL CHECKS</text>
+    <rect x="0" y="128" width="222" height="40" rx="10" fill="#0F1B33" />
+    <text x="18" y="153" font-family="system-ui, sans-serif" font-size="14" font-weight="500" fill="#E2E8F0">Page Speed &amp; Vitals</text>
+    <text x="206" y="153" text-anchor="end" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#60A5FA">72</text>
+
+    <text x="18" y="198" font-family="system-ui, sans-serif" font-size="14" font-weight="500" fill="#94A3B8">Technical SEO Core</text>
+    <text x="206" y="198" text-anchor="end" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#94A3B8">68</text>
+
+    <text x="18" y="242" font-family="system-ui, sans-serif" font-size="14" font-weight="500" fill="#94A3B8">Crawlability</text>
+    <text x="206" y="242" text-anchor="end" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#94A3B8">34</text>
+
+    <text x="18" y="286" font-family="system-ui, sans-serif" font-size="14" font-weight="500" fill="#94A3B8">Indexability &amp; Sitemap</text>
+    <text x="206" y="286" text-anchor="end" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#94A3B8">41</text>
+
+    <text x="18" y="330" font-family="system-ui, sans-serif" font-size="14" font-weight="500" fill="#94A3B8">Redirects &amp; Canonicals</text>
+    <text x="206" y="330" text-anchor="end" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#94A3B8">25</text>
+
+    <text x="18" y="374" font-family="system-ui, sans-serif" font-size="14" font-weight="500" fill="#94A3B8">Schema &amp; AI Search</text>
+    <text x="206" y="374" text-anchor="end" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#94A3B8">18</text>
+
+    <rect x="0" y="546" width="222" height="92" rx="12" fill="#0F1B33" stroke="#1E3A8A" />
+    <text x="16" y="576" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Built for Agencies</text>
+    <text x="16" y="598" font-family="system-ui, sans-serif" font-size="12" fill="#94A3B8">PDF, CSV &amp; shareable</text>
+    <text x="16" y="616" font-family="system-ui, sans-serif" font-size="12" fill="#94A3B8">client audit reports.</text>
+  </g>
+
+  <!-- Main Content Panel -->
+  <g transform="translate(366, 84)">
+    <text x="0" y="26" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="26" font-weight="700" fill="#050C1A">Complete SEO &amp; Speed Audit Report</text>
+    <text x="0" y="54" font-family="system-ui, sans-serif" font-size="14.5" fill="#64748B">Desktop &amp; Mobile Benchmarks  ·  258 On-Page &amp; Technical Checks  ·  Sitemap &amp; Canonical Diagnostics</text>
+
+    <!-- Action Pills -->
+    <rect x="850" y="8" width="90" height="36" rx="8" fill="#F8FAFC" stroke="#E2E6EB" />
+    <text x="895" y="31" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#334155">PDF</text>
+    <rect x="950" y="8" width="96" height="36" rx="8" fill="#F8FAFC" stroke="#E2E6EB" />
+    <text x="998" y="31" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#334155">Export</text>
+    <rect x="1056" y="8" width="84" height="36" rx="8" fill="#023CF8" />
+    <text x="1098" y="31" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF">Share</text>
+
+    <!-- 4 Large Metric Cards -->
+    <g transform="translate(0, 84)">
+      <!-- Site Health -->
+      <rect x="0" y="0" width="270" height="218" rx="16" fill="#FFFFFF" stroke="#E2E6EB" stroke-width="1.5" />
+      <text x="22" y="34" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#475569">Site Health</text>
+      <text x="22" y="82" font-family="system-ui, sans-serif" font-size="40" font-weight="800" fill="#050C1A">88%</text>
+      <text x="116" y="78" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#10B981">+4.8% vs last</text>
+      <rect x="22" y="102" width="226" height="8" rx="4" fill="#E2E8F0" />
+      <rect x="22" y="102" width="198" height="8" rx="4" fill="#023CF8" />
+      <text x="22" y="142" font-family="system-ui, sans-serif" font-size="13" fill="#64748B">Passed checks</text>
+      <text x="248" y="142" text-anchor="end" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#050C1A">212</text>
+      <text x="22" y="168" font-family="system-ui, sans-serif" font-size="13" fill="#64748B">Warnings</text>
+      <text x="248" y="168" text-anchor="end" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#D97706">37</text>
+      <text x="22" y="194" font-family="system-ui, sans-serif" font-size="13" fill="#64748B">Errors</text>
+      <text x="248" y="194" text-anchor="end" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#DC2626">9</text>
+
+      <!-- Crawled Pages -->
+      <rect x="290" y="0" width="270" height="218" rx="16" fill="#FFFFFF" stroke="#E2E6EB" stroke-width="1.5" />
+      <text x="312" y="34" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#475569">Crawled Pages</text>
+      <text x="312" y="82" font-family="system-ui, sans-serif" font-size="40" font-weight="800" fill="#050C1A">150</text>
+      <text x="394" y="78" font-family="system-ui, sans-serif" font-size="13.5" font-weight="600" fill="#64748B">100% crawled</text>
+      <rect x="312" y="102" width="226" height="8" rx="4" fill="#E2E8F0" />
+      <rect x="312" y="102" width="226" height="8" rx="4" fill="#050C1A" />
+      <text x="312" y="142" font-family="system-ui, sans-serif" font-size="13" fill="#64748B">Healthy pages</text>
+      <text x="538" y="142" text-anchor="end" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#10B981">116</text>
+      <text x="312" y="168" font-family="system-ui, sans-serif" font-size="13" fill="#64748B">Pages with issues</text>
+      <text x="538" y="168" text-anchor="end" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#D97706">32</text>
+      <text x="312" y="194" font-family="system-ui, sans-serif" font-size="13" fill="#64748B">Broken pages (4xx/5xx)</text>
+      <text x="538" y="194" text-anchor="end" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#DC2626">2</text>
+
+      <!-- Indexability -->
+      <rect x="580" y="0" width="270" height="218" rx="16" fill="#FFFFFF" stroke="#E2E6EB" stroke-width="1.5" />
+      <text x="602" y="34" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#475569">Indexability</text>
+      <text x="602" y="82" font-family="system-ui, sans-serif" font-size="40" font-weight="800" fill="#050C1A">94%</text>
+      <text x="696" y="78" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#10B981">+3.2% vs last</text>
+      <rect x="602" y="102" width="226" height="8" rx="4" fill="#E2E8F0" />
+      <rect x="602" y="102" width="212" height="8" rx="4" fill="#10B981" />
+      <text x="602" y="142" font-family="system-ui, sans-serif" font-size="13" fill="#64748B">Indexable pages</text>
+      <text x="828" y="142" text-anchor="end" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#10B981">141</text>
+      <text x="602" y="168" font-family="system-ui, sans-serif" font-size="13" fill="#64748B">Canonical mismatches</text>
+      <text x="828" y="168" text-anchor="end" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#D97706">7</text>
+      <text x="602" y="194" font-family="system-ui, sans-serif" font-size="13" fill="#64748B">Blocked by robots.txt</text>
+      <text x="828" y="194" text-anchor="end" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#050C1A">2</text>
+
+      <!-- Core Web Vitals -->
+      <rect x="870" y="0" width="270" height="218" rx="16" fill="#FFFFFF" stroke="#023CF8" stroke-opacity="0.35" stroke-width="1.5" />
+      <text x="892" y="34" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#023CF8">Performance (CWV)</text>
+      <text x="892" y="82" font-family="system-ui, sans-serif" font-size="40" font-weight="800" fill="#023CF8">81%</text>
+      <text x="982" y="78" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#10B981">+8.7% gain</text>
+      <rect x="892" y="102" width="226" height="8" rx="4" fill="#E2E8F0" />
+      <rect x="892" y="102" width="184" height="8" rx="4" fill="#023CF8" />
+      <text x="892" y="142" font-family="system-ui, sans-serif" font-size="13" fill="#64748B">LCP (Largest Contentful)</text>
+      <text x="1118" y="142" text-anchor="end" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#10B981">1.4s</text>
+      <text x="892" y="168" font-family="system-ui, sans-serif" font-size="13" fill="#64748B">INP (Next Paint)</text>
+      <text x="1118" y="168" text-anchor="end" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#10B981">98ms</text>
+      <text x="892" y="194" font-family="system-ui, sans-serif" font-size="13" fill="#64748B">CLS (Layout Shift)</text>
+      <text x="1118" y="194" text-anchor="end" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#10B981">0.04</text>
+    </g>
+
+    <!-- Bottom Diagnostics Grid -->
+    <g transform="translate(0, 326)">
+      <!-- Desktop vs Mobile Speed Comparison -->
+      <rect x="0" y="0" width="558" height="398" rx="16" fill="#F8FAFC" stroke="#E2E6EB" stroke-width="1.5" />
+      <text x="24" y="38" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#050C1A">Desktop &amp; Mobile Performance Benchmarks</text>
+      <text x="24" y="64" font-family="system-ui, sans-serif" font-size="13.5" fill="#64748B">Sampled across Homepage, Collections &amp; Product Templates</text>
+
+      <!-- Template Bars -->
+      <g transform="translate(24, 96)">
+        <text x="0" y="18" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#050C1A">Desktop Storefront Score</text>
+        <text x="510" y="18" text-anchor="end" font-family="ui-monospace, monospace" font-size="14" font-weight="700" fill="#023CF8">93 / 100</text>
+        <rect x="0" y="30" width="510" height="14" rx="7" fill="#E2E8F0" />
+        <rect x="0" y="30" width="474" height="14" rx="7" fill="#023CF8" />
+
+        <text x="0" y="84" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#050C1A">Mobile Product Pages</text>
+        <text x="510" y="84" text-anchor="end" font-family="ui-monospace, monospace" font-size="14" font-weight="700" fill="#050C1A">81 / 100</text>
+        <rect x="0" y="96" width="510" height="14" rx="7" fill="#E2E8F0" />
+        <rect x="0" y="96" width="413" height="14" rx="7" fill="#050C1A" />
+
+        <text x="0" y="150" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#050C1A">Sitemap &amp; Canonical Integrity</text>
+        <text x="510" y="150" text-anchor="end" font-family="ui-monospace, monospace" font-size="14" font-weight="700" fill="#10B981">96 / 100</text>
+        <rect x="0" y="162" width="510" height="14" rx="7" fill="#E2E8F0" />
+        <rect x="0" y="162" width="490" height="14" rx="7" fill="#10B981" />
+
+        <text x="0" y="216" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#050C1A">AI Search &amp; Bot Crawlability</text>
+        <text x="510" y="216" text-anchor="end" font-family="ui-monospace, monospace" font-size="14" font-weight="700" fill="#023CF8">98 / 100</text>
+        <rect x="0" y="228" width="510" height="14" rx="7" fill="#E2E8F0" />
+        <rect x="0" y="228" width="500" height="14" rx="7" fill="#023CF8" />
+      </g>
+
+      <!-- Technical Crawl Summary Card -->
+      <rect x="582" y="0" width="558" height="398" rx="16" fill="#050C1A" />
+      <text x="610" y="42" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF">Indexability, Sitemap &amp; Metadata Diagnostics</text>
+      <text x="610" y="68" font-family="system-ui, sans-serif" font-size="13.5" fill="#94A3B8">Every barrier preventing Google &amp; AI engines from indexing your store</text>
+
+      <g transform="translate(610, 96)">
+        <rect x="0" y="0" width="502" height="58" rx="10" fill="#0F1B33" />
+        <text x="18" y="34" font-family="system-ui, sans-serif" font-size="14.5" font-weight="600" fill="#FFFFFF">XML Sitemap &amp; Shopify Collection URLs</text>
+        <text x="484" y="34" text-anchor="end" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#34D399">PASS</text>
+
+        <rect x="0" y="72" width="502" height="58" rx="10" fill="#0F1B33" />
+        <text x="18" y="106" font-family="system-ui, sans-serif" font-size="14.5" font-weight="600" fill="#FFFFFF">Canonical Tag Consistency (Variants &amp; Filters)</text>
+        <text x="484" y="106" text-anchor="end" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#FBBF24">7 FIXES</text>
+
+        <rect x="0" y="144" width="502" height="58" rx="10" fill="#0F1B33" />
+        <text x="18" y="178" font-family="system-ui, sans-serif" font-size="14.5" font-weight="600" fill="#FFFFFF">Duplicate Title Tags &amp; Missing Meta Descriptions</text>
+        <text x="484" y="178" text-anchor="end" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#F87171">18 FIXES</text>
+
+        <rect x="0" y="216" width="502" height="58" rx="10" fill="#023CF8" fill-opacity="0.22" stroke="#023CF8" />
+        <text x="18" y="250" font-family="system-ui, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF">GPTBot, Googlebot &amp; PerplexityBot Access</text>
+        <text x="484" y="250" text-anchor="end" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#60A5FA">OPEN ✓</text>
+      </g>
+    </g>
+  </g>
+</svg>

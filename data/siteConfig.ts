@@ -37,6 +37,7 @@ export const siteConfig = {
     speedifyAiInstallUrl: "https://apps.shopify.com/ai-page-speed-optimizer",
     collabixSite: "https://thecollabix.com/",
     replexEngineSite: "https://replexengine.com/",
+    aiVisionAuditSite: "https://www.aivisionaudit.com/",
     privacy: "/privacy",
     terms: "/terms",
   },

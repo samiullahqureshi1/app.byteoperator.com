@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" fill="none">
+  <defs>
+    <pattern id="dotGrid3" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#CBD5E1" opacity="0.55" />
+    </pattern>
+    <filter id="cardShadow3" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#050C1A" flood-opacity="0.07" />
+    </filter>
+    <mask id="logoNotch3">
+      <rect x="0" y="0" width="40" height="40" fill="white" />
+      <circle cx="30" cy="10" r="9.5" fill="black" />
+    </mask>
+  </defs>
+
+  <rect width="1600" height="900" fill="#F7F8FA" />
+  <rect width="1600" height="900" fill="url(#dotGrid3)" />
+
+  <!-- Top Brand Header -->
+  <g transform="translate(76, 52)">
+    <rect x="0" y="0" width="40" height="40" rx="9" fill="#FFFFFF" stroke="#E2E6EB" />
+    <rect x="5" y="11" width="24.5" height="24.5" rx="6" fill="#09172A" mask="url(#logoNotch3)" />
+    <circle cx="30" cy="10" r="5" fill="#2962FF" />
+    <text x="54" y="27" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="22" font-weight="700" fill="#050C1A">AI Vision Audit</text>
+    <rect x="236" y="4" width="352" height="32" rx="16" fill="#EFF4FF" stroke="#023CF8" stroke-opacity="0.25" />
+    <text x="412" y="25" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#023CF8">AUTOMATED ISSUE DETECTION &amp; SHOPIFY FIXES</text>
+  </g>
+
+  <!-- LEFT: PRIORITIZED ISSUES TABLE + TREND SPARKLINES -->
+  <g transform="translate(76, 124)" filter="url(#cardShadow3)">
+    <rect x="0" y="0" width="908" height="714" rx="22" fill="#FFFFFF" stroke="#E2E6EB" stroke-width="2" />
+
+    <!-- Top 3 Issue Trend Mini Cards -->
+    <g transform="translate(28, 28)">
+      <rect x="0" y="0" width="272" height="122" rx="14" fill="#FFF5F5" stroke="#FECACA" />
+      <text x="20" y="30" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#991B1B">Critical Errors</text>
+      <text x="20" y="72" font-family="system-ui, sans-serif" font-size="36" font-weight="800" fill="#DC2626">28</text>
+      <text x="76" y="68" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#10B981">-16.4% vs last</text>
+      <path d="M20 98 L68 94 L118 96 L172 86 L246 80" stroke="#DC2626" stroke-width="3" stroke-linecap="round" fill="none" />
+
+      <rect x="290" y="0" width="272" height="122" rx="14" fill="#FFFBEB" stroke="#FDE68A" />
+      <text x="310" y="30" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#92400E">Warnings</text>
+      <text x="310" y="72" font-family="system-ui, sans-serif" font-size="36" font-weight="800" fill="#D97706">37</text>
+      <text x="366" y="68" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#10B981">-9.2% vs last</text>
+      <path d="M310 96 L358 98 L408 90 L462 88 L536 82" stroke="#D97706" stroke-width="3" stroke-linecap="round" fill="none" />
+
+      <rect x="580" y="0" width="272" height="122" rx="14" fill="#EFF4FF" stroke="#BFDBFE" />
+      <text x="600" y="30" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#1E40AF">Notices</text>
+      <text x="600" y="72" font-family="system-ui, sans-serif" font-size="36" font-weight="800" fill="#023CF8">52</text>
+      <text x="656" y="68" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#475569">Tracked across audits</text>
+      <path d="M600 94 L648 92 L698 92 L752 88 L826 86" stroke="#023CF8" stroke-width="3" stroke-linecap="round" fill="none" />
+    </g>
+
+    <!-- Table Header -->
+    <g transform="translate(28, 178)">
+      <text x="0" y="24" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#050C1A">Top Issues Ordered by Store Impact</text>
+      <text x="852" y="24" text-anchor="end" font-family="ui-monospace, monospace" font-size="12.5" font-weight="700" fill="#023CF8">COMPARE AUDITS ⇄</text>
+
+      <rect x="0" y="44" width="852" height="38" rx="8" fill="#F8FAFC" />
+      <text x="18" y="68" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#64748B">ISSUE</text>
+      <text x="364" y="68" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#64748B">CATEGORY</text>
+      <text x="530" y="68" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#64748B">AFFECTED</text>
+      <text x="646" y="68" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#64748B">PRIORITY</text>
+      <text x="760" y="68" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#64748B">ACTION</text>
+
+      <!-- Row 1 (Selected) -->
+      <rect x="0" y="92" width="852" height="68" rx="12" fill="#EFF4FF" stroke="#023CF8" stroke-width="1.5" />
+      <circle cx="26" cy="126" r="8" fill="#DC2626" />
+      <text x="48" y="131" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#050C1A">Missing meta description</text>
+      <text x="364" y="131" font-family="system-ui, sans-serif" font-size="14" fill="#475569">Technical SEO Core</text>
+      <text x="530" y="131" font-family="ui-monospace, monospace" font-size="14" font-weight="700" fill="#050C1A">42 pages</text>
+      <rect x="644" y="112" width="66" height="28" rx="6" fill="#FEE2E2" />
+      <text x="677" y="131" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#DC2626">High</text>
+      <rect x="742" y="110" width="96" height="32" rx="8" fill="#023CF8" />
+      <text x="790" y="131" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF">How to fix</text>
+
+      <!-- Row 2 -->
+      <circle cx="26" cy="196" r="8" fill="#DC2626" />
+      <text x="48" y="201" font-family="system-ui, sans-serif" font-size="15" font-weight="600" fill="#050C1A">Duplicate title tags</text>
+      <text x="364" y="201" font-family="system-ui, sans-serif" font-size="14" fill="#475569">Indexability</text>
+      <text x="530" y="201" font-family="ui-monospace, monospace" font-size="14" font-weight="600" fill="#334155">18 pages</text>
+      <rect x="644" y="182" width="66" height="28" rx="6" fill="#FEE2E2" />
+      <text x="677" y="201" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#DC2626">High</text>
+      <text x="790" y="201" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#023CF8">How to fix →</text>
+      <line x1="0" y1="230" x2="852" y2="230" stroke="#F1F5F9" stroke-width="1.5" />
+
+      <!-- Row 3 -->
+      <circle cx="26" cy="264" r="8" fill="#DC2626" />
+      <text x="48" y="269" font-family="system-ui, sans-serif" font-size="15" font-weight="600" fill="#050C1A">H1 tag missing on collection pages</text>
+      <text x="364" y="269" font-family="system-ui, sans-serif" font-size="14" fill="#475569">On-Page SEO</text>
+      <text x="530" y="269" font-family="ui-monospace, monospace" font-size="14" font-weight="600" fill="#334155">12 pages</text>
+      <rect x="644" y="250" width="66" height="28" rx="6" fill="#FEE2E2" />
+      <text x="677" y="269" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#DC2626">High</text>
+      <text x="790" y="269" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#023CF8">How to fix →</text>
+      <line x1="0" y1="298" x2="852" y2="298" stroke="#F1F5F9" stroke-width="1.5" />
+
+      <!-- Row 4 -->
+      <circle cx="26" cy="332" r="8" fill="#D97706" />
+      <text x="48" y="337" font-family="system-ui, sans-serif" font-size="15" font-weight="600" fill="#050C1A">Images missing alt text</text>
+      <text x="364" y="337" font-family="system-ui, sans-serif" font-size="14" fill="#475569">Accessibility</text>
+      <text x="530" y="337" font-family="ui-monospace, monospace" font-size="14" font-weight="600" fill="#334155">26 pages</text>
+      <rect x="644" y="318" width="76" height="28" rx="6" fill="#FEF3C7" />
+      <text x="682" y="337" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#B45309">Medium</text>
+      <text x="790" y="337" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#023CF8">How to fix →</text>
+      <line x1="0" y1="366" x2="852" y2="366" stroke="#F1F5F9" stroke-width="1.5" />
+
+      <!-- Row 5 -->
+      <circle cx="26" cy="400" r="8" fill="#D97706" />
+      <text x="48" y="405" font-family="system-ui, sans-serif" font-size="15" font-weight="600" fill="#050C1A">Redirect chains detected</text>
+      <text x="364" y="405" font-family="system-ui, sans-serif" font-size="14" fill="#475569">Redirects &amp; URL</text>
+      <text x="530" y="405" font-family="ui-monospace, monospace" font-size="14" font-weight="600" fill="#334155">14 pages</text>
+      <rect x="644" y="386" width="76" height="28" rx="6" fill="#FEF3C7" />
+      <text x="682" y="405" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#B45309">Medium</text>
+      <text x="790" y="405" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#023CF8">How to fix →</text>
+      <line x1="0" y1="434" x2="852" y2="434" stroke="#F1F5F9" stroke-width="1.5" />
+
+      <!-- Row 6 -->
+      <circle cx="26" cy="468" r="8" fill="#023CF8" />
+      <text x="48" y="473" font-family="system-ui, sans-serif" font-size="15" font-weight="600" fill="#050C1A">Page payload exceeds mobile target</text>
+      <text x="364" y="473" font-family="system-ui, sans-serif" font-size="14" fill="#475569">Performance</text>
+      <text x="530" y="473" font-family="ui-monospace, monospace" font-size="14" font-weight="600" fill="#334155">11 pages</text>
+      <rect x="644" y="454" width="60" height="28" rx="6" fill="#EFF4FF" />
+      <text x="674" y="473" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#023CF8">Low</text>
+      <text x="790" y="473" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#023CF8">How to fix →</text>
+    </g>
+  </g>
+
+  <!-- RIGHT: STEP-BY-STEP SHOPIFY FIX PLAYBOOK -->
+  <g transform="translate(1012, 124)" filter="url(#cardShadow3)">
+    <rect x="0" y="0" width="512" height="714" rx="22" fill="#050C1A" stroke="#1E293B" stroke-width="2" />
+
+    <g transform="translate(32, 34)">
+      <rect x="0" y="0" width="174" height="28" rx="6" fill="#023CF8" />
+      <text x="87" y="19" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">SHOPIFY FIX GUIDE</text>
+
+      <text x="0" y="68" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">Missing Meta Description</text>
+      <text x="0" y="96" font-family="system-ui, sans-serif" font-size="14" fill="#94A3B8">42 product pages affected · High SEO Priority</text>
+
+      <!-- Step 1 -->
+      <rect x="0" y="128" width="448" height="122" rx="14" fill="#0F1B33" stroke="#1E3A8A" />
+      <rect x="18" y="146" width="32" height="32" rx="8" fill="#023CF8" />
+      <text x="34" y="167" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#FFFFFF">01</text>
+      <text x="64" y="167" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">Open Shopify Admin → Products</text>
+      <text x="64" y="196" font-family="system-ui, sans-serif" font-size="13.5" fill="#94A3B8">Select each flagged product URL directly</text>
+      <text x="64" y="218" font-family="system-ui, sans-serif" font-size="13.5" fill="#94A3B8">from the affected pages list.</text>
+
+      <!-- Step 2 -->
+      <rect x="0" y="268" width="448" height="122" rx="14" fill="#0F1B33" stroke="#1E3A8A" />
+      <rect x="18" y="286" width="32" height="32" rx="8" fill="#023CF8" />
+      <text x="34" y="307" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#FFFFFF">02</text>
+      <text x="64" y="307" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">Edit Search Engine Listing</text>
+      <text x="64" y="336" font-family="system-ui, sans-serif" font-size="13.5" fill="#94A3B8">Add a clear 140–155 character product</text>
+      <text x="64" y="358" font-family="system-ui, sans-serif" font-size="13.5" fill="#94A3B8">summary matching buyer search intent.</text>
+
+      <!-- Step 3 -->
+      <rect x="0" y="408" width="448" height="122" rx="14" fill="#0F1B33" stroke="#1E3A8A" />
+      <rect x="18" y="426" width="32" height="32" rx="8" fill="#10B981" />
+      <text x="34" y="447" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#FFFFFF">03</text>
+      <text x="64" y="447" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">Re-Run &amp; Compare Audits</text>
+      <text x="64" y="476" font-family="system-ui, sans-serif" font-size="13.5" fill="#94A3B8">Verify fixed pages automatically and track</text>
+      <text x="64" y="498" font-family="system-ui, sans-serif" font-size="13.5" fill="#94A3B8">your Site Health climb audit over audit.</text>
+
+      <!-- Bottom Verification Pill -->
+      <rect x="0" y="564" width="448" height="78" rx="14" fill="#023CF8" />
+      <text x="224" y="598" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">Compare Previous Audit Diff</text>
+      <text x="224" y="622" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#DBEAFE">See every resolved error, warning &amp; score gain</text>
+    </g>
+  </g>
+</svg>

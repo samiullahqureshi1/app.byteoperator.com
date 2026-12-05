@@ -515,6 +515,93 @@ export const appsData: SoftwareApp[] = [
       },
     },
   },
+  {
+    id: "aivisionaudit",
+    name: "AI Vision Audit",
+    slug: "aivisionaudit",
+    badge: "Store Audit & SEO",
+    tagline: "Find out what's stopping your Shopify store from selling.",
+    shortDescription:
+      "Free Shopify store audit platform checking 258 SEO, speed, accessibility, and AI search signals—complete with prioritized Shopify fix steps and a Google-compliant JSON-LD schema generator & validator.",
+    description:
+      "AI Vision Audit is a precision Shopify store auditing and structured-data SaaS platform built for merchants, SEO leaders, agencies, and growth teams. Enter any store URL to run 258 on-page and technical checks covering Core Web Vitals, Google and AI search visibility (including ChatGPT Search), indexability, sitemaps, prioritized Shopify fix steps, and instant JSON-LD schema markup generation.",
+    platform: "Web SaaS Platform",
+    category: "Shopify Store Audit, SEO & Schema Platform",
+    status: "live",
+    statusText: "Live — Free Store Audit (No Admin Access Needed)",
+    productWebsite: "https://www.aivisionaudit.com/",
+    externalActionLabel: "Visit aivisionaudit.com",
+    iconPath: "/images/aivisionaudit-icon.svg",
+    showcaseImage: "/images/aivisionaudit-showcase.svg",
+    keyFeatures: [
+      "Free Shopify store audit — no credit card & no Shopify admin access needed",
+      "258 on-page, Core Web Vitals, crawlability & technical SEO checks",
+      "Checks Google & AI search visibility (including ChatGPT Search)",
+      "Prioritized issue detection with step-by-step Shopify fix guides",
+      "Instant Google-compliant JSON-LD schema markup generator & live validator",
+      "Audit comparisons over time with PDF, Export & Share reports",
+    ],
+    detailedFeatures: [
+      {
+        title: "Speed, Visibility & Trust in One Report",
+        description:
+          "See in plain English what's slowing pages down on phones, what's hiding products from Google and ChatGPT search, and what's hurting accessibility or buyer trust.",
+      },
+      {
+        title: "258 On-Page & Technical SEO Checks",
+        description:
+          "Audit Site Health, Crawled Pages, Indexability, and Desktop & Mobile Core Web Vitals (LCP, INP, CLS), plus sitemap and canonical diagnostics.",
+      },
+      {
+        title: "Prioritized Issues & Step-by-Step Shopify Fixes",
+        description:
+          "Problems are ranked cleanly by importance (Errors, Warnings, Notices) with exact Shopify steps explaining where each issue lives and how to resolve it.",
+      },
+      {
+        title: "Schema Markup & Rich Snippets Engine",
+        description:
+          "Generate and validate Google-compliant JSON-LD structured data for Products, FAQs, Organizations, Articles, and Local Businesses with a live syntax validator.",
+      },
+      {
+        title: "Side-by-Side Audit Comparisons",
+        description:
+          "Rerun audits after deploying fixes to compare error reductions, Core Web Vitals gains, and Site Health improvements over time.",
+      },
+      {
+        title: "Built for Merchants, Agencies & SEO Teams",
+        description:
+          "Export clean PDF and shareable audit reports without ever requiring risky store admin logins or theme edits.",
+      },
+    ],
+    corePanels: {
+      panel1: {
+        title: "258 Precision Checks",
+        subtitle: "SEO, Speed & AI Search Audits",
+        description:
+          "Uncover broken metadata, slow mobile Core Web Vitals, sitemap gaps, and AI crawler barriers in minutes with zero Shopify admin access.",
+        badge: "Store Diagnostics",
+        points: [
+          "Site Health, Crawled Pages, Indexability & Core Web Vitals",
+          "Google & AI Search visibility checks (including ChatGPT Search)",
+          "Issues ordered by impact with clear Shopify fix guides",
+          "Compare audits over time with PDF & shareable exports",
+        ],
+      },
+      panel2: {
+        title: "Structured Data Ready",
+        subtitle: "JSON-LD Schema & Rich Snippets",
+        description:
+          "Generate and validate Google-compliant JSON-LD markup so search engines and AI assistants read your products accurately.",
+        badge: "Schema & Rich Results",
+        points: [
+          "Instant JSON-LD generator for Products, FAQs & Organizations",
+          "Support for Articles & Local Business structured data",
+          "Live syntax & schema validator catching missing fields",
+          "Eligibility checks for stars, price & stock rich snippets",
+        ],
+      },
+    },
+  },
 ];
 
 export const valueProps = [

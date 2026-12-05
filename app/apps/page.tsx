@@ -37,6 +37,7 @@ export default function AppsPage() {
   const collabix = appsData.find((app) => app.slug === "collabix");
   const replex = appsData.find((app) => app.slug === "replex-engine");
   const speedify = appsData.find((app) => app.slug === "speedifyai");
+  const aiVisionAudit = appsData.find((app) => app.slug === "aivisionaudit");
 
   return (
     <div className="relative overflow-hidden py-12 sm:py-16 md:py-20 bg-transparent">
@@ -784,6 +785,149 @@ export default function AppsPage() {
                     >
                       Read complete case study →
                     </Link>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        )}
+
+        {/* 2F. Sixth Flagship Showcase: AI Vision Audit */}
+        {aiVisionAudit && (
+          <div className="mb-14 sm:mb-18">
+            <div className="flex items-center justify-between mb-4">
+              <span className="text-xs font-semibold text-slate-500 uppercase tracking-wider">
+                Shopify Store Audit, SEO &amp; Schema Platform
+              </span>
+              <span className="text-xs font-semibold text-[#023CF8] bg-[#023CF8]/10 px-2.5 py-0.5 rounded-[4px]">
+                Free Store Audit SaaS
+              </span>
+            </div>
+
+            <div className="rounded-[16px] bg-white border border-[#E2E6EB] p-6 sm:p-8 lg:p-10 shadow-[0_4px_24px_rgba(0,0,0,0.02)] hover:border-[#023CF8]/40 hover:shadow-[0_12px_36px_rgba(2,60,248,0.08)] transition-all duration-300">
+              <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+                {/* Left Column: Crisp Preview Frame */}
+                <div className="lg:col-span-7 order-2 lg:order-1">
+                  <div className="group relative rounded-[14px] overflow-hidden border border-[#E2E6EB] hover:border-[#023CF8]/40 bg-white shadow-[0_4px_24px_rgba(0,0,0,0.04)] hover:shadow-[0_12px_36px_rgba(2,60,248,0.1)] transition-all duration-300">
+                    <Image
+                      src="/images/aivisionaudit-showcase.svg"
+                      alt="AI Vision Audit — Shopify Store SEO, Speed & Schema Audit Preview"
+                      width={1600}
+                      height={900}
+                      className="w-full h-auto object-cover group-hover:scale-[1.01] transition-transform duration-300"
+                    />
+
+                    <Link
+                      href="/apps/aivisionaudit"
+                      className="absolute inset-0 z-10"
+                      title="Click to explore AI Vision Audit"
+                    >
+                      <span className="sr-only">Explore AI Vision Audit details</span>
+                    </Link>
+                  </div>
+
+                  <div className="mt-3 flex items-center justify-between text-xs text-slate-500 px-1">
+                    <span className="flex items-center gap-1.5">
+                      <span className="w-1.5 h-1.5 rounded-full bg-[#023CF8]" />
+                      258 checks · Google &amp; ChatGPT search · JSON-LD schema validator
+                    </span>
+                    <Link
+                      href="/apps/aivisionaudit"
+                      className="font-medium text-slate-700 hover:text-[#023CF8] hover:underline"
+                    >
+                      Read complete case study →
+                    </Link>
+                  </div>
+                </div>
+
+                {/* Right Column: App Information & Features */}
+                <div className="lg:col-span-5 order-1 lg:order-2 space-y-6">
+                  <div>
+                    <div className="flex items-center gap-3.5 mb-3">
+                      <div className="relative w-12 h-12 rounded-[12px] overflow-hidden shadow-2xs shrink-0 border border-[#E2E6EB] bg-white">
+                        <Image
+                          src="/images/aivisionaudit-icon.svg"
+                          alt="AI Vision Audit Logo"
+                          width={48}
+                          height={48}
+                          className="w-full h-full object-contain"
+                        />
+                      </div>
+                      <div>
+                        <h2
+                          style={{
+                            fontFamily:
+                              '"Onest Variable", Onest, system-ui, -apple-system, "Segoe UI", sans-serif',
+                          }}
+                          className="text-2xl sm:text-3xl font-[600] text-[#050C1A] tracking-[-0.02em]"
+                        >
+                          AI Vision Audit
+                        </h2>
+                        <span className="text-xs font-medium text-slate-500">
+                          Web SaaS · Shopify Store Audit, SEO &amp; Schema Markup
+                        </span>
+                      </div>
+                    </div>
+
+                    <p className="text-[14px] sm:text-[15px] text-[#475569] leading-relaxed">
+                      Find out what&apos;s stopping your Shopify store from selling. Run 258 automated technical checks for Core Web Vitals, Google &amp; ChatGPT search visibility, prioritized Shopify fixes, and JSON-LD schema markup.
+                    </p>
+                  </div>
+
+                  {/* Features */}
+                  <div className="space-y-3">
+                    <div className="flex items-start gap-3">
+                      <CheckCircle2 className="w-5 h-5 text-[#023CF8] shrink-0 mt-0.5" />
+                      <div>
+                        <h4 className="text-sm font-[600] text-[#050C1A]">
+                          258 Technical SEO, Speed &amp; AI Search Checks
+                        </h4>
+                        <p className="text-xs text-slate-500 mt-0.5 leading-normal">
+                          Site Health, Indexability, Core Web Vitals, and step-by-step Shopify fix guides ordered by impact.
+                        </p>
+                      </div>
+                    </div>
+
+                    <div className="flex items-start gap-3">
+                      <CheckCircle2 className="w-5 h-5 text-[#023CF8] shrink-0 mt-0.5" />
+                      <div>
+                        <h4 className="text-sm font-[600] text-[#050C1A]">
+                          Instant JSON-LD Schema Generator &amp; Live Validator
+                        </h4>
+                        <p className="text-xs text-slate-500 mt-0.5 leading-normal">
+                          Google-compliant structured data for Products, FAQs, Organizations, Articles, and Local Businesses.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* Status Notice */}
+                  <div className="p-2.5 rounded-[8px] bg-[#023CF8]/[0.06] border border-[#023CF8]/20 inline-flex items-center gap-2 text-xs text-[#023CF8] font-medium">
+                    <Clock className="w-3.5 h-3.5 text-[#023CF8] shrink-0" />
+                    <span>Live — Free Store Audit (No Admin Access Needed)</span>
+                  </div>
+
+                  {/* Action Buttons */}
+                  <div className="pt-2 flex flex-wrap items-center gap-3">
+                    <Link
+                      href="/apps/aivisionaudit"
+                      className="inline-flex items-center gap-2 bg-[#023CF8] hover:bg-[#0133D4] text-white text-[14px] font-medium px-5 py-2.5 rounded-[8px] shadow-[0_4px_16px_rgba(2,60,248,0.28)] hover:shadow-[0_8px_24px_rgba(2,60,248,0.38)] transition-all hover:-translate-y-0.5 select-none"
+                    >
+                      <span>Explore AI Vision Audit</span>
+                      <ArrowRight className="w-4 h-4" />
+                    </Link>
+
+                    {aiVisionAudit.productWebsite && (
+                      <a
+                        href={aiVisionAudit.productWebsite}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1.5 bg-white hover:bg-slate-50 border border-[#E2E6EB] hover:border-[#023CF8]/40 text-[#050C1A] hover:text-[#023CF8] text-[14px] font-medium px-4 py-2.5 rounded-[8px] shadow-2xs transition-colors"
+                      >
+                        <span>Visit aivisionaudit.com</span>
+                        <ExternalLink className="w-4 h-4 text-[#023CF8]" />
+                      </a>
+                    )}
                   </div>
                 </div>
               </div>

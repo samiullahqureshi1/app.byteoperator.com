@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" fill="none">
+  <defs>
+    <mask id="aivision-notch">
+      <rect x="0" y="0" width="120" height="120" fill="white" />
+      <circle cx="89.6" cy="30.4" r="28" fill="black" />
+    </mask>
+  </defs>
+  <rect width="120" height="120" rx="24" fill="#FFFFFF" />
+  <rect
+    x="16"
+    y="32"
+    width="73.6"
+    height="73.6"
+    rx="17"
+    fill="#09172A"
+    mask="url(#aivision-notch)"
+  />
+  <circle cx="89.6" cy="30.4" r="15.2" fill="#2962FF" />
+</svg>
