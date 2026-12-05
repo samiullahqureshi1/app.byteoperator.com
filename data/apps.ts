@@ -137,6 +137,7 @@ export const appsData: SoftwareApp[] = [
         ],
       },
     },
+    
     pricingSummary: [
       {
         name: "Free / Development",
